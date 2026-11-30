@@ -1,0 +1,21 @@
+FICHA LAB V2.0 beta — Tecnología Insti
+=====================================
+
+INSTALACIÓN: extrae todo el ZIP y abre index.html. Para GitHub Pages copia todos los archivos y carpetas a la raíz del repositorio. También se ofrece un HTML autocontenido. No necesita registro, API ni backend.
+
+CATÁLOGO: 97 generadores (53 Matemáticas y 44 Lengua). Se conservan los 35 de V1.1 y se incorporan 62. Esta entrega acumulativa incluye contenidos previstos en V1.2–V1.9; no es una certificación de cobertura curricular completa.
+- V1.2: conteo, recta, ordinales, romanos, enteros, agrupaciones, repartos, divisibilidad, potencias, fracciones, decimales, porcentajes y proporcionalidad.
+- V1.3: problemas multietapa, compras, cambio, horarios, calendario, medidas.
+- V1.4: figuras, cuerpos, perímetros, áreas, ángulos, simetría, coordenadas, gráficos, estadística, probabilidad, patrones y números desconocidos.
+- V1.5: letras, formación de palabras, nuevas reglas de ortografía, puntuación, diptongos e hiatos.
+- V1.6: determinantes, pronombres, conjugación, tiempos, sujeto/predicado, concordancia, vocabulario, familias, campos semánticos, derivación y polisemia.
+- V1.7: seis lecturas adicionales (una por curso), producción escrita, conectores y revisión.
+- V1.8: literatura, géneros/recursos, expresión oral, diversidad lingüística, información y publicidad.
+- V1.9: filtro curricular por bloques y curso, modo libre, opciones de apoyo e impresión conservadas, modo presentador de fichas/cuadernillos (anterior/siguiente, teclado, solución, pantalla completa si el navegador la permite).
+
+CURRÍCULO: Orden de 30 de mayo de 2023, Anexo II. https://www.juntadeandalucia.es/boja/2023/104/39
+Los rangos y cursos son una propuesta de secuenciación didáctica revisable, no límites oficiales. Los generadores nuevos tienen bloque, ciclo y descripción del aprendizaje; no se han inventado códigos concretos: los que no han sido contrastados quedan pendientes. Los códigos heredados de V1.1 requieren asimismo una revisión individual. Una ficha no acredita por sí sola el logro de un criterio. Las actividades orales y abiertas requieren valoración docente.
+
+PRUEBAS: 5010 combinaciones habilitadas de curso, dificultad, modo y generador, con parámetros recomendados; no se detectaron errores de ejecución ni NaN/undefined en la última prueba automatizada. Prueba Chromium con el HTML cargado en memoria: filtrado de cursos, porcentajes, modo presentador, ocultar/mostrar soluciones, navegación, producción escrita, combinación de dos bloques y salida A4. El entorno bloquea navegación directa a archivos locales; queda pendiente la prueba de apertura local y publicación en GitHub Pages en un entorno real. Las pruebas no equivalen a revisión exhaustiva de soluciones o validación didáctica.
+
+PENDIENTE: mayor variedad de bancos (especialmente Lengua), distinguir cinco tipos de dificultad en todos los generadores, contraste exacto de cada código curricular, nuevas variantes gráficas y de problemas, adaptación DUA más granular, anotaciones/temporizador en PDI, revisión completa de contenidos, revisión con alumnado. Sin exportación Word ni IA externa. Si un banco no tiene suficientes ejercicios únicos, se generan menos y se avisa. Se recomienda probar antes de publicar como versión estable.
