@@ -1,3 +1,47 @@
+FICHA LAB V4.1 BETA — Tecnología Insti
+=====================================
+Abrir index.html o el HTML autónomo. Para GitHub Pages subir el contenido del ZIP conservando las carpetas. Sin servidor ni API.
+
+BANCO VISUAL
+106 pictogramas vectoriales Twemoji (CC BY 4.0) incorporados a un catálogo de 107 ilustraciones seleccionables. Seis categorías, etiquetas en español y buscador. Disponible sin conexión. No se distribuye ninguna colección de Flaticon. Ver LICENCIAS-ICONOS.txt. El archivo js/iconos.js ocupa aproximadamente 218 KiB sin comprimir. Se añaden créditos en fichas y Word. La galería se abre desde Banco visual y créditos. Prueba Lengua > Palabras con dibujos o Vocales; Matemáticas > Conteo, Agrupaciones o Repartos.
+
+REVISIÓN CURRICULAR
+Fuente: Orden de 30 de mayo de 2023, Anexo II, Primaria, BOJA 104 de 2 de junio de 2023: https://www.juntadeandalucia.es/boja/2023/104/39
+Se han revisado los 119 generadores y sus perfiles recomendados; el inventario CSV identifica 480 asociaciones curso-generador con código de saber relacionado y 13 sin código específico. Son correspondencias temáticas, no acreditación del criterio de evaluación ni validación de cada actividad. Se han retirado asociaciones automáticas de criterios insuficientemente justificadas; la comprensión lectora conserva la referencia al criterio 4.1 correspondiente al curso. Los saberes se organizan por ciclos. En modo curricular se adopta una secuenciación conservadora: decimales formales, coordenadas cartesianas, áreas y conjugación formal a partir de 5.º; determinantes y pronombres desde 3.º. Estos perfiles son decisiones didácticas configurables mediante el modo libre, no una prohibición normativa. Las actividades intuitivas de agrupación, reparto y mitades en primer ciclo se consideran preparación y no se vinculan forzosamente a saberes de ciclos superiores.
+
+PRUEBAS
+pruebas.json: 10253 combinaciones, 50574 ejercicios, 1622 operaciones binarias estructuradas (+, resta, multiplicación) verificadas independientemente sin discrepancias; 436 combinaciones con menos de cinco ejercicios distintos; sin errores de ejecución en la batería. Pruebas de navegador con almacenamiento simulado: galería, búsqueda, fichas con dibujos, Word con imágenes y atribución, modelos, multinivel y cuadernillos. No se ha comprobado file:// en el ordenador del usuario ni la publicación real. Los ensayos no garantizan la exactitud pedagógica de todos los enunciados, respuestas abiertas o asociaciones curriculares. Se mantienen los 119 generadores y funciones anteriores; falta extender el motor didáctico a todos ellos y ampliar los bancos limitados.
+
+LICENCIAS
+https://github.com/jdecked/twemoji — gráficos CC BY 4.0.
+https://github.com/mozilla/twemoji-colr — fuente de los contornos convertidos a SVG; no se distribuye el archivo tipográfico.
+https://creativecommons.org/licenses/by/4.0/
+
+--- HISTORIAL (descripción de V4.0 y anteriores; cifras históricas) ---
+FICHA LAB V4.0 BETA — Tecnología Insti
+=====================================
+
+ABRIR Y PUBLICAR
+Abre index.html en Chrome o Edge o utiliza el HTML autónomo. Para GitHub Pages sube todos los archivos y carpetas conservando su estructura. No requiere instalación, backend ni API.
+
+NOVEDADES
+119 generadores (53 Matemáticas y 66 Lengua): 22 nuevos de Lengua. Se conservan los 97 identificadores anteriores.
+43 generadores disponen de secuencias didácticas: práctica rápida, ficha completa, repaso de contenidos cuando existe una asociación y ficha competencial cuando existen tareas adecuadas. Las opciones se ajustan al nivel y al contenido. No todos los generadores tienen los cuatro tipos. En los generadores nuevos se ofrece ficha completa de forma predeterminada. En los anteriores se mantiene la práctica rápida como predeterminada.
+Recordatorio teórico opcional, 12 ilustraciones SVG originales reutilizables, actividades variadas, más espacio para respuestas de clasificación/justificación. Seis nuevas lecturas originales (una por curso), cada una con seis preguntas y soluciones.
+Se conservan cuadernillos sin contador, biblioteca independiente, IA opcional, modelos y multinivel, evaluación, edición, exportación Word, impresión y presentador.
+Enlace editorial consultado como referencia de formatos (no se reproducen sus materiales): https://lenguadeprimaria.com/fichas-imprimibles/
+Referencia normativa: Orden 30/05/2023, Anexo II, https://www.juntadeandalucia.es/boja/2023/104/39
+
+PRUEBA RÁPIDA
+Lengua > Sustantivos y adjetivos > 4.º EP > nivel 3 > Tipo de ficha: Ficha didáctica completa > 5 ejercicios > Generar ficha. Comprueba el solucionario. Para primeros cursos: Lengua > Palabras con dibujos > 1.º > nivel 3. Para Matemáticas: Fracciones visuales > 4.º > nivel 4 > Ficha didáctica completa.
+
+INVENTARIO Y CONTROL DE CALIDAD
+catalogo-revision.csv contiene los 119 generadores con cursos recomendados, tipos de ficha y referencias heredadas orientativas. No es una certificación curricular. pruebas.json recoge una prueba de generación por curso, nivel, modo y tipos de ficha disponibles, con cinco ejercicios solicitados. Los resultados pueden variar por el carácter aleatorio de los generadores. Una comprobación de ejecución no comprueba pedagógicamente todas las respuestas.
+
+LIMITACIONES
+Versión beta, no versión curricular definitiva. Se han contrastado los principios de la Orden, pero falta verificar cada código de saber y criterio contra el Anexo II y cada actividad. Los códigos de la V3.0.1 se conservan como orientativos; no se inventan códigos en los nuevos generadores. Las fichas de repaso mezclan aprendizajes relacionados y requieren revisar su vinculación. Los perfiles por curso son recomendaciones didácticas, no límites normativos literales. No todos los 119 generadores tienen secuencia didáctica propia. No se han completado todos los bancos lingüísticos, ilustraciones ni fichas manipulativas. Los bancos limitados pueden entregar menos ejercicios de los solicitados y se avisa. En las respuestas abiertas los solucionarios indican un modelo o pauta y requieren revisión docente. Los modelos y multinivel pueden repetir ejercicios cuando faltan alternativas. Los documentos Word pueden diferir de la impresión. Los materiales guardados son locales, conviene exportar copias de seguridad. Las pruebas de navegador se hicieron cargando HTML con almacenamiento simulado, porque el entorno bloquea navegación local HTTP; no se ha verificado file:// ni publicación GitHub Pages desde aquí.
+
+--- HISTORIAL V3.0.1 (funciones anteriores) ---
 FICHA LAB V3.0.1 BETA — Tecnología Insti
 =====================================
 

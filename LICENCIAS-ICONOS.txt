@@ -1,0 +1,4 @@
+Twemoji graphics © Twitter, Inc. and contributors — CC BY 4.0 — https://github.com/twitter/twemoji — https://creativecommons.org/licenses/by/4.0/ — Converted from Mozilla twemoji-colr outlines to SVG, scaled and rounded coordinates.
+
+Origen de los contornos: https://github.com/mozilla/twemoji-colr/blob/master/LICENSE.md
+Los gráficos originales de FICHA LAB anteriores se conservan. No contiene archivos de fuente ni iconos de Flaticon.

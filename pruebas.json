@@ -1,0 +1,56 @@
+{
+  "catalog": 119,
+  "illustrations": 107,
+  "external": 106,
+  "cases": 10253,
+  "items": 50574,
+  "short": 436,
+  "svgN": 5748,
+  "arith": 1622,
+  "wrong": [],
+  "known": 480,
+  "missing": 13,
+  "errors": [],
+  "limited": [
+    [
+      "figuras",
+      60
+    ],
+    [
+      "patrones",
+      60
+    ],
+    [
+      "literatura",
+      60
+    ],
+    [
+      "diversidad",
+      60
+    ],
+    [
+      "revision",
+      50
+    ],
+    [
+      "medios",
+      45
+    ],
+    [
+      "mitades",
+      40
+    ],
+    [
+      "polisemia",
+      40
+    ],
+    [
+      "medidas",
+      20
+    ],
+    [
+      "descomponer",
+      1
+    ]
+  ]
+}
