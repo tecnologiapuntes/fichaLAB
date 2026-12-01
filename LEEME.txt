@@ -1,3 +1,6 @@
+V4.1.1 — CORRECCIÓN PUNTUAL
+Vocales y consonantes: todos los ejercicios automáticos de los cinco niveles y tipos de ficha disponibles incluyen un dibujo, también el repaso, la clasificación y la producción escrita. Se han añadido tareas de identificación y compleción de consonantes. Los materiales guardados anteriormente no cambian: regenera la ficha. Las cifras de pruebas de V4.1 que figuran a continuación son históricas; ver pruebas-vocales.json para el ensayo específico.
+
 FICHA LAB V4.1 BETA — Tecnología Insti
 =====================================
 Abrir index.html o el HTML autónomo. Para GitHub Pages subir el contenido del ZIP conservando las carpetas. Sin servidor ni API.
