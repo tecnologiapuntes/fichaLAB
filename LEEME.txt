@@ -1,14 +1,22 @@
-FICHA LAB V2.3 — Herramientas docentes y cuadernillos
+FICHA LAB V3.0 BETA — Tecnología Insti
+=====================================
 
-Abrir index.html o publicar todo el contenido del ZIP en GitHub Pages.
-Versión autónoma: FICHA_LAB_V2.3.html (entregada por separado).
+ABRIR Y PUBLICAR
+Abre index.html en Chrome o Edge (no requiere instalación). Para GitHub Pages, sube todos los archivos y carpetas conservando su estructura. La versión HTML autónoma también permite probar la aplicación sin descomprimir.
 
 NOVEDADES
-- Cuadernillos: contador de bloques, total de ejercicios por separado.
-- Asistente directo: curso, nivel, modo, materia, búsqueda y cantidad de cada bloque.
-- Evaluaciones: puntuación por bloques y orientaciones editables de corrección.
-- Mis recursos: favoritos, historial de 20 documentos, hasta 30 plantillas, códigos locales de recuperación y códigos de configuración compartibles.
-- Conserva los 97 generadores, solucionarios, editor, presentador y modelos/multinivel.
+- Menú Crear con IA: asistente de prompts para los seis cursos, cinco niveles y contenidos existentes; contexto y texto base opcionales.
+- Importación JSON mediante texto o archivo. Valida estructura, campos, duplicados y operaciones aritméticas binarias explícitas con respuesta numérica. Las soluciones narrativas, las preguntas y la adecuación curricular deben revisarse por el docente.
+- Vista previa y edición de enunciados, textos, preguntas y respuestas; confirmación de revisión antes de añadir o guardar.
+- Bancos locales editables: hasta 30 bancos de hasta 100 actividades. Exportación JSON y reimportación; no hay sincronización entre navegadores.
+- Actividades importadas en los cuadernillos: impresión/PDF, Word, solucionarios y presentador. Los modelos y multinivel conservan las actividades propias, no las regeneran ni adaptan automáticamente. Guarda cuadernillos con actividades personalizadas en el historial y comparte bancos con JSON; las plantillas y códigos FL23 siguen reservados para generadores automáticos.
+- Se conservan 97 generadores, herramientas docentes y exportaciones de V2.4. No se han añadido contadores al menú Cuadernillos.
 
-NOTAS
-El historial guarda ejercicios exactos localmente; las plantillas y códigos FL23 comparten parámetros para generar ejercicios nuevos, no actividades propias. No hay sincronización entre dispositivos. El asistente usa parámetros recomendados de cada generador. La revisión curricular y la equivalencia pedagógica siguen pendientes. Si el banco es limitado, puede generar menos ejercicios. Revisa las fichas antes de usarlas. Las puntuaciones y orientaciones de corrección no son criterios curriculares oficiales.
+PRIMERA PRUEBA SIN IA
+Crear con IA > Cargar ejemplo > Validar/revisar > marcar la confirmación > Añadir al cuadernillo. Puedes también importar ejemplos/banco-ejemplo.json y guardarlo como banco local.
+
+PRIVACIDAD
+FICHA LAB no llama a ninguna API de IA. El usuario decide si copia el prompt a un servicio externo; sus condiciones y privacidad son independientes. No introduzcas datos identificables del alumnado. El almacenamiento local depende del navegador y puede borrarse; exporta bancos para conservar copias.
+
+ESTADO Y LIMITACIONES
+Versión beta. Pruebas de ejecución con parámetros recomendados: 97 generadores, 5.010 combinaciones, 14.920 ejercicios; 87 combinaciones entregan menos de tres actividades distintas. No equivale a validación pedagógica ni curricular completa. Referencias curriculares orientativas de la V2.4; no se asignan códigos automáticamente a las importaciones. El entorno de prueba bloquea file://; la interfaz se probó en Chromium con documento cargado y almacenamiento simulado, incluida la descarga real de Word y JSON. Comprueba en tu equipo la apertura local y GitHub Pages.

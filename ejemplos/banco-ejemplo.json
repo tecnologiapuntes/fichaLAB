@@ -1,0 +1,13 @@
+{
+  "formato": "FICHA-LAB-3",
+  "titulo": "Problemas de la biblioteca",
+  "materia": "matematicas",
+  "curso": 3,
+  "nivel": 3,
+  "contenido": "Problemas matemáticos",
+  "actividades": [
+    {"tipo":"problem","enunciado":"En la biblioteca hay 125 cuentos y llegan 38 nuevos. ¿Cuántos cuentos hay ahora?","solucion":"125 + 38 = 163 cuentos."},
+    {"tipo":"problem","enunciado":"Hay 6 estanterías con 8 libros en cada una. ¿Cuántos libros hay en total?","solucion":"6 × 8 = 48 libros."},
+    {"tipo":"short","enunciado":"63 − 27 =","solucion":"36"}
+  ]
+}
