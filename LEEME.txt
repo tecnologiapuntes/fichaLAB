@@ -1,27 +1,14 @@
-FICHA LAB V2.2 beta — Tecnología Insti
-=====================================
+FICHA LAB V2.3 — Herramientas docentes y cuadernillos
 
-INSTALACIÓN: extrae todo el ZIP y abre index.html. Para GitHub Pages copia todos los archivos y carpetas a la raíz del repositorio. También se ofrece un HTML autocontenido. No necesita registro, API ni backend. Conserva los 97 generadores de la V2.0.1, navegación por curso y contenido, modos curricular y libre, cuadernillos y solucionarios visibles.
+Abrir index.html o publicar todo el contenido del ZIP en GitHub Pages.
+Versión autónoma: FICHA_LAB_V2.3.html (entregada por separado).
 
-V2.1 — CALIDAD DIDÁCTICA Y VISUAL
-- Estilo «Por edad»: Infantil (1.º–2.º), Moderna (3.º–4.º), Clásica (5.º–6.º). Mantiene estilos manuales y añade Accesible. Espacios de trabajo: automático, líneas, cuadrícula, pauta doble o libre. Las operaciones verticales mantienen su formato. Letra y espaciado adaptados.
-- Tipos de actividad configurables: sumas, restas, multiplicaciones, comparación, fracciones visuales, anterior y posterior, descomposición, valor posicional, sílabas, sílaba tónica, género y número (11 generadores). El modo curricular restringe las variantes de mayor exigencia a niveles adecuados.
-- Problemas: cuatro nuevas temáticas (Animales, Viajes, Biblioteca, Vida cotidiana) y cuatro estructuras (comparación, detección de errores, respuesta abierta, interpretación de tabla). Apoyo gráfico para problemas de iniciación de 1.º, con soluciones.
-- Lecturas: 32 textos en total, 18 nuevos originales (tres por curso, con seis preguntas cada uno). Tipología, temática, extensión relativa, tipo y número de preguntas configurables. Preguntas específicas limitadas a los textos etiquetados; máximo disponible por lectura: dos literales o una de cada otra categoría. En caso de combinaciones con pocas lecturas, la web genera menos fichas distintas y avisa. Los textos anteriores se conservan para selección general.
-- Bancos ampliados: 141 entradas de silabificación, 46 dictados, 73 parejas de sinónimos y 70 de antónimos; B/V (37), G/J (36), H (37), R/RR (33). Son entradas de banco, no necesariamente 100% únicas en significado. Se aceptan respuestas alternativas válidas en vocabulario y preguntas abiertas. Se han revisado algunos errores puntuales, no todo el catálogo.
-- Los solucionarios conservan el botón independiente y la opción de impresión individual o conjunta. En fracciones para colorear se muestra la figura resuelta.
+NOVEDADES
+- Cuadernillos: contador de bloques, total de ejercicios por separado.
+- Asistente directo: curso, nivel, modo, materia, búsqueda y cantidad de cada bloque.
+- Evaluaciones: puntuación por bloques y orientaciones editables de corrección.
+- Mis recursos: favoritos, historial de 20 documentos, hasta 30 plantillas, códigos locales de recuperación y códigos de configuración compartibles.
+- Conserva los 97 generadores, solucionarios, editor, presentador y modelos/multinivel.
 
-CURRÍCULO: Orden de 30 de mayo de 2023, Anexo II. https://www.juntadeandalucia.es/boja/2023/104/39
-Se conservan los perfiles orientativos por curso. Los criterios y saberes específicos heredados no han sido contrastados exhaustivamente en esta fase. Los niveles son una propuesta didáctica, no una clasificación oficial. Las actividades orales y abiertas requieren valoración docente.
-
-PRUEBAS V2.1: 5.010 combinaciones habilitadas de curso, dificultad, modo y generador, con parámetros recomendados. 14.920 ejercicios generados, sin errores de ejecución ni valores NaN/undefined en enunciados y respuestas; 87 combinaciones entregaron menos de tres ejercicios distintos debido a bancos limitados. Prueba Chromium con HTML cargado en memoria: lectura filtrada, etiquetas y número de preguntas, problemas visuales de 1.º, fracciones para colorear y solución gráfica, presentador, cuadernillo mixto y solucionarios. Dos documentos de impresión A4 verificados, con ficha y solucionario. La navegación a localhost está bloqueada en el entorno de pruebas; falta probar apertura directa y GitHub Pages. No equivale a validación pedagógica completa.
-
-PENDIENTE: ampliar especialmente los bancos de lectura y Lengua, introducir variantes en el resto de generadores, ampliar preguntas por destreza, revisión curricular y de soluciones exhaustiva, revisión con alumnado. No se incluyen aún los modelos A/B/C/D, editor avanzado, exportación a Word ni asistente IA: corresponden a fases posteriores.
-
-V2.2 beta — Personalización y edición
-- Botón «Modelos y multinivel» en cada ficha o cuadernillo: 2, 3 o 4 modelos, o tres versiones de dificultad (2, 3, 4), con consulta del solucionario e impresión individual o conjunta.
-- Modelo A conserva la ficha original. Los demás intentan mantener la estructura y la configuración. Se avisa si faltan alternativas o hay ejercicios propios conservados. No constituye una prueba de equivalencia psicométrica.
-- «Editar ficha»: instrucciones, ejercicios propios con solución, añadir ejercicios automáticos, reordenar, editar contenido compatible y ajustar el espacio de cada ejercicio. Los gráficos y operaciones estructuradas se regeneran, no se editan libremente.
-- Las lecturas permiten editar texto, preguntas y respuestas; el sistema comprueba el número de respuestas, no su corrección lingüística.
-- Los contenidos personalizados se mantienen en los modelos y no se adaptan automáticamente a los niveles. Las nuevas versiones se mantienen en el diálogo hasta cerrarlo; la ficha original no se altera. Guarda una ficha original en el cuadernillo si deseas conservarla.
-- Se mantienen los bancos, currículo y 97 generadores de la V2.1. Las equivalencias y las progresiones deben revisarse antes de utilizar con alumnado.
+NOTAS
+El historial guarda ejercicios exactos localmente; las plantillas y códigos FL23 comparten parámetros para generar ejercicios nuevos, no actividades propias. No hay sincronización entre dispositivos. El asistente usa parámetros recomendados de cada generador. La revisión curricular y la equivalencia pedagógica siguen pendientes. Si el banco es limitado, puede generar menos ejercicios. Revisa las fichas antes de usarlas. Las puntuaciones y orientaciones de corrección no son criterios curriculares oficiales.
