@@ -1,0 +1,12 @@
+{
+  "httpLocal": false,
+  "almacenamientoSimulado": true,
+  "criterios5": 6,
+  "seleccionInicialVacia": true,
+  "seleccionSinRegenerar": true,
+  "wordSoloSeleccionados": true,
+  "cuadernilloEdicionPersistencia": true,
+  "fichaGuardada": true,
+  "cambioCurso": true,
+  "errores": []
+}

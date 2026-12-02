@@ -1,0 +1,17 @@
+{
+  "source": "BOJA 104, CVE 00284747, páginas 99–118 y 142–160",
+  "sourceSHA256": "3ace14f41e8ff7a8aa509049291afc506982fca41ce848e9e2daac08c1ce927e",
+  "criteria": 233,
+  "saberes": 283,
+  "missing": 0,
+  "changedPriorLiteral": [
+    [
+      "lengua",
+      "3",
+      "4.2.a",
+      "Analizar e interpretar, de manera acompañada, el contenido y aspectos formales y no formales elementales de textos escritos y multimodales, valorando su contenido y estructura e iniciando la evaluación de su calidad, fiabilidad e idoneidad en función del propósito de lectura.",
+      "Analizar e interpretar, de manera acompañada, el contenido y aspectos formales y no verbales elementales de textos escritos y multimodales, valorando su contenido y estructura e iniciando la evaluación de su calidad, fiabilidad e idoneidad en función del propósito de lectura."
+    ]
+  ],
+  "normalization": "Espacios, saltos y guiones de final de línea. Sin revisión humana palabra por palabra."
+}

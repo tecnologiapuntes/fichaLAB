@@ -1,3 +1,7 @@
+FICHA LAB V4.3.3 BETA — CURRÍCULO ÍNTEGRO
+=========================================
+PUBLICACIÓN: copiar los archivos y carpetas de este ZIP en el repositorio y recargar con Ctrl+F5.
+
 FICHA LAB V4.3 BETA — BANCO VISUAL AMPLIADO
 ===========================================
 PUBLICACIÓN: Descomprimir y copiar el contenido de este ZIP en la raíz (o carpeta de publicación configurada) del repositorio GitHub Pages, conservando js/, css/ y assets/. Hacer commit y push. Abrir la URL de Pages, recargar con Ctrl+F5 y comprobar el pie V4.3 beta. Conservar una copia anterior y exportar los materiales importantes antes de actualizar. No se modifican las claves de almacenamiento ni los 119 identificadores de generadores. El archivo HTML autónomo se entrega por separado.
@@ -103,3 +107,8 @@ ESTADO Y LIMITACIONES
 Versión beta. Pruebas de ejecución con parámetros recomendados: 97 generadores, 5.010 combinaciones, 14.920 ejercicios; 87 combinaciones entregan menos de tres actividades distintas. No equivale a validación pedagógica ni curricular completa. Referencias curriculares orientativas de la V2.4; no se asignan códigos automáticamente a las importaciones. El entorno de prueba bloquea file://; la interfaz se probó en Chromium con documento cargado y almacenamiento simulado, incluida la descarga real de Word y JSON. Comprueba en tu equipo la apertura local y GitHub Pages.
 
 V4.3.1 — Revisión curricular. Base independiente curriculo-oficial.json: 283 saberes, 233 criterios por curso, relaciones transcritas de las tablas del Anexo II de la Orden de 30/05/2023 (BOJA 104, CVE 00284747). Descripciones abreviadas salvo los textos literales incluidos expresamente. Los enlaces BOJA remiten a la página del criterio. La selección de saberes por generador y las prioridades son propuestas didácticas; no equivalen a evaluación completa. No se inventan vinculaciones ausentes: MAT.2.A.2.6, MAT.2.F.2.7, MAT.3.A.4.4, MAT.3.C.2.2; tampoco figura 2.3.a de Matemáticas de tercero en la tabla consultada. El repaso muestra referencias del contenido principal. Revisión docente necesaria. Auditoría reproducible: node pruebas/curriculo431.cjs y node pruebas/auditoria.cjs. Generadores y bancos conservados.
+
+V4.3.2 — Selección docente de criterios. Casillas sin marcar al inicio, selección por bloque y curso. Los criterios marcados se guardan en los materiales y se exportan cuando se activa el currículo. Los materiales antiguos sin selección no incluyen criterios automáticamente. Los contenidos y la base normativa permanecen iguales.
+
+
+V4.3.3 — Currículo íntegro: 233 criterios y 283 saberes de Lengua y Matemáticas, extraídos del PDF oficial aportado (BOJA 104, CVE 00284747, páginas 99–118 y 142–160). Desplegables cerrados, casillas independientes, exportación por códigos, resumen o texto oficial. Se normalizaron espacios y guiones de final de línea; se mantiene la redacción del documento, incluso erratas de origen. Se conserva la selección didáctica anterior; no implica evaluación integral. El CSV curriculo-textos-integros.csv permite revisar cada texto y página. El PDF original no se incluye en el ZIP; fuente: https://www.juntadeandalucia.es/eboja/2023/104/BOJA23-104-00208-9731-01_00284747.pdf.

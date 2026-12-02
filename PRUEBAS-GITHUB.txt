@@ -11,3 +11,7 @@ FICHA LAB V4.3 — PRUEBAS EN GITHUB PAGES
 9. Si hay un fallo, anota URL, generador, curso, nivel, modo, tipo de ficha y categoría; adjunta captura del ejercicio y solución.
 
 V4.3.1: Información y publicidad de 5º: deben aparecer 4.2.a, 5.1.a, 6.1.a, 6.2.a, 6.3.a y 7.1.a; en 6º, los correspondientes .b. Divisibilidad y coordenadas 5º/6º: ausencia de relación expresa y propuesta separada. Comprobar que se pueden incluir referencias en la ficha y/o solucionario al exportar a Word o PDF. En repaso se avisa de que se muestra el contenido principal. No usar la referencia como acreditación completa del criterio.
+
+V4.3.2: Información y publicidad de 5.º: marcar 4.2.a y 6.1.a, exportar Word/impresión con currículo y comprobar que no aparecen otros códigos. Cambiar a 6.º: ninguna casilla marcada, criterios .b. Añadir a cuadernillo, editar selección de cada bloque, guardar y reabrir material.
+
+V4.3.3: comprobar texto oficial de 4.2.a de Lengua de 5.º (dice «no verbales»), cambiar a 6.º, abrir criterio y saber de Sumas, seleccionar dos criterios y exportar Word/PDF en los tres formatos. Comprobar que los no seleccionados no se incluyen como criterios seleccionados.

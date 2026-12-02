@@ -1,0 +1,11 @@
+{
+  "Códigos": true,
+  "Resumen": true,
+  "Texto oficial disponible": true,
+  "criteriosYsaberesDesplegables": true,
+  "cerradosPorDefecto": true,
+  "seleccionConservada": true,
+  "cambioCurso": true,
+  "almacenamientoSimulado": true,
+  "errores": []
+}
