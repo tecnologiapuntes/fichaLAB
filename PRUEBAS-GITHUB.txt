@@ -9,3 +9,5 @@ FICHA LAB V4.3 — PRUEBAS EN GITHUB PAGES
 7. Guarda ficha, crea un cuadernillo con dos bloques, comprueba solucionario, cuatro modelos, Word con imágenes y vista previa PDF en color y blanco y negro. Recarga y comprueba la conservación de materiales.
 8. Modo curricular: comprueba que porcentajes formales no se ofrecen en 2.º y sí en 5.º/6.º. El modo libre permite salir de la recomendación. Ver vinculación curricular: no se confunde asociación con evidencia de evaluación.
 9. Si hay un fallo, anota URL, generador, curso, nivel, modo, tipo de ficha y categoría; adjunta captura del ejercicio y solución.
+
+V4.3.1: Información y publicidad de 5º: deben aparecer 4.2.a, 5.1.a, 6.1.a, 6.2.a, 6.3.a y 7.1.a; en 6º, los correspondientes .b. Divisibilidad y coordenadas 5º/6º: ausencia de relación expresa y propuesta separada. Comprobar que se pueden incluir referencias en la ficha y/o solucionario al exportar a Word o PDF. En repaso se avisa de que se muestra el contenido principal. No usar la referencia como acreditación completa del criterio.
