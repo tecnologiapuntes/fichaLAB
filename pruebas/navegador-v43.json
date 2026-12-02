@@ -1,0 +1,20 @@
+{
+  "local": false,
+  "localError": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/FICHA_LAB_V4.3_beta.html\nCall log:\n  - navigating to \"file:///mnt/data/FICHA_LAB_V4.3_beta.html\", waiting until \"load\"\n",
+  "http": false,
+  "httpError": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:36761/index.html\nCall log:\n  - navigating to \"http://127.0.0.1:36761/index.html\", waiting until \"load\"\n",
+  "storageMock": true,
+  "gallery": true,
+  "vocales40": true,
+  "models": true,
+  "imagenes40": true,
+  "silabas": true,
+  "word": true,
+  "tonica": true,
+  "generonumero": true,
+  "conteo": true,
+  "agrupaciones": true,
+  "repartos": true,
+  "bundle": true,
+  "errors": []
+}

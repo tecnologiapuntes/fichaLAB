@@ -1,0 +1,29 @@
+{
+  "total": 453,
+  "anterior": 106,
+  "nuevos": 347,
+  "categorias": {
+    "Animales": 87,
+    "Alimentos": 75,
+    "Escuela y casa": 77,
+    "Naturaleza": 47,
+    "Transportes": 39,
+    "Ropa y juguetes": 43,
+    "Deportes": 17,
+    "Instrumentos": 7,
+    "Cuerpo humano": 14,
+    "Edificios y lugares": 18,
+    "Herramientas y oficios": 29
+  },
+  "lexicos": 344,
+  "descartados_sin_grafico": [
+    [
+      "maracas",
+      "1fa87"
+    ],
+    [
+      "pala de jardín",
+      "1fa8f"
+    ]
+  ]
+}

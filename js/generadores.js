@@ -149,7 +149,7 @@ variant('tonica','Identifica la sílaba tónica o su posición.', ['Variado','Id
 // Normalización, límites y deduplicación.
 function normalize(c){return {...c,course:Math.max(1,Math.min(6,Number(c.course)||3)),level:Math.max(1,Math.min(5,Number(c.level)||3)),digits:c.digits==='Automático'?null:c.digits}}
 function one(id,c){let g=G.find(x=>x.id===id);if(!g)throw new Error('Generador desconocido');let e=g.fn(C.normalize(g,normalize(c)));if(e.fix){let [a,b]=e.q.match(/\d+/g).map(Number);e.a=String(a*b);delete e.fix}return e}
-function generate(id,c,count){let items=[],seen=new Set(),tries=0;count=Math.max(1,Math.min(40,Number(count)||1));while(items.length<count&&tries++<count*35){let e=one(id,c),key=e.q+(e.graphic||'')+(e.kind==='writing'?e.a:'');if(seen.has(key))continue;seen.add(key);items.push(e)}return items}
+function generate(id,c,count){let items=[],seen=new Set(),tries=0;count=Math.max(1,Math.min(40,Number(count)||1));while(items.length<count&&tries++<count*35){let e=one(id,c),key=window.FICHA.itemKey?window.FICHA.itemKey(e):JSON.stringify([e.q,e.graphic||'',e.passage||'',e.questions||[]]);if(seen.has(key))continue;seen.add(key);items.push(e)}return items}
 for(let g of G){g.min=C.min(g);if(g.id==='relojes')g.group='Tiempo y calendario';if(g.id==='dinero')g.group='Dinero';if(g.id==='mental')g.group='Cálculo mental';if(g.id==='caligrafia')g.group='Caligrafía';if(g.id==='dictados')g.group='Dictados';if(g.id==='lectura')g.group='Comprensión lectora'}
 window.FICHA={catalog:G,generate,one,escape};
 })();

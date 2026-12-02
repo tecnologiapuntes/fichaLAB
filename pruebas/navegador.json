@@ -1,0 +1,21 @@
+{
+  "tested": {
+    "figuras": "5 ejercicios · 1.º Primaria",
+    "mitades": "5 ejercicios · 1.º Primaria",
+    "patrones": "5 ejercicios · 1.º Primaria",
+    "medidas": "5 ejercicios · 1.º Primaria",
+    "descomponer": "5 ejercicios · 1.º Primaria",
+    "literatura": "5 ejercicios · 1.º Primaria",
+    "diversidad": "5 ejercicios · 1.º Primaria",
+    "revision": "5 ejercicios · 5.º Primaria",
+    "medios": "5 ejercicios · 5.º Primaria",
+    "polisemia": "5 ejercicios · 5.º Primaria",
+    "vocales40": "5 ejercicios · 1.º Primaria"
+  },
+  "errors": [],
+  "local": false,
+  "storageMock": true,
+  "models": 4,
+  "docx": true,
+  "bundleStored": true
+}

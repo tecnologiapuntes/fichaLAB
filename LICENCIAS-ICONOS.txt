@@ -2,3 +2,5 @@ Twemoji graphics © Twitter, Inc. and contributors — CC BY 4.0 — https://git
 
 Origen de los contornos: https://github.com/mozilla/twemoji-colr/blob/master/LICENSE.md
 Los gráficos originales de FICHA LAB anteriores se conservan. No contiene archivos de fuente ni iconos de Flaticon.
+
+V4.3: se añaden 347 gráficos de la misma procedencia, convertidos a contornos SVG y normalizados a 100 × 100. Los nombres, categorías y metadatos lingüísticos son añadidos de FICHA LAB. No se distribuyen archivos de fuente.

@@ -1,0 +1,11 @@
+FICHA LAB V4.3 — PRUEBAS EN GITHUB PAGES
+========================================
+1. Publicación: abre tu URL de Pages, Ctrl+F5, comprueba pie V4.3 beta, sin contadores en Cuadernillos. No borres datos del navegador. Si cambias de dominio, los materiales locales no se transfieren automáticamente; exporta e importa los importantes.
+2. V4.2 (5 ejercicios, nivel 3, modo curricular): Matemáticas: Figuras planas 1.º, Patrones y reglas 2.º, Mitades y cuartos 2.º, Longitud, masa y capacidad 3.º, Descomposición 1.º. Lengua: Cuentos, poemas y fábulas 3.º, Lenguas y variedades 3.º, Revisión de textos 4.º, Información y publicidad 5.º, Polisemia 5.º. Comprueba variedad, respuestas y coherencia. Pide 10 en los generadores que lo permitan; si hay límite, debe avisar sin duplicar ni cambiar de curso.
+3. V4.3: Banco visual y créditos (pie), 453 dibujos, busca jirafa y lapiz, cambia a Cuerpo humano, filtro inicial M. Comprueba nombres y filtros.
+4. Vocales y consonantes 1.º, nivel 5, ficha completa, Animales, 5 ejercicios; todos con dibujo. Palabras con dibujos 2.º, nivel 3, Repaso de contenidos, Alimentos, 5; todos con dibujo.
+5. Separación de sílabas 2.º, nivel 3, Banco de palabras Con dibujos, Cuerpo humano, ficha completa, 5 ejercicios. Sílaba tónica 3.º, nivel 3, Con dibujos, Naturaleza. Género y número 3.º, nivel 4, Con dibujos, Escuela y casa. Comprueba sílabas, género, tónica y soluciones.
+6. Conteo de objetos 1.º nivel 2, Animales. Agrupaciones y sumas repetidas 2.º nivel 3, Alimentos. Repartos iguales 2.º nivel 3, Transportes. Comprueba número de objetos, enunciado y solución. Cambia a Puntos.
+7. Guarda ficha, crea un cuadernillo con dos bloques, comprueba solucionario, cuatro modelos, Word con imágenes y vista previa PDF en color y blanco y negro. Recarga y comprueba la conservación de materiales.
+8. Modo curricular: comprueba que porcentajes formales no se ofrecen en 2.º y sí en 5.º/6.º. El modo libre permite salir de la recomendación. Ver vinculación curricular: no se confunde asociación con evidencia de evaluación.
+9. Si hay un fallo, anota URL, generador, curso, nivel, modo, tipo de ficha y categoría; adjunta captura del ejercicio y solución.

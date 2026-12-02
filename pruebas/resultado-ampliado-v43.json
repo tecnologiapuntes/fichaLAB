@@ -1,0 +1,6592 @@
+{
+  "cases": 10253,
+  "items": 97833,
+  "short": 728,
+  "duplicates": 0,
+  "bad": 0,
+  "check": 3186,
+  "errors": [],
+  "limited": {
+    "anterior": 1,
+    "series": 1,
+    "relojes": 8,
+    "piramides": 2,
+    "sinonimos": 11,
+    "sustantivos": 15,
+    "verbos": 14,
+    "caligrafia": 16,
+    "potencias": 16,
+    "compras": 1,
+    "cuerpos": 60,
+    "angulos": 50,
+    "incognitas": 1,
+    "cz": 55,
+    "cqu": 55,
+    "puntuacion": 20,
+    "determinantes": 14,
+    "pronombres": 50,
+    "tiempos": 45,
+    "sujeto": 40,
+    "concordancia": 55,
+    "derivacion": 40,
+    "conectores": 50,
+    "generosliterarios": 40,
+    "trazos40": 48,
+    "signos40": 12,
+    "conjunciones40": 8
+  },
+  "shortRows": [
+    {
+      "id": "anterior",
+      "course": 1,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "series",
+      "course": 1,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "relojes",
+      "course": 3,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": "Ficha competencial",
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "relojes",
+      "course": 3,
+      "level": 5,
+      "mode": "Libre",
+      "dm": "Ficha competencial",
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "relojes",
+      "course": 4,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": "Ficha competencial",
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "relojes",
+      "course": 4,
+      "level": 5,
+      "mode": "Libre",
+      "dm": "Ficha competencial",
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "relojes",
+      "course": 5,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": "Ficha competencial",
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "relojes",
+      "course": 5,
+      "level": 5,
+      "mode": "Libre",
+      "dm": "Ficha competencial",
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "relojes",
+      "course": 6,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": "Ficha competencial",
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "relojes",
+      "course": 6,
+      "level": 5,
+      "mode": "Libre",
+      "dm": "Ficha competencial",
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "piramides",
+      "course": 1,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "piramides",
+      "course": 1,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "sinonimos",
+      "course": 1,
+      "level": 3,
+      "mode": "Libre",
+      "dm": "Ficha competencial",
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sinonimos",
+      "course": 2,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": "Ficha competencial",
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sinonimos",
+      "course": 2,
+      "level": 3,
+      "mode": "Libre",
+      "dm": "Ficha competencial",
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sinonimos",
+      "course": 3,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": "Ficha competencial",
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sinonimos",
+      "course": 3,
+      "level": 3,
+      "mode": "Libre",
+      "dm": "Ficha competencial",
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sinonimos",
+      "course": 4,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": "Ficha competencial",
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sinonimos",
+      "course": 4,
+      "level": 3,
+      "mode": "Libre",
+      "dm": "Ficha competencial",
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sinonimos",
+      "course": 5,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": "Ficha competencial",
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sinonimos",
+      "course": 5,
+      "level": 3,
+      "mode": "Libre",
+      "dm": "Ficha competencial",
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sinonimos",
+      "course": 6,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": "Ficha competencial",
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sinonimos",
+      "course": 6,
+      "level": 3,
+      "mode": "Libre",
+      "dm": "Ficha competencial",
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sustantivos",
+      "course": 1,
+      "level": 1,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sustantivos",
+      "course": 1,
+      "level": 2,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "sustantivos",
+      "course": 1,
+      "level": 3,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "sustantivos",
+      "course": 1,
+      "level": 4,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "sustantivos",
+      "course": 1,
+      "level": 5,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "sustantivos",
+      "course": 2,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": "Práctica rápida",
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "sustantivos",
+      "course": 2,
+      "level": 5,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "sustantivos",
+      "course": 3,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": "Práctica rápida",
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "sustantivos",
+      "course": 3,
+      "level": 5,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "sustantivos",
+      "course": 4,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": "Práctica rápida",
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "sustantivos",
+      "course": 4,
+      "level": 5,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "sustantivos",
+      "course": 5,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": "Práctica rápida",
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "sustantivos",
+      "course": 5,
+      "level": 5,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "sustantivos",
+      "course": 6,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": "Práctica rápida",
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "sustantivos",
+      "course": 6,
+      "level": 5,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "verbos",
+      "course": 1,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "verbos",
+      "course": 1,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "verbos",
+      "course": 1,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "verbos",
+      "course": 1,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "verbos",
+      "course": 1,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "verbos",
+      "course": 2,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "verbos",
+      "course": 3,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "verbos",
+      "course": 3,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "verbos",
+      "course": 4,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "verbos",
+      "course": 4,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "verbos",
+      "course": 5,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "verbos",
+      "course": 5,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "verbos",
+      "course": 6,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "verbos",
+      "course": 6,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "caligrafia",
+      "course": 1,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "caligrafia",
+      "course": 1,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "caligrafia",
+      "course": 1,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "caligrafia",
+      "course": 1,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "caligrafia",
+      "course": 1,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "caligrafia",
+      "course": 1,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "caligrafia",
+      "course": 2,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "caligrafia",
+      "course": 2,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "caligrafia",
+      "course": 3,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "caligrafia",
+      "course": 3,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "caligrafia",
+      "course": 4,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "caligrafia",
+      "course": 4,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "caligrafia",
+      "course": 5,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "caligrafia",
+      "course": 5,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "caligrafia",
+      "course": 6,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "caligrafia",
+      "course": 6,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "potencias",
+      "course": 1,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "potencias",
+      "course": 1,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "potencias",
+      "course": 2,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "potencias",
+      "course": 2,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "potencias",
+      "course": 3,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "potencias",
+      "course": 3,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "potencias",
+      "course": 4,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "potencias",
+      "course": 4,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "potencias",
+      "course": 5,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "potencias",
+      "course": 5,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "potencias",
+      "course": 5,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "potencias",
+      "course": 5,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "potencias",
+      "course": 6,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "potencias",
+      "course": 6,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "potencias",
+      "course": 6,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "potencias",
+      "course": 6,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "compras",
+      "course": 1,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 1,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 1,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 1,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 1,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 1,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 1,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 1,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 1,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 1,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 1,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 2,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 2,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 2,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 2,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 2,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 2,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 2,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 2,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 2,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 2,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 3,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 3,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 3,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 3,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 3,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 3,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 3,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 3,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 3,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 3,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 4,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 4,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 4,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 4,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 4,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 4,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 4,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 4,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 4,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 4,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 5,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 5,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 5,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 5,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 5,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 5,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 5,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 5,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 5,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 5,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 6,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 6,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 6,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 6,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 6,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 6,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 6,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 6,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 6,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "cuerpos",
+      "course": 6,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 1,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 1,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 1,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 1,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 1,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 2,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 2,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 2,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 2,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 2,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 3,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 3,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 3,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 3,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 3,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 3,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 3,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 3,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 3,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 3,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 4,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 4,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 4,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 4,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 4,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 4,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 4,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 4,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 4,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 4,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 5,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 5,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 5,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 5,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 5,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 5,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 5,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 5,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 5,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 5,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 6,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 6,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 6,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 6,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 6,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 6,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 6,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 6,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 6,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "angulos",
+      "course": 6,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "incognitas",
+      "course": 1,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 1,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 1,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 1,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 1,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 1,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 2,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 2,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 2,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 2,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 2,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 2,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 2,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 2,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 2,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 2,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 3,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 3,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 3,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 3,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 3,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 3,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 3,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 3,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 3,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 3,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 4,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 4,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 4,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 4,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 4,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 4,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 4,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 4,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 4,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 4,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 5,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 5,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 5,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 5,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 5,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 5,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 5,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 5,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 5,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 5,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 6,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 6,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 6,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 6,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 6,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 6,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 6,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 6,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 6,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cz",
+      "course": 6,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 1,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 1,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 1,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 1,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 1,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 2,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 2,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 2,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 2,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 2,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 2,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 2,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 2,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 2,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 2,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 3,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 3,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 3,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 3,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 3,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 3,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 3,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 3,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 3,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 3,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 4,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 4,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 4,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 4,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 4,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 4,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 4,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 4,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 4,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 4,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 5,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 5,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 5,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 5,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 5,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 5,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 5,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 5,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 5,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 5,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 6,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 6,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 6,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 6,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 6,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 6,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 6,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 6,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 6,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "cqu",
+      "course": 6,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "puntuacion",
+      "course": 1,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "puntuacion",
+      "course": 1,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "puntuacion",
+      "course": 1,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "puntuacion",
+      "course": 1,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "puntuacion",
+      "course": 1,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "puntuacion",
+      "course": 1,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "puntuacion",
+      "course": 1,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "puntuacion",
+      "course": 1,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "puntuacion",
+      "course": 1,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "puntuacion",
+      "course": 1,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "puntuacion",
+      "course": 2,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "puntuacion",
+      "course": 2,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "puntuacion",
+      "course": 3,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "puntuacion",
+      "course": 3,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "puntuacion",
+      "course": 4,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "puntuacion",
+      "course": 4,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "puntuacion",
+      "course": 5,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "puntuacion",
+      "course": 5,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "puntuacion",
+      "course": 6,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "puntuacion",
+      "course": 6,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "determinantes",
+      "course": 1,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "determinantes",
+      "course": 1,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "determinantes",
+      "course": 1,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "determinantes",
+      "course": 1,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "determinantes",
+      "course": 1,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 7,
+      "requested": 10
+    },
+    {
+      "id": "determinantes",
+      "course": 2,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "determinantes",
+      "course": 3,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "determinantes",
+      "course": 3,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "determinantes",
+      "course": 4,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "determinantes",
+      "course": 4,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "determinantes",
+      "course": 5,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "determinantes",
+      "course": 5,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "determinantes",
+      "course": 6,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "determinantes",
+      "course": 6,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 1,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 1,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 1,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 1,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 1,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 2,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 2,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 2,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 2,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 2,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 3,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 3,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 3,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 3,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 3,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 3,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 3,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 3,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 3,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 3,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 4,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 4,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 4,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 4,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 4,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 4,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 4,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 4,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 4,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 4,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 5,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 5,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 5,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 5,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 5,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 5,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 5,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 5,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 5,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 5,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 6,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 6,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 6,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 6,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 6,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 6,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 6,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 6,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 6,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "pronombres",
+      "course": 6,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 1,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 1,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 1,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 1,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 1,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 2,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 2,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 2,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 2,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 2,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 3,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 3,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 3,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 3,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 3,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 4,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 4,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 4,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 4,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 4,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 4,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 4,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 4,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 4,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 4,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 5,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 5,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 5,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 5,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 5,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 5,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 5,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 5,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 5,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 5,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 6,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 6,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 6,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 6,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 6,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 6,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 6,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 6,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 6,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "tiempos",
+      "course": 6,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 1,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 1,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 1,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 1,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 1,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 2,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 2,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 2,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 2,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 2,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 3,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 3,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 3,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 3,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 3,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 4,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 4,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 4,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 4,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 4,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 5,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 5,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 5,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 5,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 5,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 5,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 5,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 5,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 5,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 5,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 6,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 6,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 6,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 6,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 6,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 6,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 6,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 6,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 6,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "sujeto",
+      "course": 6,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 1,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 1,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 1,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 1,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 1,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 2,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 2,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 2,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 2,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 2,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 2,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 2,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 2,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 2,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 2,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 3,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 3,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 3,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 3,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 3,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 3,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 3,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 3,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 3,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 3,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 4,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 4,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 4,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 4,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 4,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 4,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 4,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 4,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 4,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 4,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 5,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 5,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 5,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 5,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 5,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 5,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 5,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 5,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 5,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 5,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 6,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 6,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 6,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 6,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 6,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 6,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 6,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 6,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 6,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "concordancia",
+      "course": 6,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 1,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 1,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 1,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 1,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 1,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 2,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 2,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 2,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 2,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 2,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 3,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 3,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 3,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 3,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 3,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 4,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 4,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 4,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 4,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 4,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 5,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 5,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 5,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 5,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 5,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 5,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 5,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 5,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 5,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 5,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 6,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 6,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 6,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 6,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 6,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 6,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 6,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 6,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 6,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "derivacion",
+      "course": 6,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 6,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 1,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 1,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 1,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 1,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 1,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 2,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 2,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 2,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 2,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 2,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 3,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 3,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 3,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 3,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 3,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 3,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 3,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 3,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 3,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 3,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 4,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 4,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 4,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 4,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 4,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 4,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 4,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 4,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 4,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 4,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 5,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 5,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 5,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 5,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 5,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 5,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 5,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 5,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 5,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 5,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 6,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 6,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 6,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 6,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 6,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 6,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 6,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 6,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 6,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "conectores",
+      "course": 6,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 1,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 1,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 1,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 1,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 1,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 2,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 2,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 2,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 2,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 2,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 3,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 3,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 3,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 3,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 3,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 4,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 4,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 4,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 4,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 4,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 5,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 5,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 5,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 5,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 5,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 5,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 5,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 5,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 5,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 5,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 6,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 6,
+      "level": 1,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 6,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 6,
+      "level": 2,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 6,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 6,
+      "level": 3,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 6,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 6,
+      "level": 4,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 6,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "generosliterarios",
+      "course": 6,
+      "level": 5,
+      "mode": "Libre",
+      "dm": null,
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 1,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": "Ficha didáctica completa",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 1,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 1,
+      "level": 1,
+      "mode": "Libre",
+      "dm": "Ficha didáctica completa",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 1,
+      "level": 1,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 1,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 1,
+      "level": 2,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 1,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 1,
+      "level": 3,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 1,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 1,
+      "level": 4,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 1,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 1,
+      "level": 5,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 2,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": "Ficha didáctica completa",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 2,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 2,
+      "level": 1,
+      "mode": "Libre",
+      "dm": "Ficha didáctica completa",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 2,
+      "level": 1,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 2,
+      "level": 2,
+      "mode": "Curricular",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 2,
+      "level": 2,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 2,
+      "level": 3,
+      "mode": "Curricular",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 2,
+      "level": 3,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 2,
+      "level": 4,
+      "mode": "Curricular",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 2,
+      "level": 4,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 2,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 2,
+      "level": 5,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 3,
+      "level": 1,
+      "mode": "Libre",
+      "dm": "Ficha didáctica completa",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 3,
+      "level": 1,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 3,
+      "level": 2,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 3,
+      "level": 3,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 3,
+      "level": 4,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 3,
+      "level": 5,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 4,
+      "level": 1,
+      "mode": "Libre",
+      "dm": "Ficha didáctica completa",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 4,
+      "level": 1,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 4,
+      "level": 2,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 4,
+      "level": 3,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 4,
+      "level": 4,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 4,
+      "level": 5,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 5,
+      "level": 1,
+      "mode": "Libre",
+      "dm": "Ficha didáctica completa",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 5,
+      "level": 1,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 5,
+      "level": 2,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 5,
+      "level": 3,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 5,
+      "level": 4,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 5,
+      "level": 5,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 6,
+      "level": 1,
+      "mode": "Libre",
+      "dm": "Ficha didáctica completa",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 6,
+      "level": 1,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 6,
+      "level": 2,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 6,
+      "level": 3,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 6,
+      "level": 4,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "trazos40",
+      "course": 6,
+      "level": 5,
+      "mode": "Libre",
+      "dm": "Práctica rápida",
+      "n": 5,
+      "requested": 10
+    },
+    {
+      "id": "signos40",
+      "course": 1,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": "Ficha didáctica completa",
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "signos40",
+      "course": 1,
+      "level": 5,
+      "mode": "Libre",
+      "dm": "Ficha didáctica completa",
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "signos40",
+      "course": 2,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": "Ficha didáctica completa",
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "signos40",
+      "course": 2,
+      "level": 5,
+      "mode": "Libre",
+      "dm": "Ficha didáctica completa",
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "signos40",
+      "course": 3,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": "Ficha didáctica completa",
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "signos40",
+      "course": 3,
+      "level": 5,
+      "mode": "Libre",
+      "dm": "Ficha didáctica completa",
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "signos40",
+      "course": 4,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": "Ficha didáctica completa",
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "signos40",
+      "course": 4,
+      "level": 5,
+      "mode": "Libre",
+      "dm": "Ficha didáctica completa",
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "signos40",
+      "course": 5,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": "Ficha didáctica completa",
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "signos40",
+      "course": 5,
+      "level": 5,
+      "mode": "Libre",
+      "dm": "Ficha didáctica completa",
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "signos40",
+      "course": 6,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": "Ficha didáctica completa",
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "signos40",
+      "course": 6,
+      "level": 5,
+      "mode": "Libre",
+      "dm": "Ficha didáctica completa",
+      "n": 9,
+      "requested": 10
+    },
+    {
+      "id": "conjunciones40",
+      "course": 1,
+      "level": 5,
+      "mode": "Libre",
+      "dm": "Ficha didáctica completa",
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "conjunciones40",
+      "course": 2,
+      "level": 5,
+      "mode": "Libre",
+      "dm": "Ficha didáctica completa",
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "conjunciones40",
+      "course": 3,
+      "level": 5,
+      "mode": "Libre",
+      "dm": "Ficha didáctica completa",
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "conjunciones40",
+      "course": 4,
+      "level": 5,
+      "mode": "Libre",
+      "dm": "Ficha didáctica completa",
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "conjunciones40",
+      "course": 5,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": "Ficha didáctica completa",
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "conjunciones40",
+      "course": 5,
+      "level": 5,
+      "mode": "Libre",
+      "dm": "Ficha didáctica completa",
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "conjunciones40",
+      "course": 6,
+      "level": 5,
+      "mode": "Curricular",
+      "dm": "Ficha didáctica completa",
+      "n": 8,
+      "requested": 10
+    },
+    {
+      "id": "conjunciones40",
+      "course": 6,
+      "level": 5,
+      "mode": "Libre",
+      "dm": "Ficha didáctica completa",
+      "n": 8,
+      "requested": 10
+    }
+  ]
+}
