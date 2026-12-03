@@ -1,0 +1,13 @@
+{
+  "inicial": true,
+  "solucionario": true,
+  "word_imagenes": 4,
+  "modelos": 4,
+  "cuadernillo": true,
+  "caligrafia": true,
+  "silabas": true,
+  "ortografia": true,
+  "dictado": true,
+  "habitual": true,
+  "errores": []
+}

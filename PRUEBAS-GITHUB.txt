@@ -35,3 +35,12 @@ V4.5 — PRUEBAS PRIORITARIAS
 7. Número desconocido: Balanza de igualdad. Perímetros y Áreas: Figuras en cuadrícula. Ángulos: Transportador graduado.
 8. Generar cuatro modelos, imprimir/guardar PDF y exportar Word (activar criterio elegido), guardar una ficha y reabrirla; añadir dos bloques a un cuadernillo. Revisar también recortables V4.4 y fichas de vocales V4.3.
 9. Abrir HTML autónomo sin Internet y generar una ficha. Comprobar almacenamiento real en GitHub. El entorno de pruebas no permitió navegar a servidor local ni se verificó la impresión en papel.
+
+V4.6 — PRUEBAS NUEVAS
+1. Vocales y consonantes: 1.º, nivel 3, Aprendizaje focalizado, M, Ambas, Identificar inicial, 2 actividades. Revisar dibujos y nombres del solucionario.
+2. Letras y sonidos: seleccionar M y Reconocer; cambiar a P y regenerar. Comprobar que solo el objetivo elegido se busca.
+3. Caligrafía: 1.º, M, Ambas, Repasar y copiar; 1 actividad. Comprobar modelo, contorno punteado y espacio libre para copia.
+4. Sílabas directas: 1.º, ma, Completar con modelo. Sílabas inversas: al; trabadas: bra (curso recomendado). Revisar palabras y soluciones.
+5. G/GU/GÜ: 3.º, GÜE/GÜI, Completar con la regla. B/V: 3.º, B ante R, Dictado focalizado. Comprobar que las palabras del dictado solo están en el solucionario.
+6. Seleccionar una letra o sílaba poco frecuente y solicitar cinco actividades. Si el banco es insuficiente debe aparecer aviso y no sustituir el objetivo por otro.
+7. Volver a Habitual, confirmar que se recuperan las opciones anteriores. Probar criterios, Word, PDF, modelos, cuadernillos y guardar/reabrir material.
