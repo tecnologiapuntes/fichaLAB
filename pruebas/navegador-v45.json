@@ -1,0 +1,14 @@
+{
+  "bloques": true,
+  "fondo_solucionario": true,
+  "x_solucionario": true,
+  "x_exportar": true,
+  "modelos": 4,
+  "esc_modelos": true,
+  "x_banco": true,
+  "fondo_editor": true,
+  "recipientes": true,
+  "word_imagenes": 4,
+  "html_autonomo_cargado": true,
+  "errores": []
+}

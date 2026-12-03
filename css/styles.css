@@ -42,3 +42,10 @@
 
 /* V4.4: tarjetas de gran formato en papel y pantalla. */
 .sheet .graphic.visual44{width:100%;max-width:none;margin:8px 0}.sheet .graphic.visual44 svg{display:block;width:100%;max-width:none;max-height:360px!important}.presenter .graphic.visual44{max-width:90%}.presenter .graphic.visual44 svg{max-height:56vh!important}.sheet .exercise.puzzle:has(.visual44){break-inside:avoid;page-break-inside:avoid}.sheet .graphic.visual44 svg text{font-family:Arial,sans-serif}@media print{#print-area .sheet .graphic.visual44 svg{max-height:89mm!important;width:100%}#print-area .sheet .exercise.puzzle:has(.visual44){break-inside:avoid;page-break-inside:avoid}}
+
+/* V4.5 · Cierre uniforme de ventanas */
+.dialog-header45{position:relative;padding-right:66px!important;flex-shrink:0}
+.dialog-close45{position:absolute;top:10px;right:12px;width:40px;height:40px;display:grid;place-items:center;line-height:1;font-size:30px;font-weight:600;background:#fff;color:#17334b;border:1px solid #c6d4df;border-radius:10px;cursor:pointer;z-index:4}
+.dialog-close45:hover{background:#e5edf2}.dialog-close45:focus-visible{outline:3px solid #187a64;outline-offset:2px}
+.dialog-corner45{padding-top:52px!important}.dialog-header45 [hidden]{display:none!important}
+@media(max-width:600px){.dialog-header45{padding-right:60px!important}.dialog-close45{right:8px;top:8px}}

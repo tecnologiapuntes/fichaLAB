@@ -24,3 +24,14 @@ V4.4 — NUEVAS PRUEBAS (además de las anteriores)
 5. Marca un criterio curricular, genera Word/PDF con texto oficial íntegro y comprueba que solo aparecen los marcados. Prueba guardar ficha y añadir al cuadernillo.
 6. Genera modelos A/B/C/D y comprueba que se mantienen los formatos. Prueba volver a Habitual: deben reaparecer los controles anteriores.
 7. Abre el HTML autónomo sin conexión, genera una actividad y comprueba los dibujos. En GitHub refresca con Ctrl+F5 y verifica V4.4 beta en el pie.
+
+V4.5 — PRUEBAS PRIORITARIAS
+1. Pie de página V4.5 beta; abrir solucionario, Word, modelos, banco visual y editor: probar × superior derecha, Escape y clic en fondo oscuro. El clic interior no debe cerrar el diálogo. Cerrar el editor descarta cambios sin guardar.
+2. Descomposición, 3.º, nivel 3, 3 ejercicios: Bloques de base diez y Ábaco. Contar centenas, decenas y unidades y revisar solución.
+3. Sumas/restas, 1.º, nivel 3: Regletas. Comparación o Recta numérica: Recta graduada.
+4. Multiplicaciones, 3.º, nivel 3: Filas y columnas. Seleccionar una tabla y revisar el producto.
+5. Fracciones visuales, 4.º: Barras y círculos. Fracciones equivalentes, 5.º: Barras equivalentes.
+6. Longitud, masa y capacidad, 4.º: Regla graduada, Recipiente graduado, Balanza de masas. En 1.º comprobar que solo se propone la escala en metros. Números enteros, 6.º: Termómetro.
+7. Número desconocido: Balanza de igualdad. Perímetros y Áreas: Figuras en cuadrícula. Ángulos: Transportador graduado.
+8. Generar cuatro modelos, imprimir/guardar PDF y exportar Word (activar criterio elegido), guardar una ficha y reabrirla; añadir dos bloques a un cuadernillo. Revisar también recortables V4.4 y fichas de vocales V4.3.
+9. Abrir HTML autónomo sin Internet y generar una ficha. Comprobar almacenamiento real en GitHub. El entorno de pruebas no permitió navegar a servidor local ni se verificó la impresión en papel.
