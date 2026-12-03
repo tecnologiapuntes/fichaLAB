@@ -39,3 +39,6 @@
 
 /* V4.3.3: lectura y trazabilidad curricular */
 .curr-saber .curr-full{margin-left:0}.curr-literal{white-space:pre-line;line-height:1.55}.curr-pending{font-size:.92em;color:#52606b;margin:.35rem 0}.curr-full .curr-source{display:inline-block;margin:.35rem 0}.curriculum-print{overflow-wrap:anywhere}.curriculum-print .curr-saber,.curriculum-print .curr-criterion{break-inside:avoid}
+
+/* V4.4: tarjetas de gran formato en papel y pantalla. */
+.sheet .graphic.visual44{width:100%;max-width:none;margin:8px 0}.sheet .graphic.visual44 svg{display:block;width:100%;max-width:none;max-height:360px!important}.presenter .graphic.visual44{max-width:90%}.presenter .graphic.visual44 svg{max-height:56vh!important}.sheet .exercise.puzzle:has(.visual44){break-inside:avoid;page-break-inside:avoid}.sheet .graphic.visual44 svg text{font-family:Arial,sans-serif}@media print{#print-area .sheet .graphic.visual44 svg{max-height:89mm!important;width:100%}#print-area .sheet .exercise.puzzle:has(.visual44){break-inside:avoid;page-break-inside:avoid}}

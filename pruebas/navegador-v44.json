@@ -1,0 +1,12 @@
+{
+  "relacionar": true,
+  "recortar": true,
+  "word": true,
+  "guardar": true,
+  "matematicas": true,
+  "modelos": true,
+  "cuadernillo": true,
+  "almacenamiento_simulado": true,
+  "generacion_sin_red_en_html_cargado": true,
+  "errors": []
+}

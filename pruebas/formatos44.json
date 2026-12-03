@@ -1,0 +1,16 @@
+{
+  "cases": 1939,
+  "items": 9695,
+  "short": 0,
+  "duplicates": 0,
+  "wrong": 0,
+  "solutions": 6169,
+  "maxSVG": 76168,
+  "counts": {
+    "Clasificar": 1676,
+    "Completar": 3526,
+    "Recortar y pegar": 1542,
+    "Relacionar": 2951
+  },
+  "errors": []
+}

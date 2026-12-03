@@ -15,3 +15,12 @@ V4.3.1: Información y publicidad de 5º: deben aparecer 4.2.a, 5.1.a, 6.1.a, 6.
 V4.3.2: Información y publicidad de 5.º: marcar 4.2.a y 6.1.a, exportar Word/impresión con currículo y comprobar que no aparecen otros códigos. Cambiar a 6.º: ninguna casilla marcada, criterios .b. Añadir a cuadernillo, editar selección de cada bloque, guardar y reabrir material.
 
 V4.3.3: comprobar texto oficial de 4.2.a de Lengua de 5.º (dice «no verbales»), cambiar a 6.º, abrir criterio y saber de Sumas, seleccionar dos criterios y exportar Word/PDF en los tres formatos. Comprobar que los no seleccionados no se incluyen como criterios seleccionados.
+
+V4.4 — NUEVAS PRUEBAS (además de las anteriores)
+1. Lengua > Palabras con dibujos, 1.º, nivel 3, Relacionar, 2 actividades. Comprueba parejas, líneas del solucionario y filtro Animales.
+2. Vocales y consonantes, 1.º, nivel 3, Recortar y pegar, 2 actividades. Imprime A4 y comprueba dimensiones de tarjetas y huecos. Prueba también Completar.
+3. Separación de sílabas, 2.º, Clasificar o Completar, 2 actividades. Sílaba tónica, 3.º, Relacionar. Género y número, 2.º, Clasificar.
+4. Matemáticas, 2.º, Agrupaciones y sumas repetidas, Relacionar. Conteo y Repartos iguales, Completar. Comprueba las cantidades del solucionario.
+5. Marca un criterio curricular, genera Word/PDF con texto oficial íntegro y comprueba que solo aparecen los marcados. Prueba guardar ficha y añadir al cuadernillo.
+6. Genera modelos A/B/C/D y comprueba que se mantienen los formatos. Prueba volver a Habitual: deben reaparecer los controles anteriores.
+7. Abre el HTML autónomo sin conexión, genera una actividad y comprueba los dibujos. En GitHub refresca con Ctrl+F5 y verifica V4.4 beta en el pie.
