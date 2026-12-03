@@ -44,3 +44,11 @@ V4.6 — PRUEBAS NUEVAS
 5. G/GU/GÜ: 3.º, GÜE/GÜI, Completar con la regla. B/V: 3.º, B ante R, Dictado focalizado. Comprobar que las palabras del dictado solo están en el solucionario.
 6. Seleccionar una letra o sílaba poco frecuente y solicitar cinco actividades. Si el banco es insuficiente debe aparecer aviso y no sustituir el objetivo por otro.
 7. Volver a Habitual, confirmar que se recuperan las opciones anteriores. Probar criterios, Word, PDF, modelos, cuadernillos y guardar/reabrir material.
+
+V4.6.1 — PRUEBAS PRIORITARIAS
+1. Sopas de letras: 3.º, nivel 3, 1 actividad. Revisar tamaño y legibilidad; comprobar también impresión y Word.
+2. Sílabas trabadas: 2.º, nivel 3, focalizado, bra, Copiar palabras, 5 actividades. Comprobar variedad y cambiar espacio de trabajo entre Libre, Cuadrícula, Líneas y Pauta doble. Cambia sin regenerar las palabras si la ficha está actualizada.
+3. Sílabas inversas: 2.º, nivel 3, focalizado, al, Copiar palabras, 5 actividades. Probar también es y el modo habitual.
+4. Dictados: 6.º, extensión larga, 1 dictado. Comprobar el botón Ver texto del dictado. El texto no debe estar en la ficha del alumnado y sí en el solucionario. Comparar extensión corta y larga.
+5. Ortografía B/V: B ante R, dictado focalizado, nivel 3. Revisar palabras y soluciones.
+6. Regenerar las fichas antiguas de lectoescritura si tenían pautas incrustadas. Las tareas de repasar mantienen el modelo con su propia pauta; el espacio posterior cambia.

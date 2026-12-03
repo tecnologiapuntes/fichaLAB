@@ -1,0 +1,38 @@
+{
+  "sopa_px": 440,
+  "sopa_word_emu": 4150000,
+  "formatos": {
+    "Automático": {
+      "paths": 0,
+      "rects": 0,
+      "lines": 12,
+      "text": 4
+    },
+    "Líneas": {
+      "paths": 0,
+      "rects": 0,
+      "lines": 4,
+      "text": 4
+    },
+    "Cuadrícula": {
+      "paths": 0,
+      "rects": 4,
+      "lines": 100,
+      "text": 4
+    },
+    "Pauta doble": {
+      "paths": 0,
+      "rects": 0,
+      "lines": 12,
+      "text": 4
+    },
+    "Libre": {
+      "paths": 0,
+      "rects": 0,
+      "lines": 0,
+      "text": 4
+    }
+  },
+  "dictado_largo_palabras": 120,
+  "pageerrors": []
+}

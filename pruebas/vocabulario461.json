@@ -1,0 +1,280 @@
+{
+  "bank": 1299,
+  "orth": 781,
+  "dictationRanges": [
+    {
+      "course": 1,
+      "Corto": [
+        8,
+        13,
+        5
+      ],
+      "Estándar": [
+        18,
+        22,
+        5
+      ],
+      "Largo": [
+        29,
+        31,
+        5
+      ]
+    },
+    {
+      "course": 2,
+      "Corto": [
+        15,
+        17,
+        5
+      ],
+      "Estándar": [
+        26,
+        30,
+        5
+      ],
+      "Largo": [
+        40,
+        43,
+        5
+      ]
+    },
+    {
+      "course": 3,
+      "Corto": [
+        21,
+        25,
+        5
+      ],
+      "Estándar": [
+        41,
+        46,
+        5
+      ],
+      "Largo": [
+        57,
+        65,
+        5
+      ]
+    },
+    {
+      "course": 4,
+      "Corto": [
+        26,
+        32,
+        5
+      ],
+      "Estándar": [
+        54,
+        59,
+        5
+      ],
+      "Largo": [
+        81,
+        86,
+        5
+      ]
+    },
+    {
+      "course": 5,
+      "Corto": [
+        31,
+        36,
+        5
+      ],
+      "Estándar": [
+        62,
+        72,
+        5
+      ],
+      "Largo": [
+        101,
+        107,
+        5
+      ]
+    },
+    {
+      "course": 6,
+      "Corto": [
+        37,
+        41,
+        5
+      ],
+      "Estándar": [
+        74,
+        82,
+        5
+      ],
+      "Largo": [
+        117,
+        124,
+        5
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "sil_inversas40",
+      "t": "al",
+      "pool": 28,
+      "exercises": 5,
+      "appearances": 20,
+      "distinct": 20,
+      "words": [
+        "alba",
+        "albóndiga",
+        "alcalde",
+        "almas",
+        "al",
+        "altura",
+        "altos",
+        "alce",
+        "alga",
+        "altar",
+        "almacén",
+        "alpaca",
+        "almendra",
+        "almeja",
+        "almendro",
+        "almendras",
+        "algas",
+        "altavoz",
+        "alcancía",
+        "alfombra"
+      ]
+    },
+    {
+      "id": "sil_inversas40",
+      "t": "es",
+      "pool": 49,
+      "exercises": 5,
+      "appearances": 20,
+      "distinct": 20,
+      "words": [
+        "estación",
+        "espina",
+        "espejo",
+        "espada",
+        "es",
+        "escudos",
+        "espuma",
+        "maestra",
+        "escudo",
+        "estufa",
+        "escombro",
+        "espejos",
+        "esqueleto",
+        "escritura",
+        "estable",
+        "maestro",
+        "escándalo",
+        "escenario",
+        "estante",
+        "espiga"
+      ]
+    },
+    {
+      "id": "sil_trabadas40",
+      "t": "bra",
+      "pool": 26,
+      "exercises": 5,
+      "appearances": 20,
+      "distinct": 20,
+      "words": [
+        "cabra",
+        "bracero",
+        "antebrazo",
+        "bramado",
+        "alambrado",
+        "labra",
+        "brasas",
+        "sombra",
+        "brazo",
+        "abrazos",
+        "brazos",
+        "brazalete",
+        "bravo",
+        "brasa",
+        "cebra",
+        "abrazo",
+        "sombrado",
+        "braza",
+        "obra",
+        "braceada"
+      ]
+    },
+    {
+      "id": "sil_trabadas40",
+      "t": "bre",
+      "pool": 30,
+      "exercises": 5,
+      "appearances": 20,
+      "distinct": 20,
+      "words": [
+        "librero",
+        "fiebre",
+        "diciembre",
+        "abreviar",
+        "timbre",
+        "libreta",
+        "abre",
+        "pobre",
+        "legumbre",
+        "nombre",
+        "abreviado",
+        "cobre",
+        "breve",
+        "abrelatas",
+        "libre",
+        "cubre",
+        "lumbre",
+        "brezo",
+        "octubre",
+        "alambre"
+      ]
+    },
+    {
+      "id": "sil_trabadas40",
+      "t": "pla",
+      "pool": 22,
+      "exercises": 5,
+      "appearances": 20,
+      "distinct": 20,
+      "words": [
+        "plazo",
+        "placeta",
+        "sopla",
+        "plata",
+        "plano",
+        "platos",
+        "playa",
+        "placa",
+        "aplacar",
+        "templa",
+        "plana",
+        "planear",
+        "placer",
+        "plaga",
+        "plaza",
+        "aplazar",
+        "plato",
+        "planeta",
+        "soplado",
+        "plátano"
+      ]
+    },
+    {
+      "id": "sil_inversas40",
+      "habitual": true,
+      "exercises": 20,
+      "appearances": 32,
+      "distinct": 32
+    },
+    {
+      "id": "sil_trabadas40",
+      "habitual": true,
+      "exercises": 20,
+      "appearances": 32,
+      "distinct": 32
+    }
+  ]
+}
