@@ -1,0 +1,25 @@
+{
+  "cases": 1270,
+  "items": 6350,
+  "short": 0,
+  "dupes": 0,
+  "bad": [],
+  "errors": [],
+  "types": {
+    "Ábaco": 876,
+    "Bloques de base diez": 849,
+    "Recta graduada": 600,
+    "Regletas": 600,
+    "Filas y columnas": 250,
+    "Barras de fracciones": 375,
+    "Círculos de fracciones": 375,
+    "Barras equivalentes": 200,
+    "Regla graduada": 376,
+    "Balanza de masas": 345,
+    "Recipiente graduado": 329,
+    "Termómetro": 175,
+    "Balanza de igualdad": 300,
+    "Figuras en cuadrícula": 450,
+    "Transportador graduado": 250
+  }
+}

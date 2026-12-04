@@ -1,10 +1,10 @@
-FICHA LAB V4.9.1 — COMPROBACIONES DOCENTES
-1. Cuadernillos > Propuestas listas > 3.º > Matemáticas y Lengua > Repaso semanal > Cargar propuesta. Deben aparecer diez bloques y cinco días. Cambia cantidades, mueve y elimina bloques, añade un contenido y genera.
-2. Repaso mensual y verano: cambia el número de bloques (4–20) y la materia. Comprueba los contenidos y que las etiquetas de semana sean adecuadas. Los bloques no son páginas fijas.
-3. Evaluación inicial de 5.º: el asistente mantiene 5.º como curso de destino, pero propone aprendizajes de 4.º. Comprueba puntuaciones y criterios de cada bloque.
-4. Refuerzo: comprueba nivel 2 y apoyos; Profundización: nivel 5. Cambia la dificultad si lo necesitas.
-5. Ortografía, Lectoescritura, Comprensión y Tablas de multiplicar: carga propuestas específicas, ajusta sus actividades y genera.
-6. Guarda un cuadernillo, vuelve a abrirlo desde Mis recursos, exporta Word y PDF y comprueba los criterios seleccionados.
-7. Lengua: genera 20 ejercicios de Sinónimos (solo Sinónimos), Antónimos, Familias léxicas, Campos semánticos y Conjugación verbal. Comprueba la variedad y la corrección. Prueba nuevas categorías de sopas de letras y dictados largos.
-8. Comprensión lectora de 5.º: El búho y los rumores, larga, 11 preguntas de elección múltiple. Comprueba crucigramas de 14 palabras y puzles de 12 palabras en 6.º.
-9. Verifica impresión física, almacenamiento real y recarga de GitHub Pages (Ctrl+F5). Haz antes una copia de seguridad de tus materiales.
+FICHA LAB 5.0 RC1 · comprobaciones de publicación (breves)
+1. Antes de actualizar, exporta al menos una ficha y un cuadernillo importante en JSON. Publica el ZIP y confirma el pie V5.0 RC1.
+2. Mis recursos: comprueba que las fichas anteriores siguen ahí; abre una y exporta/importa otra. Recarga la página y comprueba la persistencia real.
+3. 5.º, El búho y los rumores, larga, 11 preguntas tipo test: comprueba cantidad, casillas, solucionario y PDF A4.
+4. 1.º, Anterior y posterior, nivel 1, 10 actividades: el límite de nueve es intencionado (números 1–9 con vecinos 0–10). Revisa también series y pirámides.
+5. Genera 10 actividades en cuerpos geométricos, C/Z, C/QU, conectores, géneros literarios y grafomotricidad. Revisa la variedad y las respuestas.
+6. Letra ligada, texto propio: exporta/importa JSON, cambia espacio y descarga Word con dibujos. Comprueba que conserva el modelo y las pautas.
+7. Marca algún criterio y comprueba su texto oficial y las tres modalidades de exportación. Prueba un cuadernillo preconfigurado y los modelos A/B/C/D.
+8. Prueba un crucigrama de 14 palabras, puzle silábico de 12 y dictado largo; imprime y recorta si procede.
+9. Abre Ayuda y guía rápida. Comprueba Chrome/Edge/Firefox, móvil, PDI e impresión física. Prueba el HTML autónomo sin Internet.

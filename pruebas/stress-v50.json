@@ -1,0 +1,977 @@
+{
+  "cases": 10298,
+  "items": 100879,
+  "short": 1,
+  "duplicates": 0,
+  "bad": 0,
+  "check": 3186,
+  "errors": [],
+  "limited": {
+    "anterior": 1
+  },
+  "shortRows": [
+    {
+      "id": "anterior",
+      "course": 1,
+      "level": 1,
+      "mode": "Curricular",
+      "dm": null,
+      "n": 9,
+      "requested": 10
+    }
+  ],
+  "byGenerator": {
+    "sumas": {
+      "title": "Sumas",
+      "area": "matematicas",
+      "cases": 216,
+      "items": 2160,
+      "short": 0,
+      "errors": 0
+    },
+    "restas": {
+      "title": "Restas",
+      "area": "matematicas",
+      "cases": 216,
+      "items": 2160,
+      "short": 0,
+      "errors": 0
+    },
+    "multiplicaciones": {
+      "title": "Multiplicaciones",
+      "area": "matematicas",
+      "cases": 180,
+      "items": 1800,
+      "short": 0,
+      "errors": 0
+    },
+    "divisiones": {
+      "title": "Divisiones",
+      "area": "matematicas",
+      "cases": 180,
+      "items": 1800,
+      "short": 0,
+      "errors": 0
+    },
+    "combinadas": {
+      "title": "Operaciones combinadas",
+      "area": "matematicas",
+      "cases": 40,
+      "items": 400,
+      "short": 0,
+      "errors": 0
+    },
+    "anterior": {
+      "title": "Anterior y posterior",
+      "area": "matematicas",
+      "cases": 60,
+      "items": 599,
+      "short": 1,
+      "errors": 0
+    },
+    "comparar": {
+      "title": "Comparación",
+      "area": "matematicas",
+      "cases": 216,
+      "items": 2160,
+      "short": 0,
+      "errors": 0
+    },
+    "ordenar": {
+      "title": "Ordenación",
+      "area": "matematicas",
+      "cases": 60,
+      "items": 600,
+      "short": 0,
+      "errors": 0
+    },
+    "descomponer": {
+      "title": "Descomposición",
+      "area": "matematicas",
+      "cases": 60,
+      "items": 600,
+      "short": 0,
+      "errors": 0
+    },
+    "posicional": {
+      "title": "Valor posicional",
+      "area": "matematicas",
+      "cases": 165,
+      "items": 1650,
+      "short": 0,
+      "errors": 0
+    },
+    "series": {
+      "title": "Series numéricas",
+      "area": "matematicas",
+      "cases": 60,
+      "items": 600,
+      "short": 0,
+      "errors": 0
+    },
+    "redondeo": {
+      "title": "Redondeo",
+      "area": "matematicas",
+      "cases": 50,
+      "items": 500,
+      "short": 0,
+      "errors": 0
+    },
+    "mental": {
+      "title": "Cálculo mental",
+      "area": "matematicas",
+      "cases": 60,
+      "items": 600,
+      "short": 0,
+      "errors": 0
+    },
+    "problemas": {
+      "title": "Problemas matemáticos",
+      "area": "matematicas",
+      "cases": 60,
+      "items": 600,
+      "short": 0,
+      "errors": 0
+    },
+    "relojes": {
+      "title": "Relojes",
+      "area": "matematicas",
+      "cases": 216,
+      "items": 2160,
+      "short": 0,
+      "errors": 0
+    },
+    "dinero": {
+      "title": "Dinero",
+      "area": "matematicas",
+      "cases": 60,
+      "items": 600,
+      "short": 0,
+      "errors": 0
+    },
+    "fracciones": {
+      "title": "Fracciones visuales",
+      "area": "matematicas",
+      "cases": 180,
+      "items": 1800,
+      "short": 0,
+      "errors": 0
+    },
+    "piramides": {
+      "title": "Pirámides numéricas",
+      "area": "matematicas",
+      "cases": 60,
+      "items": 600,
+      "short": 0,
+      "errors": 0
+    },
+    "completar": {
+      "title": "Completar palabras",
+      "area": "lengua",
+      "cases": 60,
+      "items": 600,
+      "short": 0,
+      "errors": 0
+    },
+    "silabas": {
+      "title": "Separación de sílabas",
+      "area": "lengua",
+      "cases": 180,
+      "items": 1800,
+      "short": 0,
+      "errors": 0
+    },
+    "tonica": {
+      "title": "Sílaba tónica",
+      "area": "lengua",
+      "cases": 55,
+      "items": 550,
+      "short": 0,
+      "errors": 0
+    },
+    "acentuacion": {
+      "title": "Acentuación",
+      "area": "lengua",
+      "cases": 144,
+      "items": 1440,
+      "short": 0,
+      "errors": 0
+    },
+    "ordenpalabras": {
+      "title": "Ordenar palabras",
+      "area": "lengua",
+      "cases": 60,
+      "items": 600,
+      "short": 0,
+      "errors": 0
+    },
+    "sinonimos": {
+      "title": "Sinónimos y antónimos",
+      "area": "lengua",
+      "cases": 198,
+      "items": 1980,
+      "short": 0,
+      "errors": 0
+    },
+    "generonumero": {
+      "title": "Género y número",
+      "area": "lengua",
+      "cases": 180,
+      "items": 1800,
+      "short": 0,
+      "errors": 0
+    },
+    "sustantivos": {
+      "title": "Sustantivos y adjetivos",
+      "area": "lengua",
+      "cases": 198,
+      "items": 1980,
+      "short": 0,
+      "errors": 0
+    },
+    "verbos": {
+      "title": "Verbos",
+      "area": "lengua",
+      "cases": 50,
+      "items": 500,
+      "short": 0,
+      "errors": 0
+    },
+    "bv": {
+      "title": "B / V",
+      "area": "lengua",
+      "cases": 130,
+      "items": 1300,
+      "short": 0,
+      "errors": 0
+    },
+    "gj": {
+      "title": "G / J",
+      "area": "lengua",
+      "cases": 130,
+      "items": 1300,
+      "short": 0,
+      "errors": 0
+    },
+    "h": {
+      "title": "Uso de la H",
+      "area": "lengua",
+      "cases": 130,
+      "items": 1300,
+      "short": 0,
+      "errors": 0
+    },
+    "rr": {
+      "title": "R / RR",
+      "area": "lengua",
+      "cases": 143,
+      "items": 1430,
+      "short": 0,
+      "errors": 0
+    },
+    "lectura": {
+      "title": "Comprensión lectora",
+      "area": "lengua",
+      "cases": 60,
+      "items": 300,
+      "short": 0,
+      "errors": 0
+    },
+    "dictados": {
+      "title": "Dictados",
+      "area": "lengua",
+      "cases": 60,
+      "items": 300,
+      "short": 0,
+      "errors": 0
+    },
+    "caligrafia": {
+      "title": "Caligrafía",
+      "area": "lengua",
+      "cases": 60,
+      "items": 600,
+      "short": 0,
+      "errors": 0
+    },
+    "sopa": {
+      "title": "Sopas de letras",
+      "area": "lengua",
+      "cases": 60,
+      "items": 300,
+      "short": 0,
+      "errors": 0
+    },
+    "conteo": {
+      "title": "Conteo de objetos",
+      "area": "matematicas",
+      "cases": 40,
+      "items": 400,
+      "short": 0,
+      "errors": 0
+    },
+    "recta": {
+      "title": "Recta numérica",
+      "area": "matematicas",
+      "cases": 60,
+      "items": 600,
+      "short": 0,
+      "errors": 0
+    },
+    "ordinales": {
+      "title": "Números ordinales",
+      "area": "matematicas",
+      "cases": 60,
+      "items": 600,
+      "short": 0,
+      "errors": 0
+    },
+    "romanos": {
+      "title": "Números romanos",
+      "area": "matematicas",
+      "cases": 50,
+      "items": 500,
+      "short": 0,
+      "errors": 0
+    },
+    "enteros": {
+      "title": "Números enteros",
+      "area": "matematicas",
+      "cases": 35,
+      "items": 350,
+      "short": 0,
+      "errors": 0
+    },
+    "agrupaciones": {
+      "title": "Agrupaciones y sumas repetidas",
+      "area": "matematicas",
+      "cases": 40,
+      "items": 400,
+      "short": 0,
+      "errors": 0
+    },
+    "repartos": {
+      "title": "Repartos iguales",
+      "area": "matematicas",
+      "cases": 40,
+      "items": 400,
+      "short": 0,
+      "errors": 0
+    },
+    "divisibilidad": {
+      "title": "Múltiplos y divisores",
+      "area": "matematicas",
+      "cases": 40,
+      "items": 400,
+      "short": 0,
+      "errors": 0
+    },
+    "potencias": {
+      "title": "Potencias",
+      "area": "matematicas",
+      "cases": 40,
+      "items": 400,
+      "short": 0,
+      "errors": 0
+    },
+    "mitades": {
+      "title": "Mitades y cuartos",
+      "area": "matematicas",
+      "cases": 40,
+      "items": 400,
+      "short": 0,
+      "errors": 0
+    },
+    "fraccomparar": {
+      "title": "Comparar y ordenar fracciones",
+      "area": "matematicas",
+      "cases": 50,
+      "items": 500,
+      "short": 0,
+      "errors": 0
+    },
+    "fracequiv": {
+      "title": "Fracciones equivalentes",
+      "area": "matematicas",
+      "cases": 40,
+      "items": 400,
+      "short": 0,
+      "errors": 0
+    },
+    "fracoper": {
+      "title": "Operaciones con fracciones",
+      "area": "matematicas",
+      "cases": 40,
+      "items": 400,
+      "short": 0,
+      "errors": 0
+    },
+    "decimalnum": {
+      "title": "Numeración decimal",
+      "area": "matematicas",
+      "cases": 144,
+      "items": 1440,
+      "short": 0,
+      "errors": 0
+    },
+    "decimaloper": {
+      "title": "Operaciones con decimales",
+      "area": "matematicas",
+      "cases": 40,
+      "items": 400,
+      "short": 0,
+      "errors": 0
+    },
+    "porcentajes": {
+      "title": "Porcentajes y descuentos",
+      "area": "matematicas",
+      "cases": 144,
+      "items": 1440,
+      "short": 0,
+      "errors": 0
+    },
+    "proporciones": {
+      "title": "Proporcionalidad",
+      "area": "matematicas",
+      "cases": 40,
+      "items": 400,
+      "short": 0,
+      "errors": 0
+    },
+    "multietapa": {
+      "title": "Problemas multietapa",
+      "area": "matematicas",
+      "cases": 50,
+      "items": 500,
+      "short": 0,
+      "errors": 0
+    },
+    "compras": {
+      "title": "Compras y cambio",
+      "area": "matematicas",
+      "cases": 60,
+      "items": 600,
+      "short": 0,
+      "errors": 0
+    },
+    "horarios": {
+      "title": "Horarios y duración",
+      "area": "matematicas",
+      "cases": 50,
+      "items": 500,
+      "short": 0,
+      "errors": 0
+    },
+    "calendario": {
+      "title": "Calendario y días",
+      "area": "matematicas",
+      "cases": 60,
+      "items": 600,
+      "short": 0,
+      "errors": 0
+    },
+    "medidas": {
+      "title": "Longitud, masa y capacidad",
+      "area": "matematicas",
+      "cases": 60,
+      "items": 600,
+      "short": 0,
+      "errors": 0
+    },
+    "medidaproblema": {
+      "title": "Problemas de medidas",
+      "area": "matematicas",
+      "cases": 50,
+      "items": 500,
+      "short": 0,
+      "errors": 0
+    },
+    "figuras": {
+      "title": "Figuras planas",
+      "area": "matematicas",
+      "cases": 60,
+      "items": 600,
+      "short": 0,
+      "errors": 0
+    },
+    "cuerpos": {
+      "title": "Cuerpos geométricos",
+      "area": "matematicas",
+      "cases": 60,
+      "items": 600,
+      "short": 0,
+      "errors": 0
+    },
+    "perimetro": {
+      "title": "Perímetros",
+      "area": "matematicas",
+      "cases": 180,
+      "items": 1800,
+      "short": 0,
+      "errors": 0
+    },
+    "areas": {
+      "title": "Áreas",
+      "area": "matematicas",
+      "cases": 144,
+      "items": 1440,
+      "short": 0,
+      "errors": 0
+    },
+    "angulos": {
+      "title": "Ángulos",
+      "area": "matematicas",
+      "cases": 50,
+      "items": 500,
+      "short": 0,
+      "errors": 0
+    },
+    "simetria": {
+      "title": "Simetría",
+      "area": "matematicas",
+      "cases": 50,
+      "items": 500,
+      "short": 0,
+      "errors": 0
+    },
+    "coordenadas": {
+      "title": "Coordenadas",
+      "area": "matematicas",
+      "cases": 40,
+      "items": 400,
+      "short": 0,
+      "errors": 0
+    },
+    "graficos": {
+      "title": "Gráficos de barras",
+      "area": "matematicas",
+      "cases": 60,
+      "items": 600,
+      "short": 0,
+      "errors": 0
+    },
+    "estadistica": {
+      "title": "Moda y media",
+      "area": "matematicas",
+      "cases": 45,
+      "items": 450,
+      "short": 0,
+      "errors": 0
+    },
+    "probabilidad": {
+      "title": "Probabilidad",
+      "area": "matematicas",
+      "cases": 50,
+      "items": 500,
+      "short": 0,
+      "errors": 0
+    },
+    "patrones": {
+      "title": "Patrones y reglas",
+      "area": "matematicas",
+      "cases": 60,
+      "items": 600,
+      "short": 0,
+      "errors": 0
+    },
+    "incognitas": {
+      "title": "Número desconocido",
+      "area": "matematicas",
+      "cases": 60,
+      "items": 600,
+      "short": 0,
+      "errors": 0
+    },
+    "letras": {
+      "title": "Letras y sonidos",
+      "area": "lengua",
+      "cases": 40,
+      "items": 400,
+      "short": 0,
+      "errors": 0
+    },
+    "formapalabras": {
+      "title": "Formar palabras",
+      "area": "lengua",
+      "cases": 60,
+      "items": 600,
+      "short": 0,
+      "errors": 0
+    },
+    "mpmb": {
+      "title": "M antes de P y B",
+      "area": "lengua",
+      "cases": 55,
+      "items": 550,
+      "short": 0,
+      "errors": 0
+    },
+    "ll_y": {
+      "title": "LL / Y",
+      "area": "lengua",
+      "cases": 50,
+      "items": 500,
+      "short": 0,
+      "errors": 0
+    },
+    "cz": {
+      "title": "C / Z",
+      "area": "lengua",
+      "cases": 55,
+      "items": 550,
+      "short": 0,
+      "errors": 0
+    },
+    "cqu": {
+      "title": "C / QU",
+      "area": "lengua",
+      "cases": 55,
+      "items": 550,
+      "short": 0,
+      "errors": 0
+    },
+    "puntuacion": {
+      "title": "Mayúsculas y puntuación",
+      "area": "lengua",
+      "cases": 60,
+      "items": 600,
+      "short": 0,
+      "errors": 0
+    },
+    "diptongos": {
+      "title": "Diptongos e hiatos",
+      "area": "lengua",
+      "cases": 40,
+      "items": 400,
+      "short": 0,
+      "errors": 0
+    },
+    "determinantes": {
+      "title": "Determinantes",
+      "area": "lengua",
+      "cases": 50,
+      "items": 500,
+      "short": 0,
+      "errors": 0
+    },
+    "pronombres": {
+      "title": "Pronombres personales",
+      "area": "lengua",
+      "cases": 50,
+      "items": 500,
+      "short": 0,
+      "errors": 0
+    },
+    "conjugacion": {
+      "title": "Conjugación verbal",
+      "area": "lengua",
+      "cases": 40,
+      "items": 400,
+      "short": 0,
+      "errors": 0
+    },
+    "tiempos": {
+      "title": "Tiempos verbales",
+      "area": "lengua",
+      "cases": 45,
+      "items": 450,
+      "short": 0,
+      "errors": 0
+    },
+    "sujeto": {
+      "title": "Sujeto y predicado",
+      "area": "lengua",
+      "cases": 40,
+      "items": 400,
+      "short": 0,
+      "errors": 0
+    },
+    "concordancia": {
+      "title": "Concordancia",
+      "area": "lengua",
+      "cases": 55,
+      "items": 550,
+      "short": 0,
+      "errors": 0
+    },
+    "vocabulario": {
+      "title": "Palabras y categorías",
+      "area": "lengua",
+      "cases": 60,
+      "items": 600,
+      "short": 0,
+      "errors": 0
+    },
+    "familias": {
+      "title": "Familias de palabras",
+      "area": "lengua",
+      "cases": 50,
+      "items": 500,
+      "short": 0,
+      "errors": 0
+    },
+    "campos": {
+      "title": "Campos semánticos",
+      "area": "lengua",
+      "cases": 45,
+      "items": 450,
+      "short": 0,
+      "errors": 0
+    },
+    "derivacion": {
+      "title": "Derivación y composición",
+      "area": "lengua",
+      "cases": 40,
+      "items": 400,
+      "short": 0,
+      "errors": 0
+    },
+    "polisemia": {
+      "title": "Polisemia",
+      "area": "lengua",
+      "cases": 40,
+      "items": 400,
+      "short": 0,
+      "errors": 0
+    },
+    "escritura": {
+      "title": "Producción escrita",
+      "area": "lengua",
+      "cases": 60,
+      "items": 300,
+      "short": 0,
+      "errors": 0
+    },
+    "conectores": {
+      "title": "Conectores y orden del texto",
+      "area": "lengua",
+      "cases": 50,
+      "items": 500,
+      "short": 0,
+      "errors": 0
+    },
+    "revision": {
+      "title": "Revisión de textos",
+      "area": "lengua",
+      "cases": 50,
+      "items": 500,
+      "short": 0,
+      "errors": 0
+    },
+    "literatura": {
+      "title": "Cuentos, poemas y fábulas",
+      "area": "lengua",
+      "cases": 60,
+      "items": 300,
+      "short": 0,
+      "errors": 0
+    },
+    "generosliterarios": {
+      "title": "Géneros y recursos literarios",
+      "area": "lengua",
+      "cases": 40,
+      "items": 400,
+      "short": 0,
+      "errors": 0
+    },
+    "oral": {
+      "title": "Expresión oral y escucha",
+      "area": "lengua",
+      "cases": 60,
+      "items": 300,
+      "short": 0,
+      "errors": 0
+    },
+    "diversidad": {
+      "title": "Lenguas y variedades",
+      "area": "lengua",
+      "cases": 60,
+      "items": 300,
+      "short": 0,
+      "errors": 0
+    },
+    "medios": {
+      "title": "Información y publicidad",
+      "area": "lengua",
+      "cases": 45,
+      "items": 450,
+      "short": 0,
+      "errors": 0
+    },
+    "vocales40": {
+      "title": "Vocales y consonantes",
+      "area": "lengua",
+      "cases": 120,
+      "items": 1200,
+      "short": 0,
+      "errors": 0
+    },
+    "sil_directas40": {
+      "title": "Sílabas directas",
+      "area": "lengua",
+      "cases": 90,
+      "items": 900,
+      "short": 0,
+      "errors": 0
+    },
+    "sil_inversas40": {
+      "title": "Sílabas inversas",
+      "area": "lengua",
+      "cases": 90,
+      "items": 900,
+      "short": 0,
+      "errors": 0
+    },
+    "sil_trabadas40": {
+      "title": "Sílabas trabadas",
+      "area": "lengua",
+      "cases": 90,
+      "items": 900,
+      "short": 0,
+      "errors": 0
+    },
+    "rimas40": {
+      "title": "Rimas y sonidos finales",
+      "area": "lengua",
+      "cases": 150,
+      "items": 1500,
+      "short": 0,
+      "errors": 0
+    },
+    "imagenes40": {
+      "title": "Palabras con dibujos",
+      "area": "lengua",
+      "cases": 180,
+      "items": 1800,
+      "short": 0,
+      "errors": 0
+    },
+    "trazos40": {
+      "title": "Trazos y grafomotricidad",
+      "area": "lengua",
+      "cases": 80,
+      "items": 800,
+      "short": 0,
+      "errors": 0
+    },
+    "dieresis40": {
+      "title": "G / GU / GÜ",
+      "area": "lengua",
+      "cases": 110,
+      "items": 1100,
+      "short": 0,
+      "errors": 0
+    },
+    "sx40": {
+      "title": "S / X",
+      "area": "lengua",
+      "cases": 90,
+      "items": 900,
+      "short": 0,
+      "errors": 0
+    },
+    "ck40": {
+      "title": "C / QU / K",
+      "area": "lengua",
+      "cases": 120,
+      "items": 1200,
+      "short": 0,
+      "errors": 0
+    },
+    "signos40": {
+      "title": "Interrogación y exclamación",
+      "area": "lengua",
+      "cases": 180,
+      "items": 1800,
+      "short": 0,
+      "errors": 0
+    },
+    "diacritica40": {
+      "title": "Tilde diacrítica",
+      "area": "lengua",
+      "cases": 104,
+      "items": 1040,
+      "short": 0,
+      "errors": 0
+    },
+    "adverbios40": {
+      "title": "Adverbios",
+      "area": "lengua",
+      "cases": 120,
+      "items": 1200,
+      "short": 0,
+      "errors": 0
+    },
+    "preposiciones40": {
+      "title": "Preposiciones",
+      "area": "lengua",
+      "cases": 120,
+      "items": 1200,
+      "short": 0,
+      "errors": 0
+    },
+    "conjunciones40": {
+      "title": "Conjunciones y enlaces",
+      "area": "lengua",
+      "cases": 120,
+      "items": 1200,
+      "short": 0,
+      "errors": 0
+    },
+    "modalidad40": {
+      "title": "Modalidades oracionales",
+      "area": "lengua",
+      "cases": 150,
+      "items": 1500,
+      "short": 0,
+      "errors": 0
+    },
+    "diminutivos40": {
+      "title": "Diminutivos y aumentativos",
+      "area": "lengua",
+      "cases": 150,
+      "items": 1500,
+      "short": 0,
+      "errors": 0
+    },
+    "gentilicios40": {
+      "title": "Gentilicios",
+      "area": "lengua",
+      "cases": 90,
+      "items": 900,
+      "short": 0,
+      "errors": 0
+    },
+    "homofonas40": {
+      "title": "Palabras homófonas",
+      "area": "lengua",
+      "cases": 162,
+      "items": 1620,
+      "short": 0,
+      "errors": 0
+    },
+    "diccionario40": {
+      "title": "Orden alfabético y diccionario",
+      "area": "lengua",
+      "cases": 198,
+      "items": 1980,
+      "short": 0,
+      "errors": 0
+    },
+    "onomatopeyas40": {
+      "title": "Onomatopeyas",
+      "area": "lengua",
+      "cases": 143,
+      "items": 1430,
+      "short": 0,
+      "errors": 0
+    },
+    "fraseshechas40": {
+      "title": "Expresiones y frases hechas",
+      "area": "lengua",
+      "cases": 117,
+      "items": 1170,
+      "short": 0,
+      "errors": 0
+    }
+  }
+}

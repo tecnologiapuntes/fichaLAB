@@ -1,0 +1,12 @@
+{
+  "tests": [
+    "custom linked handwriting",
+    "free work space",
+    "Word handwriting graphic",
+    "budget problems",
+    "visual catalog and search",
+    "weekly preset preserved"
+  ],
+  "storage": "HTML in memory, simulated storage",
+  "errors": []
+}

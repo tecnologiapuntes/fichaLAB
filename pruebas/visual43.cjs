@@ -1,4 +1,4 @@
-const fs=require('fs'),vm=require('vm'),path=require('path');const dir=path.resolve(__dirname,'..');global.window=global;for(const f of ['bancos','curriculo','generadores','iconos','didactica','calidad'])vm.runInThisContext(fs.readFileSync(dir+'/js/'+f+'.js','utf8'),{filename:f});let seed=1234567;Math.random=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296};
+const fs=require('fs'),vm=require('vm'),path=require('path');const dir=path.resolve(__dirname,'..');global.window=global;for(const f of ['bancos','curriculo','generadores','iconos','iconos410','didactica','calidad'])vm.runInThisContext(fs.readFileSync(dir+'/js/'+f+'.js','utf8'),{filename:f});let seed=1234567;Math.random=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296};
 let total=0,items=0,short=0,dupes=0,errors=[],wrong=[],limited=[];
 let images=Object.entries(ICONOS41);let byGraphic=new Map(images.map(([w,x])=>[x.svg,[w,x]]));
 for(let id of ['vocales40','imagenes40','silabas','tonica','generonumero','conteo','agrupaciones','repartos'])for(let course=1;course<=6;course++)for(let level=1;level<=5;level++)for(let mode of ['Curricular','Libre']){

@@ -1,0 +1,36 @@
+{
+  "saberes": 283,
+  "criterios": 233,
+  "asociaciones": 496,
+  "conCriterios": 492,
+  "preparatorias": 11,
+  "sinCriterios": [
+    [
+      "divisibilidad",
+      5,
+      "MAT.3.A.4.4"
+    ],
+    [
+      "divisibilidad",
+      6,
+      "MAT.3.A.4.4"
+    ],
+    [
+      "coordenadas",
+      5,
+      "MAT.3.C.2.2"
+    ],
+    [
+      "coordenadas",
+      6,
+      "MAT.3.C.2.2"
+    ]
+  ],
+  "saberesSinRelacion": [
+    "MAT.2.A.2.6",
+    "MAT.2.F.2.7",
+    "MAT.3.A.4.4",
+    "MAT.3.C.2.2"
+  ],
+  "textosLiterales": 233
+}

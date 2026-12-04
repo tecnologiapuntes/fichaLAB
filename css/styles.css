@@ -71,3 +71,10 @@
 .sheet .graphic.game48-graphic svg{max-height:640px!important;}@media print{#print-area .sheet .graphic.game48-graphic svg{max-height:175mm!important;}}
 
 .preset49-box{background:#f2f7f6;border:1px solid #c9ded8;border-radius:12px;padding:14px;margin:0 0 16px}.preset49-fields{display:grid;grid-template-columns: minmax(0,2fr) minmax(0,1fr) auto;gap:12px;align-items:end}.preset49-fields .field{margin:0}.preset49-order{display:flex;gap:4px;flex-wrap:wrap}.preset49-order .btn{min-width:30px;padding:5px 8px}.preset49-box .micro{margin:9px 0 0}@media(max-width:650px){.preset49-fields{grid-template-columns:1fr}.preset49-fields .btn{width:100%}}
+
+.graphic.writing410-graphic{max-width:none;width:100%}.graphic.writing410-graphic svg{max-width:100%;width:100%;height:auto;max-height:none;}
+
+.graphic.problem410-graphic{width:100%;max-width:540px;margin:8px auto}.graphic.problem410-graphic svg{width:100%;max-width:100%;max-height:340px;height:auto;display:block}.graphic.writing410-graphic svg{width:100%;max-width:100%;max-height:640px!important;display:block}@media print{.graphic.problem410-graphic svg{max-height:105mm!important}.graphic.writing410-graphic svg{max-height:170mm!important}.exercise:has(.writing410-graphic){break-inside:avoid;page-break-inside:avoid}}
+
+/* V5.0: accesibilidad básica y guía rápida. */
+button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #177b9a;outline-offset:3px}.help50{max-width:76ch;margin:auto;line-height:1.55}.help50 h3{margin:1.1em 0 .4em;color:#17334b}.help50 p{margin:0 0 .8em}.help50 p:last-child{border-top:1px solid #d6e1e9;padding-top:1em}.sheet .question47-options span{line-height:1.45} @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}

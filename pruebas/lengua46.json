@@ -1,32 +1,32 @@
 {
-  "cases": 4042,
-  "items": 18650,
-  "short": 390,
+  "cases": 4063,
+  "items": 18771,
+  "short": 386,
   "dupes": 0,
   "bad": [],
   "errors": [],
   "tasks": {
-    "Palabras con dibujos": 1393,
-    "Reconocer": 3262,
-    "Completar con modelo": 2823,
-    "Repasar y copiar": 3462,
-    "Copiar palabras": 3538,
-    "Identificar inicial": 492,
-    "Completar con la regla": 1221,
-    "Dictado focalizado": 1241,
-    "Copiar y subrayar": 1218
+    "Palabras con dibujos": 1535,
+    "Reconocer": 3292,
+    "Repasar y copiar": 3484,
+    "Copiar palabras": 3467,
+    "Identificar inicial": 478,
+    "Completar con modelo": 2835,
+    "Dictado focalizado": 1176,
+    "Completar con la regla": 1262,
+    "Copiar y subrayar": 1242
   },
   "byId": {
-    "letras": 1128,
-    "vocales40": 1042,
-    "imagenes40": 1067,
+    "letras": 1133,
+    "vocales40": 1063,
+    "imagenes40": 1088,
     "completar": 1118,
     "caligrafia": 720,
     "trazos40": 620,
-    "sil_directas40": 2460,
-    "sil_inversas40": 795,
-    "sil_trabadas40": 1600,
-    "silabas": 4420,
+    "sil_directas40": 2491,
+    "sil_inversas40": 797,
+    "sil_trabadas40": 1604,
+    "silabas": 4457,
     "bv": 350,
     "gj": 330,
     "h": 330,
@@ -79,50 +79,6 @@
       "level": 3,
       "mode": "Curricular",
       "focus46": "Aprendizaje focalizado",
-      "target46": "Q",
-      "case46": "Ambas",
-      "task46": "Completar con modelo",
-      "count": 1
-    },
-    {
-      "id": "vocales40",
-      "course": 1,
-      "level": 3,
-      "mode": "Curricular",
-      "focus46": "Aprendizaje focalizado",
-      "target46": "Q",
-      "case46": "Ambas",
-      "task46": "Repasar y copiar",
-      "count": 1
-    },
-    {
-      "id": "vocales40",
-      "course": 1,
-      "level": 3,
-      "mode": "Curricular",
-      "focus46": "Aprendizaje focalizado",
-      "target46": "Q",
-      "case46": "Ambas",
-      "task46": "Copiar palabras",
-      "count": 1
-    },
-    {
-      "id": "vocales40",
-      "course": 1,
-      "level": 3,
-      "mode": "Curricular",
-      "focus46": "Aprendizaje focalizado",
-      "target46": "Q",
-      "case46": "Ambas",
-      "task46": "Palabras con dibujos",
-      "count": 1
-    },
-    {
-      "id": "vocales40",
-      "course": 1,
-      "level": 3,
-      "mode": "Curricular",
-      "focus46": "Aprendizaje focalizado",
       "target46": "X",
       "case46": "Ambas",
       "task46": "Completar con modelo",
@@ -201,50 +157,6 @@
       "mode": "Curricular",
       "focus46": "Aprendizaje focalizado",
       "target46": "Y",
-      "case46": "Ambas",
-      "task46": "Palabras con dibujos",
-      "count": 1
-    },
-    {
-      "id": "imagenes40",
-      "course": 1,
-      "level": 3,
-      "mode": "Curricular",
-      "focus46": "Aprendizaje focalizado",
-      "target46": "Q",
-      "case46": "Ambas",
-      "task46": "Completar con modelo",
-      "count": 1
-    },
-    {
-      "id": "imagenes40",
-      "course": 1,
-      "level": 3,
-      "mode": "Curricular",
-      "focus46": "Aprendizaje focalizado",
-      "target46": "Q",
-      "case46": "Ambas",
-      "task46": "Repasar y copiar",
-      "count": 1
-    },
-    {
-      "id": "imagenes40",
-      "course": 1,
-      "level": 3,
-      "mode": "Curricular",
-      "focus46": "Aprendizaje focalizado",
-      "target46": "Q",
-      "case46": "Ambas",
-      "task46": "Copiar palabras",
-      "count": 1
-    },
-    {
-      "id": "imagenes40",
-      "course": 1,
-      "level": 3,
-      "mode": "Curricular",
-      "focus46": "Aprendizaje focalizado",
-      "target46": "Q",
       "case46": "Ambas",
       "task46": "Palabras con dibujos",
       "count": 1
@@ -398,7 +310,7 @@
       "level": 3,
       "mode": "Curricular",
       "focus46": "Aprendizaje focalizado",
-      "target46": "bu",
+      "target46": "ci",
       "case46": "Ambas",
       "task46": "Palabras con dibujos",
       "count": 1
@@ -420,7 +332,7 @@
       "level": 3,
       "mode": "Curricular",
       "focus46": "Aprendizaje focalizado",
-      "target46": "da",
+      "target46": "de",
       "case46": "Ambas",
       "task46": "Palabras con dibujos",
       "count": 1
@@ -599,6 +511,17 @@
       "target46": "hi",
       "case46": "Ambas",
       "task46": "Copiar palabras",
+      "count": 1
+    },
+    {
+      "id": "sil_directas40",
+      "course": 1,
+      "level": 3,
+      "mode": "Curricular",
+      "focus46": "Aprendizaje focalizado",
+      "target46": "hi",
+      "case46": "Ambas",
+      "task46": "Palabras con dibujos",
       "count": 1
     },
     {
@@ -838,17 +761,6 @@
       "level": 3,
       "mode": "Curricular",
       "focus46": "Aprendizaje focalizado",
-      "target46": "mo",
-      "case46": "Ambas",
-      "task46": "Palabras con dibujos",
-      "count": 1
-    },
-    {
-      "id": "sil_directas40",
-      "course": 1,
-      "level": 3,
-      "mode": "Curricular",
-      "focus46": "Aprendizaje focalizado",
       "target46": "mu",
       "case46": "Ambas",
       "task46": "Completar con modelo",
@@ -874,17 +786,6 @@
       "target46": "mu",
       "case46": "Ambas",
       "task46": "Copiar palabras",
-      "count": 1
-    },
-    {
-      "id": "sil_directas40",
-      "course": 1,
-      "level": 3,
-      "mode": "Curricular",
-      "focus46": "Aprendizaje focalizado",
-      "target46": "ne",
-      "case46": "Ambas",
-      "task46": "Palabras con dibujos",
       "count": 1
     },
     {
@@ -1190,29 +1091,7 @@
       "level": 3,
       "mode": "Curricular",
       "focus46": "Aprendizaje focalizado",
-      "target46": "tu",
-      "case46": "Ambas",
-      "task46": "Palabras con dibujos",
-      "count": 1
-    },
-    {
-      "id": "sil_directas40",
-      "course": 1,
-      "level": 3,
-      "mode": "Curricular",
-      "focus46": "Aprendizaje focalizado",
       "target46": "va",
-      "case46": "Ambas",
-      "task46": "Palabras con dibujos",
-      "count": 1
-    },
-    {
-      "id": "sil_directas40",
-      "course": 1,
-      "level": 3,
-      "mode": "Curricular",
-      "focus46": "Aprendizaje focalizado",
-      "target46": "ve",
       "case46": "Ambas",
       "task46": "Palabras con dibujos",
       "count": 1
@@ -1468,17 +1347,6 @@
       "target46": "yu",
       "case46": "Ambas",
       "task46": "Copiar palabras",
-      "count": 1
-    },
-    {
-      "id": "sil_directas40",
-      "course": 1,
-      "level": 3,
-      "mode": "Curricular",
-      "focus46": "Aprendizaje focalizado",
-      "target46": "za",
-      "case46": "Ambas",
-      "task46": "Palabras con dibujos",
       "count": 1
     },
     {
@@ -1531,6 +1399,17 @@
       "level": 3,
       "mode": "Curricular",
       "focus46": "Aprendizaje focalizado",
+      "target46": "al",
+      "case46": "Ambas",
+      "task46": "Palabras con dibujos",
+      "count": 1
+    },
+    {
+      "id": "sil_inversas40",
+      "course": 1,
+      "level": 3,
+      "mode": "Curricular",
+      "focus46": "Aprendizaje focalizado",
       "target46": "am",
       "case46": "Ambas",
       "task46": "Completar con modelo",
@@ -1622,6 +1501,17 @@
       "target46": "el",
       "case46": "Ambas",
       "task46": "Copiar palabras",
+      "count": 1
+    },
+    {
+      "id": "sil_inversas40",
+      "course": 1,
+      "level": 3,
+      "mode": "Curricular",
+      "focus46": "Aprendizaje focalizado",
+      "target46": "em",
+      "case46": "Ambas",
+      "task46": "Palabras con dibujos",
       "count": 1
     },
     {
@@ -2059,6 +1949,17 @@
       "level": 3,
       "mode": "Curricular",
       "focus46": "Aprendizaje focalizado",
+      "target46": "dra",
+      "case46": "Ambas",
+      "task46": "Palabras con dibujos",
+      "count": 1
+    },
+    {
+      "id": "sil_trabadas40",
+      "course": 1,
+      "level": 3,
+      "mode": "Curricular",
+      "focus46": "Aprendizaje focalizado",
       "target46": "dri",
       "case46": "Ambas",
       "task46": "Completar con modelo",
@@ -2093,6 +1994,17 @@
       "mode": "Curricular",
       "focus46": "Aprendizaje focalizado",
       "target46": "dri",
+      "case46": "Ambas",
+      "task46": "Palabras con dibujos",
+      "count": 1
+    },
+    {
+      "id": "sil_trabadas40",
+      "course": 1,
+      "level": 3,
+      "mode": "Curricular",
+      "focus46": "Aprendizaje focalizado",
+      "target46": "dro",
       "case46": "Ambas",
       "task46": "Palabras con dibujos",
       "count": 1
@@ -2279,6 +2191,17 @@
       "level": 3,
       "mode": "Curricular",
       "focus46": "Aprendizaje focalizado",
+      "target46": "gra",
+      "case46": "Ambas",
+      "task46": "Palabras con dibujos",
+      "count": 1
+    },
+    {
+      "id": "sil_trabadas40",
+      "course": 1,
+      "level": 3,
+      "mode": "Curricular",
+      "focus46": "Aprendizaje focalizado",
       "target46": "gre",
       "case46": "Ambas",
       "task46": "Palabras con dibujos",
@@ -2291,6 +2214,17 @@
       "mode": "Curricular",
       "focus46": "Aprendizaje focalizado",
       "target46": "pla",
+      "case46": "Ambas",
+      "task46": "Palabras con dibujos",
+      "count": 1
+    },
+    {
+      "id": "sil_trabadas40",
+      "course": 1,
+      "level": 3,
+      "mode": "Curricular",
+      "focus46": "Aprendizaje focalizado",
+      "target46": "pro",
       "case46": "Ambas",
       "task46": "Palabras con dibujos",
       "count": 1
@@ -2346,6 +2280,17 @@
       "mode": "Curricular",
       "focus46": "Aprendizaje focalizado",
       "target46": "tro",
+      "case46": "Ambas",
+      "task46": "Palabras con dibujos",
+      "count": 1
+    },
+    {
+      "id": "silabas",
+      "course": 1,
+      "level": 3,
+      "mode": "Curricular",
+      "focus46": "Aprendizaje focalizado",
+      "target46": "al",
       "case46": "Ambas",
       "task46": "Palabras con dibujos",
       "count": 1
@@ -2543,7 +2488,7 @@
       "level": 3,
       "mode": "Curricular",
       "focus46": "Aprendizaje focalizado",
-      "target46": "bu",
+      "target46": "ci",
       "case46": "Ambas",
       "task46": "Palabras con dibujos",
       "count": 1
@@ -2609,7 +2554,7 @@
       "level": 3,
       "mode": "Curricular",
       "focus46": "Aprendizaje focalizado",
-      "target46": "da",
+      "target46": "de",
       "case46": "Ambas",
       "task46": "Palabras con dibujos",
       "count": 1
@@ -2621,6 +2566,17 @@
       "mode": "Curricular",
       "focus46": "Aprendizaje focalizado",
       "target46": "di",
+      "case46": "Ambas",
+      "task46": "Palabras con dibujos",
+      "count": 1
+    },
+    {
+      "id": "silabas",
+      "course": 1,
+      "level": 3,
+      "mode": "Curricular",
+      "focus46": "Aprendizaje focalizado",
+      "target46": "dra",
       "case46": "Ambas",
       "task46": "Palabras con dibujos",
       "count": 1
@@ -2665,6 +2621,17 @@
       "mode": "Curricular",
       "focus46": "Aprendizaje focalizado",
       "target46": "dri",
+      "case46": "Ambas",
+      "task46": "Palabras con dibujos",
+      "count": 1
+    },
+    {
+      "id": "silabas",
+      "course": 1,
+      "level": 3,
+      "mode": "Curricular",
+      "focus46": "Aprendizaje focalizado",
+      "target46": "dro",
       "case46": "Ambas",
       "task46": "Palabras con dibujos",
       "count": 1
@@ -2744,6 +2711,17 @@
       "target46": "el",
       "case46": "Ambas",
       "task46": "Copiar palabras",
+      "count": 1
+    },
+    {
+      "id": "silabas",
+      "course": 1,
+      "level": 3,
+      "mode": "Curricular",
+      "focus46": "Aprendizaje focalizado",
+      "target46": "em",
+      "case46": "Ambas",
+      "task46": "Palabras con dibujos",
       "count": 1
     },
     {
@@ -3016,6 +2994,17 @@
       "level": 3,
       "mode": "Curricular",
       "focus46": "Aprendizaje focalizado",
+      "target46": "gra",
+      "case46": "Ambas",
+      "task46": "Palabras con dibujos",
+      "count": 1
+    },
+    {
+      "id": "silabas",
+      "course": 1,
+      "level": 3,
+      "mode": "Curricular",
+      "focus46": "Aprendizaje focalizado",
       "target46": "gre",
       "case46": "Ambas",
       "task46": "Palabras con dibujos",
@@ -3085,6 +3074,17 @@
       "target46": "hi",
       "case46": "Ambas",
       "task46": "Copiar palabras",
+      "count": 1
+    },
+    {
+      "id": "silabas",
+      "course": 1,
+      "level": 3,
+      "mode": "Curricular",
+      "focus46": "Aprendizaje focalizado",
+      "target46": "hi",
+      "case46": "Ambas",
+      "task46": "Palabras con dibujos",
       "count": 1
     },
     {
@@ -3368,17 +3368,6 @@
       "level": 3,
       "mode": "Curricular",
       "focus46": "Aprendizaje focalizado",
-      "target46": "mo",
-      "case46": "Ambas",
-      "task46": "Palabras con dibujos",
-      "count": 1
-    },
-    {
-      "id": "silabas",
-      "course": 1,
-      "level": 3,
-      "mode": "Curricular",
-      "focus46": "Aprendizaje focalizado",
       "target46": "mu",
       "case46": "Ambas",
       "task46": "Completar con modelo",
@@ -3404,17 +3393,6 @@
       "target46": "mu",
       "case46": "Ambas",
       "task46": "Copiar palabras",
-      "count": 1
-    },
-    {
-      "id": "silabas",
-      "course": 1,
-      "level": 3,
-      "mode": "Curricular",
-      "focus46": "Aprendizaje focalizado",
-      "target46": "ne",
-      "case46": "Ambas",
-      "task46": "Palabras con dibujos",
       "count": 1
     },
     {
@@ -3698,6 +3676,17 @@
       "level": 3,
       "mode": "Curricular",
       "focus46": "Aprendizaje focalizado",
+      "target46": "pro",
+      "case46": "Ambas",
+      "task46": "Palabras con dibujos",
+      "count": 1
+    },
+    {
+      "id": "silabas",
+      "course": 1,
+      "level": 3,
+      "mode": "Curricular",
+      "focus46": "Aprendizaje focalizado",
       "target46": "pru",
       "case46": "Ambas",
       "task46": "Completar con modelo",
@@ -3863,17 +3852,6 @@
       "level": 3,
       "mode": "Curricular",
       "focus46": "Aprendizaje focalizado",
-      "target46": "tu",
-      "case46": "Ambas",
-      "task46": "Palabras con dibujos",
-      "count": 1
-    },
-    {
-      "id": "silabas",
-      "course": 1,
-      "level": 3,
-      "mode": "Curricular",
-      "focus46": "Aprendizaje focalizado",
       "target46": "ul",
       "case46": "Ambas",
       "task46": "Completar con modelo",
@@ -4007,17 +3985,6 @@
       "mode": "Curricular",
       "focus46": "Aprendizaje focalizado",
       "target46": "va",
-      "case46": "Ambas",
-      "task46": "Palabras con dibujos",
-      "count": 1
-    },
-    {
-      "id": "silabas",
-      "course": 1,
-      "level": 3,
-      "mode": "Curricular",
-      "focus46": "Aprendizaje focalizado",
-      "target46": "ve",
       "case46": "Ambas",
       "task46": "Palabras con dibujos",
       "count": 1
@@ -4273,17 +4240,6 @@
       "target46": "yu",
       "case46": "Ambas",
       "task46": "Copiar palabras",
-      "count": 1
-    },
-    {
-      "id": "silabas",
-      "course": 1,
-      "level": 3,
-      "mode": "Curricular",
-      "focus46": "Aprendizaje focalizado",
-      "target46": "za",
-      "case46": "Ambas",
-      "task46": "Palabras con dibujos",
       "count": 1
     },
     {

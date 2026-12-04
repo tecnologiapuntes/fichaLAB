@@ -1,454 +1,619 @@
-﻿Nombre;Categoría;Unicode;Uso léxico;Género;Número;Sílabas;Tónica;Inicial;Final;Vocales;Consonantes
-Tierra;Naturaleza;1f30d;Solo visual;f;singular;Tie-rra;Tie;t;a;i,e,a;t,r,r
-abeja;Animales;1f41d;Sí;f;singular;a-be-ja;be;a;a;a,e,a;b,j
-abrigo;Ropa y juguetes;1f9e5;Sí;m;singular;a-bri-go;bri;a;o;a,i,o;b,r,g
-aceituna;Alimentos;1fad2;Sí;f;singular;a-cei-tu-na;tu;a;a;a,e,i,u,a;c,t,n
-acordeón;Instrumentos;1fa97;Sí;m;singular;a-cor-de-ón;ón;a;n;a,o,e,ó;c,r,d,n
-aguacate;Alimentos;1f951;Sí;m;singular;a-gua-ca-te;ca;a;e;a,u,a,a,e;g,c,t
-aguja;Herramientas y oficios;1faa1;Sí;f;singular;a-gu-ja;gu;a;a;a,u,a;g,j
-ajo;Alimentos;1f9c4;Sí;m;singular;a-jo;a;a;o;a,o;j
-ambulancia;Transportes;1f691;Sí;f;singular;am-bu-lan-cia;lan;a;a;a,u,a,i,a;m,b,l,n,c
-ancla;Transportes;2693;Sí;f;singular;an-cla;an;a;a;a,a;n,c,l
-anillo;Ropa y juguetes;1f48d;Sí;m;singular;a-ni-llo;ni;a;o;a,i,o;n,l,l
-araña;Animales;1f577;Sí;f;singular;a-ra-ña;ra;a;a;a,a,a;r,ñ
-arcoíris;Naturaleza;1f308;Sí;m;singular;ar-co-í-ris;í;a;s;a,o,í,i;r,c,r,s
-ardilla;Animales;1f43f;Sí;m;singular;ar-di-lla;di;a;a;a,i,a;r,d,l,l
-arroz;Alimentos;1f35a;Sí;m;singular;a-rroz;rroz;a;z;a,o;r,r,z
-arándano;Alimentos;1fad0;Sí;m;singular;a-rán-da-no;rán;a;o;a,á,a,o;r,n,d,n
-auriculares;Escuela y casa;1f3a7;Solo visual;m;plural;au-ri-cu-la-res;la;a;s;a,u,i,u,a,e;r,c,l,r,s
-autobús;Transportes;1f68c;Sí;m;singular;au-to-bús;bús;a;s;a,u,o,ú;t,b,s
-avioneta;Transportes;1f6e9;Sí;f;singular;a-vio-ne-ta;ne;a;a;a,i,o,e,a;v,n,t
-avión;Transportes;2708;Sí;m;singular;a-vión;vión;a;n;a,i,ó;v,n
-bailarina;Ropa y juguetes;1f97f;Solo visual;f;singular;bai-la-ri-na;ri;b;a;a,i,a,i,a;b,l,r,n
-ballena;Animales;1f40b;Sí;f;singular;ba-lle-na;lle;b;a;a,e,a;b,l,l,n
-balón de baloncesto;Deportes;1f3c0;Solo visual;m;;;;b;o;a,ó,e,a,o,e,o;b,l,n,d,b,l,n,c,s,t
-balón de voleibol;Deportes;1f3d0;Solo visual;m;;;;b;l;a,ó,e,o,e,i,o;b,l,n,d,v,l,b,l
-balón ovalado;Deportes;1f3c8;Solo visual;m;;;;b;o;a,ó,o,a,a,o;b,l,n,v,l,d
-banco;Edificios y lugares;1f3e6;Solo visual;m;singular;ban-co;ban;b;o;a,o;b,n,c
-banjo;Instrumentos;1fa95;Solo visual;m;singular;ban-jo;ban;b;o;a,o;b,n,j
-barco;Transportes;26f5;Sí;m;singular;bar-co;bar;b;o;a,o;b,r,c
-barra de pan;Alimentos;1f956;Solo visual;f;;;;b;n;a,a,e,a;b,r,r,d,p,n
-bañador;Ropa y juguetes;1fa71;Sí;m;singular;ba-ña-dor;dor;b;r;a,a,o;b,ñ,d,r
-bañera;Escuela y casa;1f6c1;Sí;f;singular;ba-ñe-ra;ñe;b;a;a,e,a;b,ñ,r
-beicon;Alimentos;1f953;Sí;m;singular;bei-con;bei;b;n;e,i,o;b,c,n
-berenjena;Alimentos;1f346;Sí;f;singular;be-ren-je-na;je;b;a;e,e,e,a;b,r,n,j,n
-bicicleta;Transportes;1f6b2;Sí;f;singular;bi-ci-cle-ta;cle;b;a;i,i,e,a;b,c,c,l,t
-billete;Herramientas y oficios;1f4b6;Sí;m;singular;bi-lle-te;lle;b;e;i,e,e;b,l,l,t
-biquini;Ropa y juguetes;1f459;Sí;m;singular;bi-qui-ni;qui;b;i;i,u,i,i;b,q,n
-bloc de notas;Escuela y casa;1f5d2;Solo visual;m;;;;b;s;o,e,o,a;b,l,c,d,n,t,s
-blusa;Ropa y juguetes;1f45a;Sí;f;singular;blu-sa;blu;b;a;u,a;b,l,s
-boca;Cuerpo humano;1f444;Sí;f;singular;bo-ca;bo;b;a;o,a;b,c
-bolos;Deportes;1f3b3;Solo visual;m;plural;bo-los;bo;b;s;o,o;b,l,s
-bolsa de dinero;Herramientas y oficios;1f4b0;Solo visual;f;;;;b;o;o,a,e,i,e,o;b,l,s,d,d,n,r
-bolsas;Escuela y casa;1f6cd;Solo visual;f;plural;bol-sas;bol;b;s;o,a;b,l,s,s
-bolso;Ropa y juguetes;1f45c;Sí;m;singular;bol-so;bol;b;o;o,o;b,l,s
-bolígrafo;Escuela y casa;1f58a;Sí;m;singular;bo-lí-gra-fo;lí;b;o;o,í,a,o;b,l,g,r,f
-bombilla;Escuela y casa;1f4a1;Sí;f;singular;bom-bi-lla;bi;b;a;o,i,a;b,m,b,l,l
-bota;Ropa y juguetes;1f97e;Sí;f;singular;bo-ta;bo;b;a;o,a;b,t
-bota alta;Ropa y juguetes;1f462;Solo visual;f;;;;b;a;o,a,a,a;b,t,l,t
-bote;Escuela y casa;1f9f4;Solo visual;m;singular;bo-te;bo;b;e;o,e;b,t
-brazo;Cuerpo humano;1f4aa;Solo visual;m;singular;bra-zo;bra;b;o;a,o;b,r,z
-brote;Naturaleza;1f331;Sí;m;singular;bro-te;bro;b;e;o,e;b,r,t
-brócoli;Alimentos;1f966;Sí;m;singular;bró-co-li;bró;b;i;ó,o,i;b,r,c,l
-brújula;Herramientas y oficios;1f9ed;Sí;f;singular;brú-ju-la;brú;b;a;ú,u,a;b,r,j,l
-buey;Animales;1f402;Solo visual;m;singular;buey;buey;b;y;u,e;b,y
-bufanda;Ropa y juguetes;1f9e3;Sí;f;singular;bu-fan-da;fan;b;a;u,a,a;b,f,n,d
-buque;Transportes;1f6a2;Sí;m;singular;bu-que;bu;b;e;u,u,e;b,q
-burrito;Alimentos;1f32f;Sí;m;singular;bu-rri-to;rri;b;o;u,i,o;b,r,r,t
-búfalo;Animales;1f403;Solo visual;m;singular;bú-fa-lo;bú;b;o;ú,a,o;b,f,l
-búho;Animales;1f989;Sí;m;singular;bú-ho;bú;b;o;ú,o;b,h
-caballo;Animales;1f40e;Sí;m;singular;ca-ba-llo;ba;c;o;a,a,o;c,b,l,l
-cabra;Animales;1f410;Sí;f;singular;ca-bra;ca;c;a;a,a;c,b,r
-cacahuete;Alimentos;1f95c;Sí;m;singular;ca-ca-hue-te;hue;c;e;a,a,u,e,e;c,c,h,t
-cactus;Naturaleza;1f335;Sí;m;singular;cac-tus;cac;c;s;a,u;c,c,t,s
-café;Alimentos;2615;Sí;m;singular;ca-fé;fé;c;é;a,é;c,f
-caja;Escuela y casa;1f4e6;Sí;f;singular;ca-ja;ca;c;a;a,a;c,j
-caja de herramientas;Herramientas y oficios;1f9f0;Solo visual;f;;;;c;s;a,a,e,e,a,i,e,a;c,j,d,h,r,r,m,n,t,s
-calamar;Animales;1f991;Sí;m;singular;ca-la-mar;mar;c;r;a,a,a;c,l,m,r
-calcetines;Ropa y juguetes;1f9e6;Solo visual;m;plural;cal-ce-ti-nes;ti;c;s;a,e,i,e;c,l,c,t,n,s
-cama;Escuela y casa;1f6cf;Sí;f;singular;ca-ma;ca;c;a;a,a;c,m
-camello;Animales;1f42a;Sí;m;singular;ca-me-llo;me;c;o;a,e,o;c,m,l,l
-camiseta;Ropa y juguetes;1f455;Sí;f;singular;ca-mi-se-ta;se;c;a;a,i,e,a;c,m,s,t
-camión;Transportes;1f69a;Sí;m;singular;ca-mión;mión;c;n;a,i,ó;c,m,n
-camión de bomberos;Transportes;1f692;Solo visual;m;;;;c;s;a,i,ó,e,o,e,o;c,m,n,d,b,m,b,r,s
-campana;Escuela y casa;1f514;Sí;f;singular;cam-pa-na;pa;c;a;a,a,a;c,m,p,n
-cangrejo;Animales;1f980;Sí;m;singular;can-gre-jo;gre;c;o;a,e,o;c,n,g,r,j
-canguro;Animales;1f998;Sí;m;singular;can-gu-ro;gu;c;o;a,u,o;c,n,g,r
-canoa;Transportes;1f6f6;Sí;f;singular;ca-no-a;no;c;a;a,o,a;c,n
-caracol;Animales;1f40c;Sí;m;singular;ca-ra-col;col;c;l;a,a,o;c,r,c,l
-caramelo;Alimentos;1f36c;Sí;m;singular;ca-ra-me-lo;me;c;o;a,a,e,o;c,r,m,l
-carpeta;Escuela y casa;1f4c1;Sí;f;singular;car-pe-ta;pe;c;a;a,e,a;c,r,p,t
-carro;Escuela y casa;1f6d2;Solo visual;m;singular;ca-rro;ca;c;o;a,o;c,r,r
-casa;Escuela y casa;1f3e0;Sí;f;singular;ca-sa;ca;c;a;a,a;c,s
-casco;Ropa y juguetes;26d1;Sí;m;singular;cas-co;cas;c;o;a,o;c,s,c
-casco militar;Herramientas y oficios;1fa96;Solo visual;m;;;;c;r;a,o,i,i,a;c,s,c,m,l,t,r
-castaña;Alimentos;1f330;Solo visual;f;singular;cas-ta-ña;ta;c;a;a,a,a;c,s,t,ñ
-castillo;Edificios y lugares;1f3f0;Sí;m;singular;cas-ti-llo;ti;c;o;a,i,o;c,s,t,l,l
-castor;Animales;1f9ab;Sí;m;singular;cas-tor;tor;c;r;a,o;c,s,t,r
-cebolla;Alimentos;1f9c5;Sí;f;singular;ce-bo-lla;bo;c;a;e,o,a;c,b,l,l
-cebra;Animales;1f993;Sí;f;singular;ce-bra;ce;c;a;e,a;c,b,r
-cepillo de dientes;Escuela y casa;1faa5;Solo visual;m;;;;c;s;e,i,o,e,i,e,e;c,p,l,l,d,d,n,t,s
-cera;Escuela y casa;1f58d;Solo visual;f;singular;ce-ra;ce;c;a;e,a;c,r
-cerdo;Animales;1f416;Sí;m;singular;cer-do;cer;c;o;e,o;c,r,d
-cerebro;Cuerpo humano;1f9e0;Sí;m;singular;ce-re-bro;re;c;o;e,e,o;c,r,b,r
-cereza;Alimentos;1f352;Sí;f;singular;ce-re-za;re;c;a;e,e,a;c,r,z
-cesta;Escuela y casa;1f9fa;Sí;f;singular;ces-ta;ces;c;a;e,a;c,s,t
-chincheta;Escuela y casa;1f4cc;Sí;f;singular;chin-che-ta;che;c;a;i,e,a;c,h,n,c,h,t
-chincheta redonda;Escuela y casa;1f4cd;Solo visual;f;;;;c;a;i,e,a,e,o,a;c,h,n,c,h,t,r,d,n,d
-chocolate;Alimentos;1f36b;Sí;m;singular;cho-co-la-te;la;c;e;o,o,a,e;c,h,c,l,t
-ciervo;Animales;1f98c;Sí;m;singular;cier-vo;cier;c;o;i,e,o;c,r,v
-cisne;Animales;1f9a2;Sí;m;singular;cis-ne;cis;c;e;i,e;c,s,n
-clip;Escuela y casa;1f4ce;Solo visual;m;singular;clip;clip;c;p;i;c,l,p
-coche;Transportes;1f697;Sí;m;singular;co-che;co;c;e;o,e;c,c,h
-coche de carreras;Transportes;1f3ce;Solo visual;m;;;;c;s;o,e,e,a,e,a;c,c,h,d,c,r,r,r,s
-coche de policía;Transportes;1f693;Solo visual;m;;;;c;a;o,e,e,o,i,í,a;c,c,h,d,p,l,c
-coco;Alimentos;1f965;Sí;m;singular;co-co;co;c;o;o,o;c,c
-cocodrilo;Animales;1f40a;Sí;m;singular;co-co-dri-lo;dri;c;o;o,o,i,o;c,c,d,r,l
-cohete;Transportes;1f680;Sí;m;singular;co-he-te;he;c;e;o,e,e;c,h,t
-cometa;Naturaleza;2604;Sí;m;singular;co-me-ta;me;c;a;o,e,a;c,m,t
-cometa de papel;Ropa y juguetes;1fa81;Solo visual;f;;;;c;l;o,e,a,e,a,e;c,m,t,d,p,p,l
-conejo;Animales;1f407;Sí;m;singular;co-ne-jo;ne;c;o;o,e,o;c,n,j
-copo;Naturaleza;2744;Sí;m;singular;co-po;co;c;o;o,o;c,p
-corazón;Cuerpo humano;1fac0;Sí;m;singular;co-ra-zón;zón;c;n;o,a,ó;c,r,z,n
-corbata;Ropa y juguetes;1f454;Sí;f;singular;cor-ba-ta;ba;c;a;o,a,a;c,r,b,t
-corona;Ropa y juguetes;1f451;Sí;f;singular;co-ro-na;ro;c;a;o,o,a;c,r,n
-cruasán;Alimentos;1f950;Solo visual;m;singular;crua-sán;sán;c;n;u,a,á;c,r,s,n
-crucero;Transportes;1f6f3;Sí;m;singular;cru-ce-ro;ce;c;o;u,e,o;c,r,c,r
-cuaderno;Escuela y casa;1f4d3;Sí;m;singular;cua-der-no;der;c;o;u,a,e,o;c,d,r,n
-cubiertos;Escuela y casa;1f374;Solo visual;m;plural;cu-bier-tos;bier;c;s;u,i,e,o;c,b,r,t,s
-cubo;Escuela y casa;1faa3;Solo visual;m;singular;cu-bo;cu;c;o;u,o;c,b
-cucaracha;Animales;1fab3;Sí;f;singular;cu-ca-ra-cha;ra;c;a;u,a,a,a;c,c,r,c,h
-cuchara;Escuela y casa;1f944;Sí;f;singular;cu-cha-ra;cha;c;a;u,a,a;c,c,h,r
-cuchillo;Escuela y casa;1f52a;Sí;m;singular;cu-chi-llo;chi;c;o;u,i,o;c,c,h,l,l
-cuenco;Alimentos;1f963;Solo visual;m;singular;cuen-co;cuen;c;o;u,e,o;c,n,c
-cámara;Escuela y casa;1f4f7;Sí;f;singular;cá-ma-ra;cá;c;a;á,a,a;c,m,r
-dado;Ropa y juguetes;1f3b2;Sí;m;singular;da-do;da;d;o;a,o;d,d
-delfín;Animales;1f42c;Sí;m;singular;del-fín;fín;d;n;e,í;d,l,f,n
-desierto;Naturaleza;1f3dc;Sí;m;singular;de-sier-to;sier;d;o;e,i,e,o;d,s,r,t
-destornillador;Herramientas y oficios;1fa9b;Sí;m;singular;des-tor-ni-lla-dor;dor;d;r;e,o,i,a,o;d,s,t,r,n,l,l,d,r
-diana;Ropa y juguetes;1f3af;Sí;f;singular;dia-na;dia;d;a;i,a,a;d,n
-diente;Cuerpo humano;1f9b7;Sí;m;singular;dien-te;dien;d;e;i,e,e;d,n,t
-dinosaurio;Animales;1f995;Solo visual;m;singular;di-no-sau-rio;sau;d;o;i,o,a,u,i,o;d,n,s,r
-donut;Alimentos;1f369;Solo visual;f;singular;do-nut;nut;d;t;o,u;d,n,t
-ducha;Escuela y casa;1f6bf;Sí;f;singular;du-cha;du;d;a;u,a;d,c,h
-elefante;Animales;1f418;Sí;m;singular;e-le-fan-te;fan;e;e;e,e,a,e;l,f,n,t
-enchufe;Herramientas y oficios;1f50c;Sí;m;singular;en-chu-fe;chu;e;e;e,u,e;n,c,h,f
-engranaje;Herramientas y oficios;2699;Sí;m;singular;en-gra-na-je;na;e;e;e,a,a,e;n,g,r,n,j
-ensalada;Alimentos;1f957;Sí;f;singular;en-sa-la-da;la;e;a;e,a,a,a;n,s,l,d
-erizo;Animales;1f994;Sí;m;singular;e-ri-zo;ri;e;o;e,i,o;r,z
-escalera;Escuela y casa;1fa9c;Sí;f;singular;es-ca-le-ra;le;e;a;e,a,e,a;s,c,l,r
-escarabajo;Animales;1fab2;Sí;m;singular;es-ca-ra-ba-jo;ba;e;o;e,a,a,a,o;s,c,r,b,j
-escoba;Escuela y casa;1f9f9;Sí;f;singular;es-co-ba;co;e;a;e,o,a;s,c,b
-escorpión;Animales;1f982;Sí;m;singular;es-cor-pión;pión;e;n;e,o,i,ó;s,c,r,p,n
-escuadra;Escuela y casa;1f4d0;Sí;f;singular;es-cua-dra;cua;e;a;e,u,a,a;s,c,d,r
-escuela;Edificios y lugares;1f3eb;Sí;f;singular;es-cue-la;cue;e;a;e,u,e,a;s,c,l
-espaguetis;Alimentos;1f35d;Solo visual;m;plural;es-pa-gue-tis;gue;e;s;e,a,u,e,i;s,p,g,t,s
-espejo;Escuela y casa;1fa9e;Sí;m;singular;es-pe-jo;pe;e;o;e,e,o;s,p,j
-espiga;Naturaleza;1f33e;Sí;f;singular;es-pi-ga;pi;e;a;e,i,a;s,p,g
-esponja;Escuela y casa;1f9fd;Sí;f;singular;es-pon-ja;pon;e;a;e,o,a;s,p,n,j
-esquís;Deportes;1f3bf;Solo visual;m;plural;es-quís;quís;e;s;e,u,í;s,q,s
-estadio;Edificios y lugares;1f3df;Sí;m;singular;es-ta-dio;ta;e;o;e,a,i,o;s,t,d
-estatua;Edificios y lugares;1f5fd;Sí;f;singular;es-ta-tua;ta;e;a;e,a,u,a;s,t,t
-estetoscopio;Herramientas y oficios;1fa7a;Sí;m;singular;es-te-tos-co-pio;co;e;o;e,e,o,o,i,o;s,t,t,s,c,p
-estrella;Naturaleza;2b50;Sí;f;singular;es-tre-lla;tre;e;a;e,e,a;s,t,r,l,l
-extintor;Escuela y casa;1f9ef;Sí;m;singular;ex-tin-tor;tor;e;r;e,i,o;x,t,n,t,r
-fideos;Alimentos;1f35c;Solo visual;m;plural;fi-de-os;de;f;s;i,e,o;f,d,s
-filete;Alimentos;1f969;Solo visual;m;singular;fi-le-te;le;f;e;i,e,e;f,l,t
-flamenco;Animales;1f9a9;Solo visual;m;singular;fla-men-co;men;f;o;a,e,o;f,l,m,n,c
-flan;Alimentos;1f36e;Sí;m;singular;flan;flan;f;n;a;f,l,n
-flor;Naturaleza;1f33c;Sí;f;singular;flor;flor;f;r;o;f,l,r
-folio;Escuela y casa;1f4c4;Sí;m;singular;fo-lio;fo;f;o;o,i,o;f,l
-fresa;Alimentos;1f353;Sí;f;singular;fre-sa;fre;f;a;e,a;f,r,s
-fuego;Naturaleza;1f525;Sí;m;singular;fue-go;fue;f;o;u,e,o;f,g
-fuente;Edificios y lugares;26f2;Sí;f;singular;fuen-te;fuen;f;e;u,e,e;f,n,t
-furgoneta;Transportes;1f690;Sí;f;singular;fur-go-ne-ta;ne;f;a;u,o,e,a;f,r,g,n,t
-fábrica;Edificios y lugares;1f3ed;Sí;f;singular;fá-bri-ca;fá;f;a;á,i,a;f,b,r,c
-gafas;Ropa y juguetes;1f453;Solo visual;f;plural;ga-fas;ga;g;s;a,a;g,f,s
-gafas de sol;Ropa y juguetes;1f576;Solo visual;f;;;;g;l;a,a,e,o;g,f,s,d,s,l
-galaxia;Naturaleza;1f30c;Solo visual;f;singular;ga-la-xia;la;g;a;a,a,i,a;g,l,x
-galleta;Alimentos;1f36a;Sí;f;singular;ga-lle-ta;lle;g;a;a,e,a;g,l,l,t
-gallina;Animales;1f414;Sí;f;singular;ga-lli-na;lli;g;a;a,i,a;g,l,l,n
-gallo;Animales;1f413;Sí;m;singular;ga-llo;ga;g;o;a,o;g,l,l
-gamba;Animales;1f990;Sí;f;singular;gam-ba;gam;g;a;a,a;g,m,b
-gancho;Herramientas y oficios;1fa9d;Sí;m;singular;gan-cho;gan;g;o;a,o;g,n,c,h
-gato;Animales;1f408;Sí;m;singular;ga-to;ga;g;o;a,o;g,t
-girasol;Naturaleza;1f33b;Sí;m;singular;gi-ra-sol;sol;g;l;i,a,o;g,r,s,l
-globo;Ropa y juguetes;1f388;Sí;m;singular;glo-bo;glo;g;o;o,o;g,l,b
-gofre;Alimentos;1f9c7;Solo visual;m;singular;go-fre;go;g;e;o,e;g,f,r
-gorila;Animales;1f98d;Sí;m;singular;go-ri-la;ri;g;a;o,i,a;g,r,l
-gorra;Ropa y juguetes;1f9e2;Sí;f;singular;go-rra;go;g;a;o,a;g,r,r
-gota;Naturaleza;1f4a7;Sí;f;singular;go-ta;go;g;a;o,a;g,t
-grillo;Animales;1f997;Sí;m;singular;gri-llo;gri;g;o;i,o;g,r,l,l
-guante de boxeo;Deportes;1f94a;Solo visual;m;;;;g;o;u,a,e,e,o,e,o;g,n,t,d,b,x
-guantes;Ropa y juguetes;1f9e4;Solo visual;m;plural;guan-tes;guan;g;s;u,a,e;g,n,t,s
-guindilla;Alimentos;1f336;Solo visual;f;singular;guin-di-lla;di;g;a;u,i,i,a;g,n,d,l,l
-guiso;Alimentos;1f372;Solo visual;m;singular;gui-so;gui;g;o;u,i,o;g,s
-guitarra;Ropa y juguetes;1f3b8;Sí;f;singular;gui-ta-rra;ta;g;a;u,i,a,a;g,t,r,r
-gusano;Animales;1fab1;Sí;m;singular;gu-sa-no;sa;g;o;u,a,o;g,s,n
-hacha;Herramientas y oficios;1fa93;Sí;f;singular;ha-cha;ha;h;a;a,a;h,c,h
-hamburguesa;Alimentos;1f354;Sí;f;singular;ham-bur-gue-sa;gue;h;a;a,u,u,e,a;h,m,b,r,g,s
-helado;Alimentos;1f366;Sí;m;singular;he-la-do;la;h;o;e,a,o;h,l,d
-helicóptero;Transportes;1f681;Sí;m;singular;he-li-cóp-te-ro;cóp;h;o;e,i,ó,e,o;h,l,c,p,t,r
-hibisco;Naturaleza;1f33a;Solo visual;m;singular;hi-bis-co;bis;h;o;i,i,o;h,b,s,c
-hielo;Escuela y casa;1f9ca;Solo visual;m;singular;hie-lo;hie;h;o;i,e,o;h,l
-hierba;Naturaleza;1f33f;Solo visual;f;singular;hier-ba;hier;h;a;i,e,a;h,r,b
-hilo;Herramientas y oficios;1f9f5;Sí;m;singular;hi-lo;hi;h;o;i,o;h,l
-hipopótamo;Animales;1f99b;Sí;m;singular;hi-po-pó-ta-mo;pó;h;o;i,o,ó,a,o;h,p,p,t,m
-hoja;Naturaleza;1f343;Sí;f;singular;ho-ja;ho;h;a;o,a;h,j
-hoja de arce;Naturaleza;1f341;Solo visual;f;;;;h;e;o,a,e,a,e;h,j,d,r,c
-hojas secas;Naturaleza;1f342;Solo visual;f;plural;;;h;s;o,a,e,a;h,j,s,s,c,s
-hormiga;Animales;1f41c;Sí;f;singular;hor-mi-ga;mi;h;a;o,i,a;h,r,m,g
-hospital;Edificios y lugares;1f3e5;Sí;m;singular;hos-pi-tal;tal;h;l;o,i,a;h,s,p,t,l
-hotel;Edificios y lugares;1f3e8;Sí;m;singular;ho-tel;tel;h;l;o,e;h,t,l
-hueso;Cuerpo humano;1f9b4;Sí;m;singular;hue-so;hue;h;o;u,e,o;h,s
-huevo;Alimentos;1f95a;Sí;m;singular;hue-vo;hue;h;o;u,e,o;h,v
-huevo frito;Alimentos;1f373;Solo visual;m;;;;h;o;u,e,o,i,o;h,v,f,r,t
-iglesia;Edificios y lugares;26ea;Sí;f;singular;i-gle-sia;gle;i;a;i,e,i,a;g,l,s
-impresora;Escuela y casa;1f5a8;Sí;f;singular;im-pre-so-ra;so;i;a;i,e,o,a;m,p,r,s,r
-imán;Escuela y casa;1f9f2;Sí;m;singular;i-mán;mán;i;n;i,á;m,n
-inodoro;Escuela y casa;1f6bd;Sí;m;singular;i-no-do-ro;do;i;o;i,o,o,o;n,d,r
-isla;Naturaleza;1f3dd;Sí;f;singular;is-la;is;i;a;i,a;s,l
-jabón;Escuela y casa;1f9fc;Sí;m;singular;ja-bón;bón;j;n;a,ó;j,b,n
-jarrón;Escuela y casa;1f3fa;Sí;m;singular;ja-rrón;rrón;j;n;a,ó;j,r,r,n
-jeringa;Herramientas y oficios;1f489;Sí;f;singular;je-rin-ga;rin;j;a;e,i,a;j,r,n,g
-jirafa;Animales;1f992;Sí;f;singular;ji-ra-fa;ra;j;a;i,a,a;j,r,f
-kimono;Deportes;1f94b;Solo visual;m;singular;ki-mo-no;mo;k;o;i,o,o;k,m,n
-kiwi;Alimentos;1f95d;Solo visual;m;singular;ki-wi;ki;k;i;i,i;k,w
-koala;Animales;1f428;Sí;m;singular;ko-a-la;a;k;a;o,a,a;k,l
-ladrillo;Herramientas y oficios;1f9f1;Sí;m;singular;la-dri-llo;dri;l;o;a,i,o;l,d,r,l,l
-lagartija;Animales;1f98e;Sí;f;singular;la-gar-ti-ja;ti;l;a;a,a,i,a;l,g,r,t,j
-lancha;Transportes;1f6a4;Sí;f;singular;lan-cha;lan;l;a;a,a;l,n,c,h
-langosta;Animales;1f99e;Sí;f;singular;lan-gos-ta;gos;l;a;a,o,a;l,n,g,s,t
-lazo de pan;Alimentos;1f968;Solo visual;m;;;;l;n;a,o,e,a;l,z,d,p,n
-leche;Alimentos;1f95b;Sí;f;singular;le-che;le;l;e;e,e;l,c,h
-lechuga;Alimentos;1f96c;Sí;f;singular;le-chu-ga;chu;l;a;e,u,a;l,c,h,g
-lengua;Cuerpo humano;1f445;Sí;f;singular;len-gua;len;l;a;e,u,a;l,n,g
-león;Animales;1f981;Sí;m;singular;le-ón;ón;l;n;e,ó;l,n
-libreta;Escuela y casa;1f4d2;Sí;f;singular;li-bre-ta;bre;l;a;i,e,a;l,b,r,t
-libro;Escuela y casa;1f4d5;Sí;m;singular;li-bro;li;l;o;i,o;l,b,r
-libro abierto;Escuela y casa;1f4d6;Solo visual;m;;;;l;o;i,o,a,i,e,o;l,b,r,b,r,t
-libros;Escuela y casa;1f4da;Solo visual;m;plural;li-bros;li;l;s;i,o;l,b,r,s
-limón;Alimentos;1f34b;Sí;m;singular;li-món;món;l;n;i,ó;l,m,n
-linterna;Escuela y casa;1f526;Sí;f;singular;lin-ter-na;ter;l;a;i,e,a;l,n,t,r,n
-llama;Animales;1f999;Sí;f;singular;lla-ma;lla;l;a;a,a;l,l,m
-llave;Escuela y casa;1f511;Sí;f;singular;lla-ve;lla;l;e;a,e;l,l,v
-llave inglesa;Herramientas y oficios;1f527;Solo visual;f;;;;l;a;a,e,i,e,a;l,l,v,n,g,l,s
-lluvia;Naturaleza;1f327;Sí;f;singular;llu-via;llu;l;a;u,i,a;l,l,v
-lobo;Animales;1f43a;Sí;m;singular;lo-bo;lo;l;o;o,o;l,b
-locomotora;Transportes;1f682;Sí;f;singular;lo-co-mo-to-ra;to;l;a;o,o,o,o,a;l,c,m,t,r
-loro;Animales;1f99c;Sí;m;singular;lo-ro;lo;l;o;o,o;l,r
-luna;Naturaleza;1f319;Sí;f;singular;lu-na;lu;l;a;u,a;l,n
-lápiz;Escuela y casa;270f;Sí;m;singular;lá-piz;lá;l;z;á,i;l,p,z
-maceta;Naturaleza;1fab4;Sí;f;singular;ma-ce-ta;ce;m;a;a,e,a;m,c,t
-magdalena;Alimentos;1f9c1;Sí;f;singular;mag-da-le-na;le;m;a;a,a,e,a;m,g,d,l,n
-maleta;Escuela y casa;1f9f3;Sí;f;singular;ma-le-ta;le;m;a;a,e,a;m,l,t
-mango;Alimentos;1f96d;Sí;m;singular;man-go;man;m;o;a,o;m,n,g
-mano;Cuerpo humano;270b;Sí;f;singular;ma-no;ma;m;o;a,o;m,n
-mantequilla;Alimentos;1f9c8;Sí;f;singular;man-te-qui-lla;qui;m;a;a,e,u,i,a;m,n,t,q,l,l
-manzana;Alimentos;1f34e;Sí;f;singular;man-za-na;za;m;a;a,a,a;m,n,z,n
-mapache;Animales;1f99d;Sí;m;singular;ma-pa-che;pa;m;e;a,a,e;m,p,c,h
-maquinilla;Escuela y casa;1fa92;Sí;f;singular;ma-qui-ni-lla;ni;m;a;a,u,i,i,a;m,q,n,l,l
-mariposa;Animales;1f98b;Sí;f;singular;ma-ri-po-sa;po;m;a;a,i,o,a;m,r,p,s
-mariquita;Animales;1f41e;Sí;f;singular;ma-ri-qui-ta;qui;m;a;a,i,u,i,a;m,r,q,t
-martillo;Herramientas y oficios;1f528;Sí;m;singular;mar-ti-llo;ti;m;o;a,i,o;m,r,t,l,l
-matrioska;Ropa y juguetes;1fa86;Solo visual;f;singular;ma-trios-ka;trios;m;a;a,i,o,a;m,t,r,s,k
-maíz;Alimentos;1f33d;Sí;m;singular;ma-íz;íz;m;z;a,í;m,z
-medalla;Deportes;1f947;Sí;f;singular;me-da-lla;da;m;a;e,a,a;m,d,l,l
-melocotón;Alimentos;1f351;Sí;m;singular;me-lo-co-tón;tón;m;n;e,o,o,ó;m,l,c,t,n
-melón;Alimentos;1f348;Sí;m;singular;me-lón;lón;m;n;e,ó;m,l,n
-metro;Transportes;1f687;Sí;m;singular;me-tro;me;m;o;e,o;m,t,r
-mezquita;Edificios y lugares;1f54c;Sí;f;singular;mez-qui-ta;qui;m;a;e,u,i,a;m,z,q,t
-microscopio;Herramientas y oficios;1f52c;Sí;m;singular;mi-cros-co-pio;co;m;o;i,o,o,i,o;m,c,r,s,c,p
-micrófono;Instrumentos;1f3a4;Sí;m;singular;mi-cró-fo-no;cró;m;o;i,ó,o,o;m,c,r,f,n
-miel;Alimentos;1f36f;Sí;f;singular;miel;miel;m;l;i,e;m,l
-mochila;Escuela y casa;1f392;Sí;f;singular;mo-chi-la;chi;m;a;o,i,a;m,c,h,l
-mofeta;Animales;1f9a8;Sí;f;singular;mo-fe-ta;fe;m;a;o,e,a;m,f,t
-moneda;Herramientas y oficios;1fa99;Sí;f;singular;mo-ne-da;ne;m;a;o,e,a;m,n,d
-monedero;Ropa y juguetes;1f45b;Sí;m;singular;mo-ne-de-ro;de;m;o;o,e,e,o;m,n,d,r
-mono;Animales;1f412;Sí;m;singular;mo-no;mo;m;o;o,o;m,n
-monopatín;Transportes;1f6f9;Sí;m;singular;mo-no-pa-tín;tín;m;n;o,o,a,í;m,n,p,t,n
-montaña;Naturaleza;26f0;Sí;f;singular;mon-ta-ña;ta;m;a;o,a,a;m,n,t,ñ
-montaña nevada;Naturaleza;1f3d4;Solo visual;f;;;;m;a;o,a,a,e,a,a;m,n,t,ñ,n,v,d
-montaña rusa;Edificios y lugares;1f3a2;Solo visual;f;;;;m;a;o,a,a,u,a;m,n,t,ñ,r,s
-mosca;Animales;1fab0;Sí;f;singular;mos-ca;mos;m;a;o,a;m,s,c
-mosquito;Animales;1f99f;Sí;m;singular;mos-qui-to;qui;m;o;o,u,i,o;m,s,q,t
-moto;Transportes;1f6f5;Sí;f;singular;mo-to;mo;m;o;o,o;m,t
-motocicleta;Transportes;1f3cd;Sí;f;singular;mo-to-ci-cle-ta;cle;m;a;o,o,i,e,a;m,t,c,c,l,t
-muleta;Herramientas y oficios;1fa7c;Sí;f;singular;mu-le-ta;le;m;a;u,e,a;m,l,t
-murciélago;Animales;1f987;Sí;m;singular;mur-cié-la-go;cié;m;o;u,i,é,a,o;m,r,c,l,g
-museo;Edificios y lugares;1f3db;Solo visual;m;singular;mu-se-o;se;m;o;u,e,o;m,s
-muslo;Alimentos;1f357;Solo visual;m;singular;mus-lo;mus;m;o;u,o;m,s,l
-muñeco de nieve;Naturaleza;2603;Solo visual;m;;;;m;e;u,e,o,e,i,e,e;m,ñ,c,d,n,v
-máscaras;Ropa y juguetes;1f3ad;Solo visual;f;plural;más-ca-ras;más;m;s;á,a,a;m,s,c,r,s
-móvil;Escuela y casa;1f4f1;Sí;m;singular;mó-vil;mó;m;l;ó,i;m,v,l
-naranja;Alimentos;1f34a;Sí;f;singular;na-ran-ja;ran;n;a;a,a,a;n,r,n,j
-nariz;Cuerpo humano;1f443;Solo visual;f;singular;na-riz;riz;n;z;a,i;n,r,z
-niebla;Naturaleza;1f32b;Sí;f;singular;nie-bla;nie;n;a;i,e,a;n,b,l
-nieve;Naturaleza;1f328;Sí;f;singular;nie-ve;nie;n;e;i,e,e;n,v
-noria;Edificios y lugares;1f3a1;Solo visual;f;singular;no-ria;no;n;a;o,i,a;n,r
-nota musical;Instrumentos;1f3b5;Solo visual;f;;;;n;l;o,a,u,i,a;n,t,m,s,c,l
-nube;Naturaleza;2601;Sí;f;singular;nu-be;nu;n;e;u,e;n,b
-nutria;Animales;1f9a6;Sí;f;singular;nu-tria;nu;n;a;u,i,a;n,t,r
-ojo;Cuerpo humano;1f441;Sí;m;singular;o-jo;o;o;o;o,o;j
-ola;Naturaleza;1f30a;Sí;f;singular;o-la;o;o;a;o,a;l
-orangután;Animales;1f9a7;Sí;m;singular;o-ran-gu-tán;tán;o;n;o,a,u,á;r,n,g,t,n
-ordenador;Escuela y casa;1f5a5;Sí;m;singular;or-de-na-dor;dor;o;r;o,e,a,o;r,d,n,d,r
-oreja;Cuerpo humano;1f442;Sí;f;singular;o-re-ja;re;o;a;o,e,a;r,j
-oruga;Animales;1f41b;Sí;f;singular;o-ru-ga;ru;o;a;o,u,a;r,g
-oso;Animales;1f43b;Sí;m;singular;o-so;o;o;o;o,o;s
-ostra;Animales;1f9aa;Sí;f;singular;os-tra;os;o;a;o,a;s,t,r
-oveja;Animales;1f411;Sí;f;singular;o-ve-ja;ve;o;a;o,e,a;v,j
-ovillo;Herramientas y oficios;1f9f6;Sí;m;singular;o-vi-llo;vi;o;o;o,i,o;v,l,l
-ovni;Transportes;1f6f8;Solo visual;m;singular;ov-ni;ov;o;i;o,i;v,n
-pala;Deportes;1f3d3;Solo visual;f;singular;pa-la;pa;p;a;a,a;p,l
-paleta;Ropa y juguetes;1f3a8;Sí;f;singular;pa-le-ta;le;p;a;a,e,a;p,l,t
-palillos;Escuela y casa;1f962;Solo visual;m;plural;pa-li-llos;li;p;s;a,i,o;p,l,l,l,s
-palmera;Naturaleza;1f334;Sí;f;singular;pal-me-ra;me;p;a;a,e,a;p,l,m,r
-paloma;Animales;1f54a;Sí;f;singular;pa-lo-ma;lo;p;a;a,o,a;p,l,m
-palomitas;Alimentos;1f37f;Solo visual;f;plural;pa-lo-mi-tas;mi;p;s;a,o,i,a;p,l,m,t,s
-pan;Alimentos;1f35e;Sí;m;singular;pan;pan;p;n;a;p,n
-panda;Animales;1f43c;Sí;m;singular;pan-da;pan;p;a;a,a;p,n,d
-panecillo;Alimentos;1f96f;Solo visual;m;singular;pa-ne-ci-llo;ci;p;o;a,e,i,o;p,n,c,l,l
-pantalón;Ropa y juguetes;1f456;Sí;m;singular;pan-ta-lón;lón;p;n;a,a,ó;p,n,t,l,n
-pantalón corto;Ropa y juguetes;1fa73;Solo visual;m;;;;p;o;a,a,ó,o,o;p,n,t,l,n,c,r,t
-papel higiénico;Escuela y casa;1f9fb;Solo visual;m;;;;p;o;a,e,i,i,é,i,o;p,p,l,h,g,n,c
-paracaídas;Transportes;1fa82;Sí;m;singular;pa-ra-ca-í-das;í;p;s;a,a,a,í,a;p,r,c,d,s
-paraguas;Escuela y casa;2602;Sí;m;singular;pa-ra-guas;ra;p;s;a,a,u,a;p,r,g,s
-patata;Alimentos;1f954;Sí;f;singular;pa-ta-ta;ta;p;a;a,a,a;p,t,t
-patatas fritas;Alimentos;1f35f;Solo visual;f;plural;;;p;s;a,a,a,i,a;p,t,t,s,f,r,t,s
-patinete;Transportes;1f6f4;Sí;m;singular;pa-ti-ne-te;ne;p;e;a,i,e,e;p,t,n,t
-pato;Animales;1f986;Sí;m;singular;pa-to;pa;p;o;a,o;p,t
-patín;Deportes;26f8;Sí;m;singular;pa-tín;tín;p;n;a,í;p,t,n
-patín de ruedas;Deportes;1f6fc;Solo visual;m;;;;p;s;a,í,e,u,e,a;p,t,n,d,r,d,s
-pavo;Animales;1f983;Sí;m;singular;pa-vo;pa;p;o;a,o;p,v
-pavo real;Animales;1f99a;Solo visual;m;;;;p;l;a,o,e,a;p,v,r,l
-pelota;Ropa y juguetes;26bd;Sí;f;singular;pe-lo-ta;lo;p;a;e,o,a;p,l,t
-pelota de béisbol;Deportes;26be;Solo visual;f;;;;p;l;e,o,a,e,é,i,o;p,l,t,d,b,s,b,l
-pelota de sófbol;Deportes;1f94e;Solo visual;f;;;;p;l;e,o,a,e,ó,o;p,l,t,d,s,f,b,l
-pelota de tenis;Deportes;1f3be;Solo visual;f;;;;p;s;e,o,a,e,e,i;p,l,t,d,t,n,s
-peluche;Escuela y casa;1f9f8;Sí;m;singular;pe-lu-che;lu;p;e;e,u,e;p,l,c,h
-pepino;Alimentos;1f952;Sí;m;singular;pe-pi-no;pi;p;o;e,i,o;p,p,n
-pera;Alimentos;1f350;Sí;f;singular;pe-ra;pe;p;a;e,a;p,r
-perezoso;Animales;1f9a5;Solo visual;m;singular;pe-re-zo-so;zo;p;o;e,e,o,o;p,r,z,s
-periódico;Escuela y casa;1f4f0;Sí;m;singular;pe-rió-di-co;rió;p;o;e,i,ó,i,o;p,r,d,c
-perrito caliente;Alimentos;1f32d;Solo visual;m;;;;p;e;e,i,o,a,i,e,e;p,r,r,t,c,l,n,t
-perro;Animales;1f415;Sí;m;singular;pe-rro;pe;p;o;e,o;p,r,r
-pez;Animales;1f41f;Sí;m;singular;pez;pez;p;z;e;p,z
-pez globo;Animales;1f421;Solo visual;m;;;;p;o;e,o,o;p,z,g,l,b
-pez tropical;Animales;1f420;Solo visual;m;;;;p;l;e,o,i,a;p,z,t,r,p,c,l
-peón;Ropa y juguetes;265f;Solo visual;m;singular;pe-ón;ón;p;n;e,ó;p,n
-piano;Instrumentos;1f3b9;Sí;m;singular;pia-no;pia;p;o;i,a,o;p,n
-pico;Herramientas y oficios;26cf;Sí;m;singular;pi-co;pi;p;o;i,o;p,c
-pie;Cuerpo humano;1f9b6;Solo visual;m;singular;pie;pie;p;e;i,e;p
-pierna;Cuerpo humano;1f9b5;Sí;f;singular;pier-na;pier;p;a;i,e,a;p,r,n
-pila;Herramientas y oficios;1f50b;Sí;f;singular;pi-la;pi;p;a;i,a;p,l
-pimiento;Alimentos;1fad1;Sí;m;singular;pi-mien-to;mien;p;o;i,i,e,o;p,m,n,t
-pincel;Escuela y casa;1f58c;Sí;m;singular;pin-cel;cel;p;l;i,e;p,n,c,l
-pingüino;Animales;1f427;Sí;m;singular;pin-güi-no;güi;p;o;i,ü,i,o;p,n,g,n
-pino;Naturaleza;1f332;Sí;m;singular;pi-no;pi;p;o;i,o;p,n
-piruleta;Alimentos;1f36d;Sí;f;singular;pi-ru-le-ta;le;p;a;i,u,e,a;p,r,l,t
-pizza;Alimentos;1f355;Sí;f;singular;piz-za;piz;p;a;i,a;p,z,z
-piña;Alimentos;1f34d;Sí;f;singular;pi-ña;pi;p;a;i,a;p,ñ
-planeta;Naturaleza;1fa90;Sí;m;singular;pla-ne-ta;ne;p;a;a,e,a;p,l,n,t
-plato;Escuela y casa;1f37d;Solo visual;m;singular;pla-to;pla;p;o;a,o;p,l,t
-playa;Naturaleza;1f3d6;Sí;f;singular;pla-ya;pla;p;a;a,a;p,l,y
-plátano;Alimentos;1f34c;Sí;m;singular;plá-ta-no;plá;p;o;á,a,o;p,l,t,n
-pollito;Animales;1f424;Sí;m;singular;po-lli-to;lli;p;o;o,i,o;p,l,l,t
-portátil;Escuela y casa;1f4bb;Sí;m;singular;por-tá-til;tá;p;l;o,á,i;p,r,t,t,l
-puente;Edificios y lugares;1f309;Sí;m;singular;puen-te;puen;p;e;u,e,e;p,n,t
-puerta;Escuela y casa;1f6aa;Sí;f;singular;puer-ta;puer;p;a;u,e,a;p,r,t
-pulmones;Cuerpo humano;1fac1;Solo visual;m;plural;pul-mo-nes;mo;p;s;u,o,e;p,l,m,n,s
-pulpo;Animales;1f419;Sí;m;singular;pul-po;pul;p;o;u,o;p,l,p
-puzle;Ropa y juguetes;1f9e9;Solo visual;m;singular;puz-le;puz;p;e;u,e;p,z,l
-pájaro;Animales;1f426;Sí;m;singular;pá-ja-ro;pá;p;o;á,a,o;p,j,r
-queso;Alimentos;1f9c0;Sí;m;singular;que-so;que;q;o;u,e,o;q,s
-radio;Escuela y casa;1f4fb;Solo visual;f;singular;ra-dio;ra;r;o;a,i,o;r,d
-radiografía;Herramientas y oficios;1fa7b;Sí;f;singular;ra-dio-gra-fí-a;fí;r;a;a,i,o,a,í,a;r,d,g,r,f
-ramo;Naturaleza;1f490;Sí;m;singular;ra-mo;ra;r;o;a,o;r,m
-rana;Animales;1f438;Sí;f;singular;ra-na;ra;r;a;a,a;r,n
-raqueta;Deportes;1f3f8;Sí;f;singular;ra-que-ta;que;r;a;a,u,e,a;r,q,t
-ratón;Animales;1f401;Sí;m;singular;ra-tón;tón;r;n;a,ó;r,t,n
-ratón de ordenador;Escuela y casa;1f5b1;Solo visual;m;;;;r;r;a,ó,e,o,e,a,o;r,t,n,d,r,d,n,d,r
-rayo;Naturaleza;26a1;Sí;m;singular;ra-yo;ra;r;o;a,o;r,y
-regalo;Ropa y juguetes;1f381;Sí;m;singular;re-ga-lo;ga;r;o;e,a,o;r,g,l
-regla;Escuela y casa;1f4cf;Sí;f;singular;re-gla;re;r;a;e,a;r,g,l
-reloj;Escuela y casa;23f0;Sí;m;singular;re-loj;loj;r;j;e,o;r,l,j
-reloj de arena;Escuela y casa;231b;Solo visual;m;;;;r;a;e,o,e,a,e,a;r,l,j,d,r,n
-reloj de mesa;Escuela y casa;1f570;Solo visual;m;;;;r;a;e,o,e,e,a;r,l,j,d,m,s
-rinoceronte;Animales;1f98f;Sí;m;singular;ri-no-ce-ron-te;ron;r;e;i,o,e,o,e;r,n,c,r,n,t
-roca;Naturaleza;1faa8;Sí;f;singular;ro-ca;ro;r;a;o,a;r,c
-rosa;Naturaleza;1f339;Sí;f;singular;ro-sa;ro;r;a;o,a;r,s
-rueda;Transportes;1f6de;Sí;f;singular;rue-da;rue;r;a;u,e,a;r,d
-salero;Escuela y casa;1f9c2;Sí;m;singular;sa-le-ro;le;s;o;a,e,o;s,l,r
-sandalia;Ropa y juguetes;1f461;Sí;f;singular;san-da-lia;da;s;a;a,a,i,a;s,n,d,l
-sandía;Alimentos;1f349;Sí;f;singular;san-dí-a;dí;s;a;a,í,a;s,n,d
-satélite;Transportes;1f6f0;Sí;m;singular;sa-té-li-te;té;s;e;a,é,i,e;s,t,l,t
-saxofón;Instrumentos;1f3b7;Sí;m;singular;sa-xo-fón;fón;s;n;a,o,ó;s,x,f,n
-semáforo;Transportes;1f6a6;Sí;m;singular;se-má-fo-ro;má;s;o;e,á,o,o;s,m,f,r
-serpiente;Animales;1f40d;Sí;f;singular;ser-pien-te;pien;s;e;e,i,e,e;s,r,p,n,t
-seta;Naturaleza;1f344;Sí;f;singular;se-ta;se;s;a;e,a;s,t
-sierra;Herramientas y oficios;1fa9a;Sí;f;singular;sie-rra;sie;s;a;i,e,a;s,r,r
-silla;Escuela y casa;1fa91;Sí;f;singular;si-lla;si;s;a;i,a;s,l,l
-sobre;Escuela y casa;2709;Sí;m;singular;so-bre;so;s;e;o,e;s,b,r
-sofá;Escuela y casa;1f6cb;Sí;m;singular;so-fá;fá;s;á;o,á;s,f
-sol;Naturaleza;2600;Sí;m;singular;sol;sol;s;l;o;s,l
-sombrero;Ropa y juguetes;1f452;Sí;m;singular;som-bre-ro;bre;s;o;o,e,o;s,m,b,r,r
-sombrero de copa;Ropa y juguetes;1f3a9;Solo visual;m;;;;s;a;o,e,o,e,o,a;s,m,b,r,r,d,c,p
-surtidor;Transportes;26fd;Solo visual;m;singular;sur-ti-dor;dor;s;r;u,i,o;s,r,t,d,r
-sushi;Alimentos;1f363;Solo visual;m;singular;su-shi;su;s;i;u,i;s,s,h
-sándwich;Alimentos;1f96a;Solo visual;m;singular;sánd-wich;sánd;s;h;á,i;s,n,d,w,c,h
-taco;Alimentos;1f32e;Sí;m;singular;ta-co;ta;t;o;a,o;t,c
-tambor;Ropa y juguetes;1f941;Sí;m;singular;tam-bor;bor;t;r;a,o;t,m,b,r
-tambor africano;Instrumentos;1fa98;Solo visual;m;;;;t;o;a,o,a,i,a,o;t,m,b,r,f,r,c,n
-tarta;Alimentos;1f382;Sí;f;singular;tar-ta;tar;t;a;a,a;t,r,t
-taxi;Transportes;1f695;Sí;m;singular;ta-xi;ta;t;i;a,i;t,x
-teclado;Escuela y casa;2328;Sí;m;singular;te-cla-do;cla;t;o;e,a,o;t,c,l,d
-tejón;Animales;1f9a1;Sí;m;singular;te-jón;jón;t;n;e,ó;t,j,n
-telecabina;Transportes;1f6a1;Sí;m;singular;te-le-ca-bi-na;bi;t;a;e,e,a,i,a;t,l,c,b,n
-teleférico;Transportes;1f6a0;Sí;m;singular;te-le-fé-ri-co;fé;t;o;e,e,é,i,o;t,l,f,r,c
-telescopio;Herramientas y oficios;1f52d;Sí;m;singular;te-les-co-pio;co;t;o;e,e,o,i,o;t,l,s,c,p
-televisión;Escuela y casa;1f4fa;Sí;f;singular;te-le-vi-sión;sión;t;n;e,e,i,i,ó;t,l,v,s,n
-teléfono;Escuela y casa;260e;Sí;m;singular;te-lé-fo-no;lé;t;o;e,é,o,o;t,l,f,n
-tetera;Escuela y casa;1fad6;Sí;f;singular;te-te-ra;te;t;a;e,e,a;t,t,r
-tiburón;Animales;1f988;Sí;m;singular;ti-bu-rón;rón;t;n;i,u,ó;t,b,r,n
-tienda de campaña;Edificios y lugares;26fa;Solo visual;f;;;;t;a;i,e,a,e,a,a,a;t,n,d,d,c,m,p,ñ
-tigre;Animales;1f405;Sí;m;singular;ti-gre;ti;t;e;i,e;t,g,r
-tijeras;Escuela y casa;2702;Solo visual;f;plural;ti-je-ras;je;t;s;i,e,a;t,j,r,s
-tiranosaurio;Animales;1f996;Solo visual;m;singular;ti-ra-no-sau-rio;sau;t;o;i,a,o,a,u,i,o;t,r,n,s,r
-tirita;Herramientas y oficios;1fa79;Sí;f;singular;ti-ri-ta;ri;t;a;i,i,a;t,r,t
-tobogán;Edificios y lugares;1f6dd;Sí;m;singular;to-bo-gán;gán;t;n;o,o,á;t,b,g,n
-todoterreno;Transportes;1f699;Sí;m;singular;to-do-te-rre-no;rre;t;o;o,o,e,e,o;t,d,t,r,r,n
-tomate;Alimentos;1f345;Sí;m;singular;to-ma-te;ma;t;e;o,a,e;t,m,t
-tormenta;Naturaleza;26c8;Sí;f;singular;tor-men-ta;men;t;a;o,e,a;t,r,m,n,t
-tornado;Naturaleza;1f32a;Sí;m;singular;tor-na-do;na;t;o;o,a,o;t,r,n,d
-tornillo;Herramientas y oficios;1f529;Sí;m;singular;tor-ni-llo;ni;t;o;o,i,o;t,r,n,l,l
-torre;Edificios y lugares;1f5fc;Sí;f;singular;to-rre;to;t;e;o,e;t,r,r
-tortita;Alimentos;1f95e;Solo visual;f;singular;tor-ti-ta;ti;t;a;o,i,a;t,r,t,t
-tortuga;Animales;1f422;Sí;f;singular;tor-tu-ga;tu;t;a;o,u,a;t,r,t,g
-tractor;Transportes;1f69c;Sí;m;singular;trac-tor;tor;t;r;a,o;t,r,c,t,r
-tranvía;Transportes;1f68a;Sí;m;singular;tran-ví-a;ví;t;a;a,í,a;t,r,n,v
-tren;Transportes;1f686;Sí;m;singular;tren;tren;t;n;e;t,r,n
-trineo;Deportes;1f6f7;Sí;m;singular;tri-ne-o;ne;t;o;i,e,o;t,r,n
-trofeo;Deportes;1f3c6;Sí;m;singular;tro-fe-o;fe;t;o;o,e,o;t,r,f
-trompeta;Ropa y juguetes;1f3ba;Sí;f;singular;trom-pe-ta;pe;t;a;o,e,a;t,r,m,p,t
-tronco;Naturaleza;1fab5;Sí;m;singular;tron-co;tron;t;o;o,o;t,r,n,c
-trébol;Naturaleza;1f340;Sí;m;singular;tré-bol;tré;t;l;é,o;t,r,b,l
-tubo de ensayo;Herramientas y oficios;1f9ea;Solo visual;m;;;;t;o;u,o,e,e,a,o;t,b,d,n,s,y
-tulipán;Naturaleza;1f337;Sí;m;singular;tu-li-pán;pán;t;n;u,i,á;t,l,p,n
-té;Alimentos;1f375;Sí;m;singular;té;té;t;é;é;t
-unicornio;Animales;1f984;Sí;m;singular;u-ni-cor-nio;cor;u;o;u,i,o,i,o;n,c,r,n
-uvas;Alimentos;1f347;Solo visual;f;plural;u-vas;u;u;s;u,a;v,s
-vaca;Animales;1f404;Sí;f;singular;va-ca;va;v;a;a,a;v,c
-vela;Escuela y casa;1f56f;Sí;f;singular;ve-la;ve;v;a;e,a;v,l
-ventana;Escuela y casa;1fa9f;Sí;f;singular;ven-ta-na;ta;v;a;e,a,a;v,n,t,n
-vestido;Ropa y juguetes;1f457;Sí;m;singular;ves-ti-do;ti;v;o;e,i,o;v,s,t,d
-violín;Ropa y juguetes;1f3bb;Sí;m;singular;vio-lín;lín;v;n;i,o,í;v,l,n
-volcán;Naturaleza;1f30b;Sí;m;singular;vol-cán;cán;v;n;o,á;v,l,c,n
-yate;Transportes;1f6e5;Sí;m;singular;ya-te;ya;y;e;a,e;y,t
-yoyó;Ropa y juguetes;1fa80;Sí;m;singular;yo-yó;yó;y;ó;o,ó;y,y
-zanahoria;Alimentos;1f955;Sí;f;singular;za-na-ho-ria;ho;z;a;a,a,o,i,a;z,n,h,r
-zapato;Ropa y juguetes;1f45f;Sí;m;singular;za-pa-to;pa;z;o;a,a,o;z,p,t
-zorro;Animales;1f98a;Sí;m;singular;zo-rro;zo;z;o;o,o;z,r,r
-zumo;Alimentos;1f9c3;Sí;m;singular;zu-mo;zu;z;o;u,o;z,m
-águila;Animales;1f985;Sí;f;singular;á-gui-la;á;á;a;á,u,i,a;g,l
-árbol;Naturaleza;1f333;Sí;m;singular;ár-bol;ár;á;l;á,o;r,b,l
+﻿nombre,categoria,genero,numero,silabas,tonica,inicial,final,uso_linguistico,uso_matematico,origen
+abeja,Animales,f,singular,a-be-ja,be,a,a,True,True,Twemoji CC BY 4.0
+abrigo,Ropa y juguetes,m,singular,a-bri-go,bri,a,o,True,True,Twemoji CC BY 4.0
+aceituna,Alimentos,f,singular,a-cei-tu-na,tu,a,a,True,True,Twemoji CC BY 4.0
+acorde,Instrumentos,m,singular,a-cor-de,cor,a,e,False,True,FICHA LAB (original)
+acordeón,Instrumentos,m,singular,a-cor-de-ón,ón,a,n,True,True,Twemoji CC BY 4.0
+aguacate,Alimentos,m,singular,a-gua-ca-te,ca,a,e,True,True,Twemoji CC BY 4.0
+aguja,Herramientas y oficios,f,singular,a-gu-ja,gu,a,a,True,True,Twemoji CC BY 4.0
+ajo,Alimentos,m,singular,a-jo,a,a,o,True,True,Twemoji CC BY 4.0
+alcachofa,Alimentos,f,singular,al-ca-cho-fa,cho,a,a,True,True,FICHA LAB (original)
+alfombra,Escuela y casa,f,singular,al-fom-bra,fom,a,a,True,True,FICHA LAB (original)
+alicates,Herramientas y oficios,m,plural,a-li-ca-tes,ca,a,s,False,True,FICHA LAB (original)
+almendra,Alimentos,f,singular,al-men-dra,men,a,a,True,True,FICHA LAB (original)
+almohada,Escuela y casa,f,singular,al-mo-ha-da,ha,a,a,True,True,FICHA LAB (original)
+alubia,Alimentos,f,singular,a-lu-bia,lu,a,a,False,True,FICHA LAB (original)
+ambulancia,Transportes,f,singular,am-bu-lan-cia,lan,a,a,True,True,Twemoji CC BY 4.0
+ancla,Transportes,f,singular,an-cla,an,a,a,True,True,Twemoji CC BY 4.0
+anillo,Ropa y juguetes,m,singular,a-ni-llo,ni,a,o,True,True,Twemoji CC BY 4.0
+antena,Herramientas y oficios,f,singular,an-te-na,te,a,a,True,True,FICHA LAB (original)
+apio,Alimentos,m,singular,a-pio,a,a,o,True,True,FICHA LAB (original)
+araña,Animales,f,singular,a-ra-ña,ra,a,a,True,True,Twemoji CC BY 4.0
+archivador,Escuela y casa,m,singular,ar-chi-va-dor,dor,a,r,True,True,FICHA LAB (original)
+arcoíris,Naturaleza,m,singular,ar-co-í-ris,í,a,s,True,True,Twemoji CC BY 4.0
+ardilla,Animales,m,singular,ar-di-lla,di,a,a,True,True,Twemoji CC BY 4.0
+arena,Naturaleza,f,singular,a-re-na,re,a,a,False,True,FICHA LAB (original)
+armario,Escuela y casa,m,singular,ar-ma-rio,ma,a,o,True,True,FICHA LAB (original)
+arpa,Instrumentos,f,singular,ar-pa,ar,a,a,True,True,FICHA LAB (original)
+arroz,Alimentos,m,singular,a-rroz,rroz,a,z,True,True,Twemoji CC BY 4.0
+arándano,Alimentos,m,singular,a-rán-da-no,rán,a,o,True,True,Twemoji CC BY 4.0
+aspiradora,Escuela y casa,f,singular,as-pi-ra-do-ra,do,a,a,True,True,FICHA LAB (original)
+auriculares,Escuela y casa,m,plural,au-ri-cu-la-res,la,a,s,False,True,Twemoji CC BY 4.0
+autobús,Transportes,m,singular,au-to-bús,bús,a,s,True,True,Twemoji CC BY 4.0
+avellana,Alimentos,f,singular,a-ve-lla-na,lla,a,a,True,True,FICHA LAB (original)
+avena,Alimentos,f,singular,a-ve-na,ve,a,a,False,True,FICHA LAB (original)
+avioneta,Transportes,f,singular,a-vio-ne-ta,ne,a,a,True,True,Twemoji CC BY 4.0
+avión,Transportes,m,singular,a-vión,vión,a,n,True,True,Twemoji CC BY 4.0
+bailarina,Ropa y juguetes,f,singular,bai-la-ri-na,ri,b,a,False,True,Twemoji CC BY 4.0
+balanza,Material de ciencias,f,singular,ba-lan-za,lan,b,a,True,True,FICHA LAB (original)
+ballena,Animales,f,singular,ba-lle-na,lle,b,a,True,True,Twemoji CC BY 4.0
+balón de baloncesto,Deportes,m,,,,b,o,False,True,Twemoji CC BY 4.0
+balón de voleibol,Deportes,m,,,,b,l,False,True,Twemoji CC BY 4.0
+balón ovalado,Deportes,m,,,,b,o,False,True,Twemoji CC BY 4.0
+banco,Edificios y lugares,m,singular,ban-co,ban,b,o,False,True,Twemoji CC BY 4.0
+banjo,Instrumentos,m,singular,ban-jo,ban,b,o,False,True,Twemoji CC BY 4.0
+barco,Transportes,m,singular,bar-co,bar,b,o,True,True,Twemoji CC BY 4.0
+barra de pan,Alimentos,f,,,,b,n,False,True,Twemoji CC BY 4.0
+batidora,Escuela y casa,f,singular,ba-ti-do-ra,do,b,a,True,True,FICHA LAB (original)
+bañador,Ropa y juguetes,m,singular,ba-ña-dor,dor,b,r,True,True,Twemoji CC BY 4.0
+bañera,Escuela y casa,f,singular,ba-ñe-ra,ñe,b,a,True,True,Twemoji CC BY 4.0
+beicon,Alimentos,m,singular,bei-con,bei,b,n,True,True,Twemoji CC BY 4.0
+bellota,Naturaleza,f,singular,be-llo-ta,llo,b,a,True,True,FICHA LAB (original)
+berenjena,Alimentos,f,singular,be-ren-je-na,je,b,a,True,True,Twemoji CC BY 4.0
+berro,Alimentos,m,singular,be-rro,be,b,o,False,True,FICHA LAB (original)
+bicicleta,Transportes,f,singular,bi-ci-cle-ta,cle,b,a,True,True,Twemoji CC BY 4.0
+billete,Herramientas y oficios,m,singular,bi-lle-te,lle,b,e,True,True,Twemoji CC BY 4.0
+biquini,Ropa y juguetes,m,singular,bi-qui-ni,qui,b,i,True,True,Twemoji CC BY 4.0
+bizcocho,Alimentos,m,singular,biz-co-cho,co,b,o,True,True,FICHA LAB (original)
+bloc de notas,Escuela y casa,m,,,,b,s,False,True,Twemoji CC BY 4.0
+blusa,Ropa y juguetes,f,singular,blu-sa,blu,b,a,True,True,Twemoji CC BY 4.0
+boca,Cuerpo humano,f,singular,bo-ca,bo,b,a,True,True,Twemoji CC BY 4.0
+bolos,Deportes,m,plural,bo-los,bo,b,s,False,True,Twemoji CC BY 4.0
+bolsa de dinero,Herramientas y oficios,f,,,,b,o,False,True,Twemoji CC BY 4.0
+bolsas,Escuela y casa,f,plural,bol-sas,bol,b,s,False,True,Twemoji CC BY 4.0
+bolso,Ropa y juguetes,m,singular,bol-so,bol,b,o,True,True,Twemoji CC BY 4.0
+bolígrafo,Escuela y casa,m,singular,bo-lí-gra-fo,lí,b,o,True,True,Twemoji CC BY 4.0
+bombilla,Escuela y casa,f,singular,bom-bi-lla,bi,b,a,True,True,Twemoji CC BY 4.0
+borrador,Escuela y casa,m,singular,bo-rra-dor,dor,b,r,False,True,FICHA LAB (original)
+bota,Ropa y juguetes,f,singular,bo-ta,bo,b,a,True,True,Twemoji CC BY 4.0
+bota alta,Ropa y juguetes,f,,,,b,a,False,True,Twemoji CC BY 4.0
+bote,Escuela y casa,m,singular,bo-te,bo,b,e,False,True,Twemoji CC BY 4.0
+botella,Escuela y casa,f,singular,bo-te-lla,te,b,a,True,True,FICHA LAB (original)
+botón,Ropa y juguetes,m,singular,bo-tón,tón,b,n,True,True,FICHA LAB (original)
+brazo,Cuerpo humano,m,singular,bra-zo,bra,b,o,False,True,Twemoji CC BY 4.0
+broca,Herramientas y oficios,f,singular,bro-ca,bro,b,a,False,True,FICHA LAB (original)
+brocha,Herramientas y oficios,f,singular,bro-cha,bro,b,a,True,True,FICHA LAB (original)
+brote,Naturaleza,m,singular,bro-te,bro,b,e,True,True,Twemoji CC BY 4.0
+brócoli,Alimentos,m,singular,bró-co-li,bró,b,i,True,True,Twemoji CC BY 4.0
+brújula,Herramientas y oficios,f,singular,brú-ju-la,brú,b,a,True,True,Twemoji CC BY 4.0
+buey,Animales,m,singular,buey,buey,b,y,False,True,Twemoji CC BY 4.0
+bufanda,Ropa y juguetes,f,singular,bu-fan-da,fan,b,a,True,True,Twemoji CC BY 4.0
+buque,Transportes,m,singular,bu-que,bu,b,e,True,True,Twemoji CC BY 4.0
+burrito,Alimentos,m,singular,bu-rri-to,rri,b,o,True,True,Twemoji CC BY 4.0
+búfalo,Animales,m,singular,bú-fa-lo,bú,b,o,False,True,Twemoji CC BY 4.0
+búho,Animales,m,singular,bú-ho,bú,b,o,True,True,Twemoji CC BY 4.0
+caballo,Animales,m,singular,ca-ba-llo,ba,c,o,True,True,Twemoji CC BY 4.0
+cable,Herramientas y oficios,m,singular,ca-ble,ca,c,e,False,True,FICHA LAB (original)
+cabra,Animales,f,singular,ca-bra,ca,c,a,True,True,Twemoji CC BY 4.0
+cacahuete,Alimentos,m,singular,ca-ca-hue-te,hue,c,e,True,True,Twemoji CC BY 4.0
+cactus,Naturaleza,m,singular,cac-tus,cac,c,s,True,True,Twemoji CC BY 4.0
+cadena,Herramientas y oficios,f,singular,ca-de-na,de,c,a,True,True,FICHA LAB (original)
+café,Alimentos,m,singular,ca-fé,fé,c,é,True,True,Twemoji CC BY 4.0
+caja,Escuela y casa,f,singular,ca-ja,ca,c,a,True,True,Twemoji CC BY 4.0
+caja de herramientas,Herramientas y oficios,f,,,,c,s,False,True,Twemoji CC BY 4.0
+calabacín,Alimentos,m,singular,ca-la-ba-cín,cín,c,n,True,True,FICHA LAB (original)
+calamar,Animales,m,singular,ca-la-mar,mar,c,r,True,True,Twemoji CC BY 4.0
+calcetines,Ropa y juguetes,m,plural,cal-ce-ti-nes,ti,c,s,False,True,Twemoji CC BY 4.0
+calendario,Escuela y casa,m,singular,ca-len-da-rio,da,c,o,True,True,FICHA LAB (original)
+cama,Escuela y casa,f,singular,ca-ma,ca,c,a,True,True,Twemoji CC BY 4.0
+camello,Animales,m,singular,ca-me-llo,me,c,o,True,True,Twemoji CC BY 4.0
+camisa,Ropa y juguetes,f,singular,ca-mi-sa,mi,c,a,True,True,FICHA LAB (original)
+camiseta,Ropa y juguetes,f,singular,ca-mi-se-ta,se,c,a,True,True,Twemoji CC BY 4.0
+camión,Transportes,m,singular,ca-mión,mión,c,n,True,True,Twemoji CC BY 4.0
+camión de bomberos,Transportes,m,,,,c,s,False,True,Twemoji CC BY 4.0
+campana,Escuela y casa,f,singular,cam-pa-na,pa,c,a,True,True,Twemoji CC BY 4.0
+canaleta,Herramientas y oficios,f,singular,ca-na-le-ta,le,c,a,True,True,FICHA LAB (original)
+canasta,Deportes,f,singular,ca-na-sta,na,c,a,False,True,FICHA LAB (original)
+cangrejo,Animales,m,singular,can-gre-jo,gre,c,o,True,True,Twemoji CC BY 4.0
+canguro,Animales,m,singular,can-gu-ro,gu,c,o,True,True,Twemoji CC BY 4.0
+canoa,Transportes,f,singular,ca-no-a,no,c,a,True,True,Twemoji CC BY 4.0
+caracol,Animales,m,singular,ca-ra-col,col,c,l,True,True,Twemoji CC BY 4.0
+caramelo,Alimentos,m,singular,ca-ra-me-lo,me,c,o,True,True,Twemoji CC BY 4.0
+carpeta,Escuela y casa,f,singular,car-pe-ta,pe,c,a,True,True,Twemoji CC BY 4.0
+carrete,Ropa y juguetes,m,singular,ca-rre-te,rre,c,e,True,True,FICHA LAB (original)
+carretilla,Herramientas y oficios,f,singular,ca-rre-ti-lla,ti,c,a,True,True,FICHA LAB (original)
+carro,Escuela y casa,m,singular,ca-rro,ca,c,o,False,True,Twemoji CC BY 4.0
+casa,Escuela y casa,f,singular,ca-sa,ca,c,a,True,True,Twemoji CC BY 4.0
+cascada,Naturaleza,f,singular,cas-ca-da,ca,c,a,False,True,FICHA LAB (original)
+casco,Ropa y juguetes,m,singular,cas-co,cas,c,o,True,True,Twemoji CC BY 4.0
+casco militar,Herramientas y oficios,m,,,,c,r,False,True,Twemoji CC BY 4.0
+castaña,Alimentos,f,singular,cas-ta-ña,ta,c,a,False,True,Twemoji CC BY 4.0
+castañuela,Instrumentos,f,singular,cas-ta-ñue-la,ñue,c,a,True,True,FICHA LAB (original)
+castillo,Edificios y lugares,m,singular,cas-ti-llo,ti,c,o,True,True,Twemoji CC BY 4.0
+castor,Animales,m,singular,cas-tor,tor,c,r,True,True,Twemoji CC BY 4.0
+cazo,Escuela y casa,m,singular,ca-zo,ca,c,o,False,True,FICHA LAB (original)
+caña,Naturaleza,f,singular,ca-ña,ca,c,a,False,True,FICHA LAB (original)
+cebolla,Alimentos,f,singular,ce-bo-lla,bo,c,a,True,True,Twemoji CC BY 4.0
+cebra,Animales,f,singular,ce-bra,ce,c,a,True,True,Twemoji CC BY 4.0
+cepillo,Herramientas y oficios,m,singular,ce-pi-llo,pi,c,o,False,True,FICHA LAB (original)
+cepillo de dientes,Escuela y casa,m,,,,c,s,False,True,Twemoji CC BY 4.0
+cera,Escuela y casa,f,singular,ce-ra,ce,c,a,False,True,Twemoji CC BY 4.0
+cerdo,Animales,m,singular,cer-do,cer,c,o,True,True,Twemoji CC BY 4.0
+cerebro,Cuerpo humano,m,singular,ce-re-bro,re,c,o,True,True,Twemoji CC BY 4.0
+cereza,Alimentos,f,singular,ce-re-za,re,c,a,True,True,Twemoji CC BY 4.0
+cesta,Escuela y casa,f,singular,ces-ta,ces,c,a,True,True,Twemoji CC BY 4.0
+chaleco,Ropa y juguetes,m,singular,cha-le-co,le,c,o,True,True,FICHA LAB (original)
+chincheta,Escuela y casa,f,singular,chin-che-ta,che,c,a,True,True,Twemoji CC BY 4.0
+chincheta redonda,Escuela y casa,f,,,,c,a,False,True,Twemoji CC BY 4.0
+chocolate,Alimentos,m,singular,cho-co-la-te,la,c,e,True,True,Twemoji CC BY 4.0
+chorizo,Alimentos,m,singular,cho-ri-zo,ri,c,o,True,True,FICHA LAB (original)
+ciervo,Animales,m,singular,cier-vo,cier,c,o,True,True,Twemoji CC BY 4.0
+cilindro,Formas y objetos geométricos,m,singular,ci-lin-dro,lin,c,o,False,False,FICHA LAB (original)
+cincel,Herramientas y oficios,m,singular,cin-cel,cel,c,l,True,True,FICHA LAB (original)
+cinturón,Ropa y juguetes,m,singular,cin-tu-rón,rón,c,n,True,True,FICHA LAB (original)
+ciruela,Alimentos,f,singular,ci-rue-la,rue,c,a,True,True,FICHA LAB (original)
+cisne,Animales,m,singular,cis-ne,cis,c,e,True,True,Twemoji CC BY 4.0
+clarinete,Instrumentos,m,singular,cla-ri-ne-te,ne,c,e,True,True,FICHA LAB (original)
+clavel,Naturaleza,m,singular,cla-vel,vel,c,l,True,True,FICHA LAB (original)
+clavo,Herramientas y oficios,m,singular,cla-vo,cla,c,o,True,True,FICHA LAB (original)
+clip,Escuela y casa,m,singular,clip,clip,c,p,False,True,Twemoji CC BY 4.0
+coche,Transportes,m,singular,co-che,co,c,e,True,True,Twemoji CC BY 4.0
+coche de carreras,Transportes,m,,,,c,s,False,True,Twemoji CC BY 4.0
+coche de policía,Transportes,m,,,,c,a,False,True,Twemoji CC BY 4.0
+coco,Alimentos,m,singular,co-co,co,c,o,True,True,Twemoji CC BY 4.0
+cocodrilo,Animales,m,singular,co-co-dri-lo,dri,c,o,True,True,Twemoji CC BY 4.0
+cohete,Transportes,m,singular,co-he-te,he,c,e,True,True,Twemoji CC BY 4.0
+colador,Escuela y casa,m,singular,co-la-dor,dor,c,r,True,True,FICHA LAB (original)
+cometa,Naturaleza,m,singular,co-me-ta,me,c,a,True,True,Twemoji CC BY 4.0
+cometa de papel,Ropa y juguetes,f,,,,c,l,False,True,Twemoji CC BY 4.0
+compás,Escuela y casa,m,singular,com-pás,pás,c,s,True,True,FICHA LAB (original)
+conejo,Animales,m,singular,co-ne-jo,ne,c,o,True,True,Twemoji CC BY 4.0
+cono,Formas y objetos geométricos,m,singular,co-no,co,c,o,False,False,FICHA LAB (original)
+copo,Naturaleza,m,singular,co-po,co,c,o,True,True,Twemoji CC BY 4.0
+corazón,Cuerpo humano,m,singular,co-ra-zón,zón,c,n,True,True,Twemoji CC BY 4.0
+corbata,Ropa y juguetes,f,singular,cor-ba-ta,ba,c,a,True,True,Twemoji CC BY 4.0
+corcho,Escuela y casa,m,singular,cor-cho,cor,c,o,False,True,FICHA LAB (original)
+corona,Ropa y juguetes,f,singular,co-ro-na,ro,c,a,True,True,Twemoji CC BY 4.0
+cortina,Escuela y casa,f,singular,cor-ti-na,ti,c,a,True,True,FICHA LAB (original)
+cremallera,Ropa y juguetes,f,singular,cre-ma-lle-ra,lle,c,a,True,True,FICHA LAB (original)
+crisol,Material de ciencias,m,singular,cri-sol,sol,c,l,False,True,FICHA LAB (original)
+cronómetro,Deportes,m,singular,cro-nó-me-tro,nó,c,o,True,True,FICHA LAB (original)
+cruasán,Alimentos,m,singular,crua-sán,sán,c,n,False,True,Twemoji CC BY 4.0
+crucero,Transportes,m,singular,cru-ce-ro,ce,c,o,True,True,Twemoji CC BY 4.0
+cuaderno,Escuela y casa,m,singular,cua-der-no,der,c,o,True,True,Twemoji CC BY 4.0
+cuadrado,Formas y objetos geométricos,m,singular,cua-dra-do,dra,c,o,False,False,FICHA LAB (original)
+cubiertos,Escuela y casa,m,plural,cu-bier-tos,bier,c,s,False,True,Twemoji CC BY 4.0
+cubo,Escuela y casa,m,singular,cu-bo,cu,c,o,False,True,Twemoji CC BY 4.0
+cucaracha,Animales,f,singular,cu-ca-ra-cha,ra,c,a,True,True,Twemoji CC BY 4.0
+cuchara,Escuela y casa,f,singular,cu-cha-ra,cha,c,a,True,True,Twemoji CC BY 4.0
+cuchillo,Escuela y casa,m,singular,cu-chi-llo,chi,c,o,True,True,Twemoji CC BY 4.0
+cuenco,Alimentos,m,singular,cuen-co,cuen,c,o,False,True,Twemoji CC BY 4.0
+cueva,Naturaleza,f,singular,cue-va,cue,c,a,True,True,FICHA LAB (original)
+cámara,Escuela y casa,f,singular,cá-ma-ra,cá,c,a,True,True,Twemoji CC BY 4.0
+círculo,Formas y objetos geométricos,m,singular,cír-cu-lo,cír,c,o,False,False,FICHA LAB (original)
+cómoda,Escuela y casa,f,singular,có-mo-da,có,c,a,False,True,FICHA LAB (original)
+dado,Ropa y juguetes,m,singular,da-do,da,d,o,True,True,Twemoji CC BY 4.0
+dedal,Ropa y juguetes,m,singular,de-dal,dal,d,l,True,True,FICHA LAB (original)
+delantal,Ropa y juguetes,m,singular,de-lan-tal,tal,d,l,True,True,FICHA LAB (original)
+delfín,Animales,m,singular,del-fín,fín,d,n,True,True,Twemoji CC BY 4.0
+desierto,Naturaleza,m,singular,de-sier-to,sier,d,o,True,True,Twemoji CC BY 4.0
+destornillador,Herramientas y oficios,m,singular,des-tor-ni-lla-dor,dor,d,r,True,True,Twemoji CC BY 4.0
+diana,Ropa y juguetes,f,singular,dia-na,dia,d,a,True,True,Twemoji CC BY 4.0
+diente,Cuerpo humano,m,singular,dien-te,dien,d,e,True,True,Twemoji CC BY 4.0
+dinosaurio,Animales,m,singular,di-no-sau-rio,sau,d,o,False,True,Twemoji CC BY 4.0
+disco,Escuela y casa,m,singular,dis-co,dis,d,o,False,True,FICHA LAB (original)
+donut,Alimentos,f,singular,do-nut,nut,d,t,False,True,Twemoji CC BY 4.0
+ducha,Escuela y casa,f,singular,du-cha,du,d,a,True,True,Twemoji CC BY 4.0
+elefante,Animales,m,singular,e-le-fan-te,fan,e,e,True,True,Twemoji CC BY 4.0
+embudo,Escuela y casa,m,singular,em-bu-do,bu,e,o,True,True,FICHA LAB (original)
+empanada,Alimentos,f,singular,em-pa-na-da,na,e,a,True,True,FICHA LAB (original)
+enchufe,Herramientas y oficios,m,singular,en-chu-fe,chu,e,e,True,True,Twemoji CC BY 4.0
+engranaje,Herramientas y oficios,m,singular,en-gra-na-je,na,e,e,True,True,Twemoji CC BY 4.0
+ensalada,Alimentos,f,singular,en-sa-la-da,la,e,a,True,True,Twemoji CC BY 4.0
+erizo,Animales,m,singular,e-ri-zo,ri,e,o,True,True,Twemoji CC BY 4.0
+escalera,Escuela y casa,f,singular,es-ca-le-ra,le,e,a,True,True,Twemoji CC BY 4.0
+escarabajo,Animales,m,singular,es-ca-ra-ba-jo,ba,e,o,True,True,Twemoji CC BY 4.0
+escoba,Escuela y casa,f,singular,es-co-ba,co,e,a,True,True,Twemoji CC BY 4.0
+escorpión,Animales,m,singular,es-cor-pión,pión,e,n,True,True,Twemoji CC BY 4.0
+escuadra,Escuela y casa,f,singular,es-cua-dra,cua,e,a,True,True,Twemoji CC BY 4.0
+escuela,Edificios y lugares,f,singular,es-cue-la,cue,e,a,True,True,Twemoji CC BY 4.0
+esfera,Formas y objetos geométricos,f,singular,es-fe-ra,fe,e,a,False,False,FICHA LAB (original)
+espaguetis,Alimentos,m,plural,es-pa-gue-tis,gue,e,s,False,True,Twemoji CC BY 4.0
+espejo,Escuela y casa,m,singular,es-pe-jo,pe,e,o,True,True,Twemoji CC BY 4.0
+espiga,Naturaleza,f,singular,es-pi-ga,pi,e,a,True,True,Twemoji CC BY 4.0
+esponja,Escuela y casa,f,singular,es-pon-ja,pon,e,a,True,True,Twemoji CC BY 4.0
+espátula,Herramientas y oficios,f,singular,es-pá-tu-la,pá,e,a,True,True,FICHA LAB (original)
+esquís,Deportes,m,plural,es-quís,quís,e,s,False,True,Twemoji CC BY 4.0
+estadio,Edificios y lugares,m,singular,es-ta-dio,ta,e,o,True,True,Twemoji CC BY 4.0
+estanque,Naturaleza,m,singular,es-tan-que,tan,e,e,True,True,FICHA LAB (original)
+estatua,Edificios y lugares,f,singular,es-ta-tua,ta,e,a,True,True,Twemoji CC BY 4.0
+estetoscopio,Herramientas y oficios,m,singular,es-te-tos-co-pio,co,e,o,True,True,Twemoji CC BY 4.0
+estrella,Naturaleza,f,singular,es-tre-lla,tre,e,a,True,True,Twemoji CC BY 4.0
+estuche,Escuela y casa,m,singular,es-tu-che,tu,e,e,True,True,FICHA LAB (original)
+extintor,Escuela y casa,m,singular,ex-tin-tor,tor,e,r,True,True,Twemoji CC BY 4.0
+faro,Edificios y lugares,m,singular,fa-ro,fa,f,o,True,True,FICHA LAB (original)
+farol,Escuela y casa,m,singular,fa-rol,rol,f,l,False,True,FICHA LAB (original)
+fideos,Alimentos,m,plural,fi-de-os,de,f,s,False,True,Twemoji CC BY 4.0
+filete,Alimentos,m,singular,fi-le-te,le,f,e,False,True,Twemoji CC BY 4.0
+flamenco,Animales,m,singular,fla-men-co,men,f,o,False,True,Twemoji CC BY 4.0
+flan,Alimentos,m,singular,flan,flan,f,n,True,True,Twemoji CC BY 4.0
+flauta,Instrumentos,f,singular,flau-ta,flau,f,a,True,True,FICHA LAB (original)
+flor,Naturaleza,f,singular,flor,flor,f,r,True,True,Twemoji CC BY 4.0
+folio,Escuela y casa,m,singular,fo-lio,fo,f,o,True,True,Twemoji CC BY 4.0
+fresa,Alimentos,f,singular,fre-sa,fre,f,a,True,True,Twemoji CC BY 4.0
+fuego,Naturaleza,m,singular,fue-go,fue,f,o,True,True,Twemoji CC BY 4.0
+fuente,Edificios y lugares,f,singular,fuen-te,fuen,f,e,True,True,Twemoji CC BY 4.0
+furgoneta,Transportes,f,singular,fur-go-ne-ta,ne,f,a,True,True,Twemoji CC BY 4.0
+fábrica,Edificios y lugares,f,singular,fá-bri-ca,fá,f,a,True,True,Twemoji CC BY 4.0
+gafas,Ropa y juguetes,f,plural,ga-fas,ga,g,s,False,True,Twemoji CC BY 4.0
+gafas de sol,Ropa y juguetes,f,,,,g,l,False,True,Twemoji CC BY 4.0
+galaxia,Naturaleza,f,singular,ga-la-xia,la,g,a,False,True,Twemoji CC BY 4.0
+galleta,Alimentos,f,singular,ga-lle-ta,lle,g,a,True,True,Twemoji CC BY 4.0
+gallina,Animales,f,singular,ga-lli-na,lli,g,a,True,True,Twemoji CC BY 4.0
+gallo,Animales,m,singular,ga-llo,ga,g,o,True,True,Twemoji CC BY 4.0
+gamba,Animales,f,singular,gam-ba,gam,g,a,True,True,Twemoji CC BY 4.0
+gancho,Herramientas y oficios,m,singular,gan-cho,gan,g,o,True,True,Twemoji CC BY 4.0
+garbanzo,Alimentos,m,singular,gar-ban-zo,ban,g,o,True,True,FICHA LAB (original)
+gato,Animales,m,singular,ga-to,ga,g,o,True,True,Twemoji CC BY 4.0
+girasol,Naturaleza,m,singular,gi-ra-sol,sol,g,l,True,True,Twemoji CC BY 4.0
+globo,Ropa y juguetes,m,singular,glo-bo,glo,g,o,True,True,Twemoji CC BY 4.0
+gofre,Alimentos,m,singular,go-fre,go,g,e,False,True,Twemoji CC BY 4.0
+goma,Escuela y casa,f,singular,go-ma,go,g,a,False,True,FICHA LAB (original)
+gorila,Animales,m,singular,go-ri-la,ri,g,a,True,True,Twemoji CC BY 4.0
+gorra,Ropa y juguetes,f,singular,go-rra,go,g,a,True,True,Twemoji CC BY 4.0
+gota,Naturaleza,f,singular,go-ta,go,g,a,True,True,Twemoji CC BY 4.0
+granada,Alimentos,f,singular,gra-na-da,na,g,a,False,True,FICHA LAB (original)
+granero,Edificios y lugares,m,singular,gra-ne-ro,ne,g,o,True,True,FICHA LAB (original)
+grapadora,Escuela y casa,f,singular,gra-pa-do-ra,do,g,a,True,True,FICHA LAB (original)
+grillo,Animales,m,singular,gri-llo,gri,g,o,True,True,Twemoji CC BY 4.0
+guante de boxeo,Deportes,m,,,,g,o,False,True,Twemoji CC BY 4.0
+guantes,Ropa y juguetes,m,plural,guan-tes,guan,g,s,False,True,Twemoji CC BY 4.0
+guindilla,Alimentos,f,singular,guin-di-lla,di,g,a,False,True,Twemoji CC BY 4.0
+guiso,Alimentos,m,singular,gui-so,gui,g,o,False,True,Twemoji CC BY 4.0
+guitarra,Ropa y juguetes,f,singular,gui-ta-rra,ta,g,a,True,True,Twemoji CC BY 4.0
+gusano,Animales,m,singular,gu-sa-no,sa,g,o,True,True,Twemoji CC BY 4.0
+hacha,Herramientas y oficios,f,singular,ha-cha,ha,h,a,True,True,Twemoji CC BY 4.0
+hamburguesa,Alimentos,f,singular,ham-bur-gue-sa,gue,h,a,True,True,Twemoji CC BY 4.0
+helado,Alimentos,m,singular,he-la-do,la,h,o,True,True,Twemoji CC BY 4.0
+helicóptero,Transportes,m,singular,he-li-cóp-te-ro,cóp,h,o,True,True,Twemoji CC BY 4.0
+hexágono,Formas y objetos geométricos,m,singular,he-xá-go-no,xá,h,o,False,False,FICHA LAB (original)
+hibisco,Naturaleza,m,singular,hi-bis-co,bis,h,o,False,True,Twemoji CC BY 4.0
+hielo,Escuela y casa,m,singular,hie-lo,hie,h,o,False,True,Twemoji CC BY 4.0
+hierba,Naturaleza,f,singular,hier-ba,hier,h,a,False,True,Twemoji CC BY 4.0
+higo,Alimentos,m,singular,hi-go,hi,h,o,True,True,FICHA LAB (original)
+hilo,Herramientas y oficios,m,singular,hi-lo,hi,h,o,True,True,Twemoji CC BY 4.0
+hipopótamo,Animales,m,singular,hi-po-pó-ta-mo,pó,h,o,True,True,Twemoji CC BY 4.0
+hoja,Naturaleza,f,singular,ho-ja,ho,h,a,True,True,Twemoji CC BY 4.0
+hoja de arce,Naturaleza,f,,,,h,e,False,True,Twemoji CC BY 4.0
+hojas secas,Naturaleza,f,plural,,,h,s,False,True,Twemoji CC BY 4.0
+hormiga,Animales,f,singular,hor-mi-ga,mi,h,a,True,True,Twemoji CC BY 4.0
+hospital,Edificios y lugares,m,singular,hos-pi-tal,tal,h,l,True,True,Twemoji CC BY 4.0
+hotel,Edificios y lugares,m,singular,ho-tel,tel,h,l,True,True,Twemoji CC BY 4.0
+hueso,Cuerpo humano,m,singular,hue-so,hue,h,o,True,True,Twemoji CC BY 4.0
+huevo,Alimentos,m,singular,hue-vo,hue,h,o,True,True,Twemoji CC BY 4.0
+huevo frito,Alimentos,m,,,,h,o,False,True,Twemoji CC BY 4.0
+hélice,Transportes,f,singular,hé-li-ce,hé,h,e,True,True,FICHA LAB (original)
+iglesia,Edificios y lugares,f,singular,i-gle-sia,gle,i,a,True,True,Twemoji CC BY 4.0
+impresora,Escuela y casa,f,singular,im-pre-so-ra,so,i,a,True,True,Twemoji CC BY 4.0
+imán,Escuela y casa,m,singular,i-mán,mán,i,n,True,True,Twemoji CC BY 4.0
+inodoro,Escuela y casa,m,singular,i-no-do-ro,do,i,o,True,True,Twemoji CC BY 4.0
+invernadero,Edificios y lugares,m,singular,in-ver-na-de-ro,de,i,o,True,True,FICHA LAB (original)
+isla,Naturaleza,f,singular,is-la,is,i,a,True,True,Twemoji CC BY 4.0
+islote,Naturaleza,m,singular,is-lo-te,lo,i,e,False,True,FICHA LAB (original)
+jabón,Escuela y casa,m,singular,ja-bón,bón,j,n,True,True,Twemoji CC BY 4.0
+jamón,Alimentos,m,singular,ja-món,món,j,n,True,True,FICHA LAB (original)
+jarra,Escuela y casa,f,singular,ja-rra,ja,j,a,True,True,FICHA LAB (original)
+jarrón,Escuela y casa,m,singular,ja-rrón,rrón,j,n,True,True,Twemoji CC BY 4.0
+jeringa,Herramientas y oficios,f,singular,je-rin-ga,rin,j,a,True,True,Twemoji CC BY 4.0
+jirafa,Animales,f,singular,ji-ra-fa,ra,j,a,True,True,Twemoji CC BY 4.0
+kimono,Deportes,m,singular,ki-mo-no,mo,k,o,False,True,Twemoji CC BY 4.0
+kiwi,Alimentos,m,singular,ki-wi,ki,k,i,False,True,Twemoji CC BY 4.0
+koala,Animales,m,singular,ko-a-la,a,k,a,True,True,Twemoji CC BY 4.0
+ladrillo,Herramientas y oficios,m,singular,la-dri-llo,dri,l,o,True,True,Twemoji CC BY 4.0
+lagartija,Animales,f,singular,la-gar-ti-ja,ti,l,a,True,True,Twemoji CC BY 4.0
+lancha,Transportes,f,singular,lan-cha,lan,l,a,True,True,Twemoji CC BY 4.0
+langosta,Animales,f,singular,lan-gos-ta,gos,l,a,True,True,Twemoji CC BY 4.0
+lavadora,Escuela y casa,f,singular,la-va-do-ra,do,l,a,True,True,FICHA LAB (original)
+lavanda,Naturaleza,f,singular,la-van-da,van,l,a,False,True,FICHA LAB (original)
+lazo de pan,Alimentos,m,,,,l,n,False,True,Twemoji CC BY 4.0
+leche,Alimentos,f,singular,le-che,le,l,e,True,True,Twemoji CC BY 4.0
+lechuga,Alimentos,f,singular,le-chu-ga,chu,l,a,True,True,Twemoji CC BY 4.0
+lengua,Cuerpo humano,f,singular,len-gua,len,l,a,True,True,Twemoji CC BY 4.0
+lenteja,Alimentos,f,singular,len-te-ja,te,l,a,False,True,FICHA LAB (original)
+león,Animales,m,singular,le-ón,ón,l,n,True,True,Twemoji CC BY 4.0
+libreta,Escuela y casa,f,singular,li-bre-ta,bre,l,a,True,True,Twemoji CC BY 4.0
+libro,Escuela y casa,m,singular,li-bro,li,l,o,True,True,Twemoji CC BY 4.0
+libro abierto,Escuela y casa,m,,,,l,o,False,True,Twemoji CC BY 4.0
+libros,Escuela y casa,m,plural,li-bros,li,l,s,False,True,Twemoji CC BY 4.0
+lima,Herramientas y oficios,f,singular,li-ma,li,l,a,False,True,FICHA LAB (original)
+limón,Alimentos,m,singular,li-món,món,l,n,True,True,Twemoji CC BY 4.0
+linterna,Escuela y casa,f,singular,lin-ter-na,ter,l,a,True,True,Twemoji CC BY 4.0
+llama,Animales,f,singular,lla-ma,lla,l,a,True,True,Twemoji CC BY 4.0
+llave,Escuela y casa,f,singular,lla-ve,lla,l,e,True,True,Twemoji CC BY 4.0
+llave inglesa,Herramientas y oficios,f,,,,l,a,False,True,Twemoji CC BY 4.0
+lluvia,Naturaleza,f,singular,llu-via,llu,l,a,True,True,Twemoji CC BY 4.0
+lobo,Animales,m,singular,lo-bo,lo,l,o,True,True,Twemoji CC BY 4.0
+locomotora,Transportes,f,singular,lo-co-mo-to-ra,to,l,a,True,True,Twemoji CC BY 4.0
+loro,Animales,m,singular,lo-ro,lo,l,o,True,True,Twemoji CC BY 4.0
+luna,Naturaleza,f,singular,lu-na,lu,l,a,True,True,Twemoji CC BY 4.0
+lupa,Material de ciencias,f,singular,lu-pa,lu,l,a,True,True,FICHA LAB (original)
+lápiz,Escuela y casa,m,singular,lá-piz,lá,l,z,True,True,Twemoji CC BY 4.0
+maceta,Naturaleza,f,singular,ma-ce-ta,ce,m,a,True,True,Twemoji CC BY 4.0
+magdalena,Alimentos,f,singular,mag-da-le-na,le,m,a,True,True,Twemoji CC BY 4.0
+maleta,Escuela y casa,f,singular,ma-le-ta,le,m,a,True,True,Twemoji CC BY 4.0
+mandarina,Alimentos,f,singular,man-da-ri-na,ri,m,a,False,True,FICHA LAB (original)
+mango,Alimentos,m,singular,man-go,man,m,o,True,True,Twemoji CC BY 4.0
+mano,Cuerpo humano,f,singular,ma-no,ma,m,o,True,True,Twemoji CC BY 4.0
+manta,Escuela y casa,f,singular,man-ta,man,m,a,True,True,FICHA LAB (original)
+mantequilla,Alimentos,f,singular,man-te-qui-lla,qui,m,a,True,True,Twemoji CC BY 4.0
+manzana,Alimentos,f,singular,man-za-na,za,m,a,True,True,Twemoji CC BY 4.0
+mapache,Animales,m,singular,ma-pa-che,pa,m,e,True,True,Twemoji CC BY 4.0
+maquinilla,Escuela y casa,f,singular,ma-qui-ni-lla,ni,m,a,True,True,Twemoji CC BY 4.0
+maraca,Instrumentos,f,singular,ma-ra-ca,ra,m,a,True,True,FICHA LAB (original)
+marcapáginas,Escuela y casa,m,singular,mar-ca-pá-gi-nas,pá,m,s,False,True,FICHA LAB (original)
+margarita,Naturaleza,f,singular,mar-ga-ri-ta,ri,m,a,False,True,FICHA LAB (original)
+mariposa,Animales,f,singular,ma-ri-po-sa,po,m,a,True,True,Twemoji CC BY 4.0
+mariquita,Animales,f,singular,ma-ri-qui-ta,qui,m,a,True,True,Twemoji CC BY 4.0
+martillo,Herramientas y oficios,m,singular,mar-ti-llo,ti,m,o,True,True,Twemoji CC BY 4.0
+matraz,Material de ciencias,m,singular,ma-traz,traz,m,z,True,True,FICHA LAB (original)
+matrioska,Ropa y juguetes,f,singular,ma-trios-ka,trios,m,a,False,True,Twemoji CC BY 4.0
+maíz,Alimentos,m,singular,ma-íz,íz,m,z,True,True,Twemoji CC BY 4.0
+medalla,Deportes,f,singular,me-da-lla,da,m,a,True,True,Twemoji CC BY 4.0
+melocotón,Alimentos,m,singular,me-lo-co-tón,tón,m,n,True,True,Twemoji CC BY 4.0
+melón,Alimentos,m,singular,me-lón,lón,m,n,True,True,Twemoji CC BY 4.0
+membrillo,Alimentos,m,singular,mem-bri-llo,bri,m,o,False,True,FICHA LAB (original)
+mesita,Escuela y casa,f,singular,me-si-ta,si,m,a,False,True,FICHA LAB (original)
+metro,Transportes,m,singular,me-tro,me,m,o,True,True,Twemoji CC BY 4.0
+mezquita,Edificios y lugares,f,singular,mez-qui-ta,qui,m,a,True,True,Twemoji CC BY 4.0
+microscopio,Herramientas y oficios,m,singular,mi-cros-co-pio,co,m,o,True,True,Twemoji CC BY 4.0
+micrófono,Instrumentos,m,singular,mi-cró-fo-no,cró,m,o,True,True,Twemoji CC BY 4.0
+miel,Alimentos,f,singular,miel,miel,m,l,True,True,Twemoji CC BY 4.0
+mochila,Escuela y casa,f,singular,mo-chi-la,chi,m,a,True,True,Twemoji CC BY 4.0
+mofeta,Animales,f,singular,mo-fe-ta,fe,m,a,True,True,Twemoji CC BY 4.0
+molinillo,Ropa y juguetes,m,singular,mo-li-ni-llo,ni,m,o,True,True,FICHA LAB (original)
+molino,Edificios y lugares,m,singular,mo-li-no,li,m,o,False,True,FICHA LAB (original)
+moneda,Herramientas y oficios,f,singular,mo-ne-da,ne,m,a,True,True,Twemoji CC BY 4.0
+monedero,Ropa y juguetes,m,singular,mo-ne-de-ro,de,m,o,True,True,Twemoji CC BY 4.0
+mono,Animales,m,singular,mo-no,mo,m,o,True,True,Twemoji CC BY 4.0
+monopatín,Transportes,m,singular,mo-no-pa-tín,tín,m,n,True,True,Twemoji CC BY 4.0
+montaña,Naturaleza,f,singular,mon-ta-ña,ta,m,a,True,True,Twemoji CC BY 4.0
+montaña nevada,Naturaleza,f,,,,m,a,False,True,Twemoji CC BY 4.0
+montaña rusa,Edificios y lugares,f,,,,m,a,False,True,Twemoji CC BY 4.0
+mosca,Animales,f,singular,mos-ca,mos,m,a,True,True,Twemoji CC BY 4.0
+mosquito,Animales,m,singular,mos-qui-to,qui,m,o,True,True,Twemoji CC BY 4.0
+moto,Transportes,f,singular,mo-to,mo,m,o,True,True,Twemoji CC BY 4.0
+motocicleta,Transportes,f,singular,mo-to-ci-cle-ta,cle,m,a,True,True,Twemoji CC BY 4.0
+muleta,Herramientas y oficios,f,singular,mu-le-ta,le,m,a,True,True,Twemoji CC BY 4.0
+murciélago,Animales,m,singular,mur-cié-la-go,cié,m,o,True,True,Twemoji CC BY 4.0
+museo,Edificios y lugares,m,singular,mu-se-o,se,m,o,False,True,Twemoji CC BY 4.0
+muslo,Alimentos,m,singular,mus-lo,mus,m,o,False,True,Twemoji CC BY 4.0
+muñeco de nieve,Naturaleza,m,,,,m,e,False,True,Twemoji CC BY 4.0
+máscaras,Ropa y juguetes,f,plural,más-ca-ras,más,m,s,False,True,Twemoji CC BY 4.0
+móvil,Escuela y casa,m,singular,mó-vil,mó,m,l,True,True,Twemoji CC BY 4.0
+nabo,Alimentos,m,singular,na-bo,na,n,o,True,True,FICHA LAB (original)
+naranja,Alimentos,f,singular,na-ran-ja,ran,n,a,True,True,Twemoji CC BY 4.0
+nariz,Cuerpo humano,f,singular,na-riz,riz,n,z,False,True,Twemoji CC BY 4.0
+nenúfar,Naturaleza,m,singular,ne-nú-far,nú,n,r,True,True,FICHA LAB (original)
+niebla,Naturaleza,f,singular,nie-bla,nie,n,a,True,True,Twemoji CC BY 4.0
+nieve,Naturaleza,f,singular,nie-ve,nie,n,e,True,True,Twemoji CC BY 4.0
+noria,Edificios y lugares,f,singular,no-ria,no,n,a,False,True,Twemoji CC BY 4.0
+nota musical,Instrumentos,f,,,,n,l,False,True,Twemoji CC BY 4.0
+nube,Naturaleza,f,singular,nu-be,nu,n,e,True,True,Twemoji CC BY 4.0
+nuez,Alimentos,f,singular,nuez,nuez,n,z,True,True,FICHA LAB (original)
+nutria,Animales,f,singular,nu-tria,nu,n,a,True,True,Twemoji CC BY 4.0
+oboe,Instrumentos,m,singular,o-bo-e,bo,o,e,True,True,FICHA LAB (original)
+octógono,Formas y objetos geométricos,m,singular,oc-tó-go-no,tó,o,o,False,False,FICHA LAB (original)
+ojo,Cuerpo humano,m,singular,o-jo,o,o,o,True,True,Twemoji CC BY 4.0
+ola,Naturaleza,f,singular,o-la,o,o,a,True,True,Twemoji CC BY 4.0
+olla,Escuela y casa,f,singular,o-lla,o,o,a,True,True,FICHA LAB (original)
+orangután,Animales,m,singular,o-ran-gu-tán,tán,o,n,True,True,Twemoji CC BY 4.0
+ordenador,Escuela y casa,m,singular,or-de-na-dor,dor,o,r,True,True,Twemoji CC BY 4.0
+oreja,Cuerpo humano,f,singular,o-re-ja,re,o,a,True,True,Twemoji CC BY 4.0
+oruga,Animales,f,singular,o-ru-ga,ru,o,a,True,True,Twemoji CC BY 4.0
+oso,Animales,m,singular,o-so,o,o,o,True,True,Twemoji CC BY 4.0
+ostra,Animales,f,singular,os-tra,os,o,a,True,True,Twemoji CC BY 4.0
+oveja,Animales,f,singular,o-ve-ja,ve,o,a,True,True,Twemoji CC BY 4.0
+ovillo,Herramientas y oficios,m,singular,o-vi-llo,vi,o,o,True,True,Twemoji CC BY 4.0
+ovni,Transportes,m,singular,ov-ni,ov,o,i,False,True,Twemoji CC BY 4.0
+pala,Deportes,f,singular,pa-la,pa,p,a,False,True,Twemoji CC BY 4.0
+paleta,Ropa y juguetes,f,singular,pa-le-ta,le,p,a,True,True,Twemoji CC BY 4.0
+palillos,Escuela y casa,m,plural,pa-li-llos,li,p,s,False,True,Twemoji CC BY 4.0
+palmera,Naturaleza,f,singular,pal-me-ra,me,p,a,True,True,Twemoji CC BY 4.0
+paloma,Animales,f,singular,pa-lo-ma,lo,p,a,True,True,Twemoji CC BY 4.0
+palomitas,Alimentos,f,plural,pa-lo-mi-tas,mi,p,s,False,True,Twemoji CC BY 4.0
+pan,Alimentos,m,singular,pan,pan,p,n,True,True,Twemoji CC BY 4.0
+panda,Animales,m,singular,pan-da,pan,p,a,True,True,Twemoji CC BY 4.0
+pandereta,Instrumentos,f,singular,pan-de-re-ta,re,p,a,True,True,FICHA LAB (original)
+panecillo,Alimentos,m,singular,pa-ne-ci-llo,ci,p,o,False,True,Twemoji CC BY 4.0
+pantalón,Ropa y juguetes,m,singular,pan-ta-lón,lón,p,n,True,True,Twemoji CC BY 4.0
+pantalón corto,Ropa y juguetes,m,,,,p,o,False,True,Twemoji CC BY 4.0
+papel higiénico,Escuela y casa,m,,,,p,o,False,True,Twemoji CC BY 4.0
+papelera,Escuela y casa,f,singular,pa-pe-le-ra,le,p,a,True,True,FICHA LAB (original)
+paracaídas,Transportes,m,singular,pa-ra-ca-í-das,í,p,s,True,True,Twemoji CC BY 4.0
+paraguas,Escuela y casa,m,singular,pa-ra-guas,ra,p,s,True,True,Twemoji CC BY 4.0
+patata,Alimentos,f,singular,pa-ta-ta,ta,p,a,True,True,Twemoji CC BY 4.0
+patatas fritas,Alimentos,f,plural,,,p,s,False,True,Twemoji CC BY 4.0
+patinete,Transportes,m,singular,pa-ti-ne-te,ne,p,e,True,True,Twemoji CC BY 4.0
+pato,Animales,m,singular,pa-to,pa,p,o,True,True,Twemoji CC BY 4.0
+patín,Deportes,m,singular,pa-tín,tín,p,n,True,True,Twemoji CC BY 4.0
+patín de ruedas,Deportes,m,,,,p,s,False,True,Twemoji CC BY 4.0
+pavo,Animales,m,singular,pa-vo,pa,p,o,True,True,Twemoji CC BY 4.0
+pavo real,Animales,m,,,,p,l,False,True,Twemoji CC BY 4.0
+peine,Escuela y casa,m,singular,pei-ne,pei,p,e,True,True,FICHA LAB (original)
+pelota,Ropa y juguetes,f,singular,pe-lo-ta,lo,p,a,True,True,Twemoji CC BY 4.0
+pelota de béisbol,Deportes,f,,,,p,l,False,True,Twemoji CC BY 4.0
+pelota de sófbol,Deportes,f,,,,p,l,False,True,Twemoji CC BY 4.0
+pelota de tenis,Deportes,f,,,,p,s,False,True,Twemoji CC BY 4.0
+peluche,Escuela y casa,m,singular,pe-lu-che,lu,p,e,True,True,Twemoji CC BY 4.0
+pentágono,Formas y objetos geométricos,m,singular,pen-tá-go-no,tá,p,o,False,False,FICHA LAB (original)
+peonza,Ropa y juguetes,f,singular,pe-on-za,on,p,a,True,True,FICHA LAB (original)
+pepino,Alimentos,m,singular,pe-pi-no,pi,p,o,True,True,Twemoji CC BY 4.0
+pera,Alimentos,f,singular,pe-ra,pe,p,a,True,True,Twemoji CC BY 4.0
+percha,Escuela y casa,f,singular,per-cha,per,p,a,True,True,FICHA LAB (original)
+perezoso,Animales,m,singular,pe-re-zo-so,zo,p,o,False,True,Twemoji CC BY 4.0
+periódico,Escuela y casa,m,singular,pe-rió-di-co,rió,p,o,True,True,Twemoji CC BY 4.0
+perrito caliente,Alimentos,m,,,,p,e,False,True,Twemoji CC BY 4.0
+perro,Animales,m,singular,pe-rro,pe,p,o,True,True,Twemoji CC BY 4.0
+pez,Animales,m,singular,pez,pez,p,z,True,True,Twemoji CC BY 4.0
+pez globo,Animales,m,,,,p,o,False,True,Twemoji CC BY 4.0
+pez tropical,Animales,m,,,,p,l,False,True,Twemoji CC BY 4.0
+peón,Ropa y juguetes,m,singular,pe-ón,ón,p,n,False,True,Twemoji CC BY 4.0
+piano,Instrumentos,m,singular,pia-no,pia,p,o,True,True,Twemoji CC BY 4.0
+pico,Herramientas y oficios,m,singular,pi-co,pi,p,o,True,True,Twemoji CC BY 4.0
+pie,Cuerpo humano,m,singular,pie,pie,p,e,False,True,Twemoji CC BY 4.0
+pierna,Cuerpo humano,f,singular,pier-na,pier,p,a,True,True,Twemoji CC BY 4.0
+pila,Herramientas y oficios,f,singular,pi-la,pi,p,a,True,True,Twemoji CC BY 4.0
+pimiento,Alimentos,m,singular,pi-mien-to,mien,p,o,True,True,Twemoji CC BY 4.0
+pincel,Escuela y casa,m,singular,pin-cel,cel,p,l,True,True,Twemoji CC BY 4.0
+pingüino,Animales,m,singular,pin-güi-no,güi,p,o,True,True,Twemoji CC BY 4.0
+pino,Naturaleza,m,singular,pi-no,pi,p,o,True,True,Twemoji CC BY 4.0
+pipeta,Material de ciencias,f,singular,pi-pe-ta,pe,p,a,True,True,FICHA LAB (original)
+piruleta,Alimentos,f,singular,pi-ru-le-ta,le,p,a,True,True,Twemoji CC BY 4.0
+pirámide,Formas y objetos geométricos,f,singular,pi-rá-mi-de,rá,p,e,False,False,FICHA LAB (original)
+pistacho,Alimentos,m,singular,pis-ta-cho,ta,p,o,True,True,FICHA LAB (original)
+pizarra,Escuela y casa,f,singular,pi-za-rra,za,p,a,True,True,FICHA LAB (original)
+pizza,Alimentos,f,singular,piz-za,piz,p,a,True,True,Twemoji CC BY 4.0
+piña,Alimentos,f,singular,pi-ña,pi,p,a,True,True,Twemoji CC BY 4.0
+piña de pino,Naturaleza,f,singular,,,p,o,False,True,FICHA LAB (original)
+plancha,Escuela y casa,f,singular,plan-cha,plan,p,a,False,True,FICHA LAB (original)
+planeta,Naturaleza,m,singular,pla-ne-ta,ne,p,a,True,True,Twemoji CC BY 4.0
+plato,Escuela y casa,m,singular,pla-to,pla,p,o,False,True,Twemoji CC BY 4.0
+playa,Naturaleza,f,singular,pla-ya,pla,p,a,True,True,Twemoji CC BY 4.0
+plátano,Alimentos,m,singular,plá-ta-no,plá,p,o,True,True,Twemoji CC BY 4.0
+pollito,Animales,m,singular,po-lli-to,lli,p,o,True,True,Twemoji CC BY 4.0
+portería,Deportes,f,singular,por-te-rí-a,rí,p,a,False,True,FICHA LAB (original)
+portátil,Escuela y casa,m,singular,por-tá-til,tá,p,l,True,True,Twemoji CC BY 4.0
+prensa,Material de ciencias,f,singular,pren-sa,pren,p,a,False,True,FICHA LAB (original)
+prisma,Formas y objetos geométricos,m,singular,pris-ma,pris,p,a,False,False,FICHA LAB (original)
+probeta,Material de ciencias,f,singular,pro-be-ta,be,p,a,True,True,FICHA LAB (original)
+puente,Edificios y lugares,m,singular,puen-te,puen,p,e,True,True,Twemoji CC BY 4.0
+puerro,Alimentos,m,singular,pue-rro,pue,p,o,True,True,FICHA LAB (original)
+puerta,Escuela y casa,f,singular,puer-ta,puer,p,a,True,True,Twemoji CC BY 4.0
+puerto,Edificios y lugares,m,singular,puer-to,puer,p,o,False,True,FICHA LAB (original)
+pulmones,Cuerpo humano,m,plural,pul-mo-nes,mo,p,s,False,True,Twemoji CC BY 4.0
+pulpo,Animales,m,singular,pul-po,pul,p,o,True,True,Twemoji CC BY 4.0
+puzle,Ropa y juguetes,m,singular,puz-le,puz,p,e,False,True,Twemoji CC BY 4.0
+pájaro,Animales,m,singular,pá-ja-ro,pá,p,o,True,True,Twemoji CC BY 4.0
+queso,Alimentos,m,singular,que-so,que,q,o,True,True,Twemoji CC BY 4.0
+radiador,Escuela y casa,m,singular,ra-dia-dor,dor,r,r,True,True,FICHA LAB (original)
+radio,Escuela y casa,f,singular,ra-dio,ra,r,o,False,True,Twemoji CC BY 4.0
+radiografía,Herramientas y oficios,f,singular,ra-dio-gra-fí-a,fí,r,a,True,True,Twemoji CC BY 4.0
+ramo,Naturaleza,m,singular,ra-mo,ra,r,o,True,True,Twemoji CC BY 4.0
+rana,Animales,f,singular,ra-na,ra,r,a,True,True,Twemoji CC BY 4.0
+raqueta,Deportes,f,singular,ra-que-ta,que,r,a,True,True,Twemoji CC BY 4.0
+rastrillo,Herramientas y oficios,m,singular,ras-tri-llo,tri,r,o,True,True,FICHA LAB (original)
+ratón,Animales,m,singular,ra-tón,tón,r,n,True,True,Twemoji CC BY 4.0
+ratón de ordenador,Escuela y casa,m,,,,r,r,False,True,Twemoji CC BY 4.0
+rayo,Naturaleza,m,singular,ra-yo,ra,r,o,True,True,Twemoji CC BY 4.0
+rectángulo,Formas y objetos geométricos,m,singular,rec-tán-gu-lo,tán,r,o,False,False,FICHA LAB (original)
+redoma,Material de ciencias,f,singular,re-do-ma,do,r,a,False,True,FICHA LAB (original)
+refrigerador,Escuela y casa,m,singular,re-fri-ge-ra-dor,dor,r,r,False,True,FICHA LAB (original)
+regadera,Naturaleza,f,singular,re-ga-de-ra,de,r,a,True,True,FICHA LAB (original)
+regalo,Ropa y juguetes,m,singular,re-ga-lo,ga,r,o,True,True,Twemoji CC BY 4.0
+regla,Escuela y casa,f,singular,re-gla,re,r,a,True,True,Twemoji CC BY 4.0
+reloj,Escuela y casa,m,singular,re-loj,loj,r,j,True,True,Twemoji CC BY 4.0
+reloj de arena,Escuela y casa,m,,,,r,a,False,True,Twemoji CC BY 4.0
+reloj de mesa,Escuela y casa,m,,,,r,a,False,True,Twemoji CC BY 4.0
+remo,Transportes,m,singular,re-mo,re,r,o,True,True,FICHA LAB (original)
+rinoceronte,Animales,m,singular,ri-no-ce-ron-te,ron,r,e,True,True,Twemoji CC BY 4.0
+roca,Naturaleza,f,singular,ro-ca,ro,r,a,True,True,Twemoji CC BY 4.0
+rodillo,Herramientas y oficios,m,singular,ro-di-llo,di,r,o,True,True,FICHA LAB (original)
+rombo,Formas y objetos geométricos,m,singular,rom-bo,rom,r,o,False,False,FICHA LAB (original)
+rosa,Naturaleza,f,singular,ro-sa,ro,r,a,True,True,Twemoji CC BY 4.0
+rosquilla,Alimentos,f,singular,ros-qui-lla,qui,r,a,True,True,FICHA LAB (original)
+rotulador,Escuela y casa,m,singular,ro-tu-la-dor,dor,r,r,True,True,FICHA LAB (original)
+rueda,Transportes,f,singular,rue-da,rue,r,a,True,True,Twemoji CC BY 4.0
+rábano,Alimentos,m,singular,rá-ba-no,rá,r,o,True,True,FICHA LAB (original)
+sacapuntas,Escuela y casa,m,singular,sa-ca-pun-tas,pun,s,s,True,True,FICHA LAB (original)
+salchicha,Alimentos,f,singular,sal-chi-cha,chi,s,a,True,True,FICHA LAB (original)
+salero,Escuela y casa,m,singular,sa-le-ro,le,s,o,True,True,Twemoji CC BY 4.0
+salvavidas,Transportes,m,singular,sal-va-vi-das,vi,s,s,False,True,FICHA LAB (original)
+sandalia,Ropa y juguetes,f,singular,san-da-lia,da,s,a,True,True,Twemoji CC BY 4.0
+sandía,Alimentos,f,singular,san-dí-a,dí,s,a,True,True,Twemoji CC BY 4.0
+sartén,Escuela y casa,f,singular,sar-tén,tén,s,n,False,True,FICHA LAB (original)
+satélite,Transportes,m,singular,sa-té-li-te,té,s,e,True,True,Twemoji CC BY 4.0
+saxofón,Instrumentos,m,singular,sa-xo-fón,fón,s,n,True,True,Twemoji CC BY 4.0
+secador,Escuela y casa,m,singular,se-ca-dor,dor,s,r,True,True,FICHA LAB (original)
+semáforo,Transportes,m,singular,se-má-fo-ro,má,s,o,True,True,Twemoji CC BY 4.0
+serpiente,Animales,f,singular,ser-pien-te,pien,s,e,True,True,Twemoji CC BY 4.0
+serrucho,Herramientas y oficios,m,singular,ser-ru-cho,ru,s,o,True,True,FICHA LAB (original)
+seta,Naturaleza,f,singular,se-ta,se,s,a,True,True,Twemoji CC BY 4.0
+sierra,Herramientas y oficios,f,singular,sie-rra,sie,s,a,True,True,Twemoji CC BY 4.0
+silbato,Deportes,m,singular,sil-ba-to,ba,s,o,True,True,FICHA LAB (original)
+silla,Escuela y casa,f,singular,si-lla,si,s,a,True,True,Twemoji CC BY 4.0
+sobre,Escuela y casa,m,singular,so-bre,so,s,e,True,True,Twemoji CC BY 4.0
+sofá,Escuela y casa,m,singular,so-fá,fá,s,á,True,True,Twemoji CC BY 4.0
+sol,Naturaleza,m,singular,sol,sol,s,l,True,True,Twemoji CC BY 4.0
+sombrero,Ropa y juguetes,m,singular,som-bre-ro,bre,s,o,True,True,Twemoji CC BY 4.0
+sombrero de copa,Ropa y juguetes,m,,,,s,a,False,True,Twemoji CC BY 4.0
+surtidor,Transportes,m,singular,sur-ti-dor,dor,s,r,False,True,Twemoji CC BY 4.0
+sushi,Alimentos,m,singular,su-shi,su,s,i,False,True,Twemoji CC BY 4.0
+sándwich,Alimentos,m,singular,sánd-wich,sánd,s,h,False,True,Twemoji CC BY 4.0
+taburete,Escuela y casa,m,singular,ta-bu-re-te,re,t,e,True,True,FICHA LAB (original)
+taco,Alimentos,m,singular,ta-co,ta,t,o,True,True,Twemoji CC BY 4.0
+taladro,Herramientas y oficios,m,singular,ta-la-dro,la,t,o,True,True,FICHA LAB (original)
+tambor,Ropa y juguetes,m,singular,tam-bor,bor,t,r,True,True,Twemoji CC BY 4.0
+tambor africano,Instrumentos,m,,,,t,o,False,True,Twemoji CC BY 4.0
+tapón,Escuela y casa,m,singular,ta-pón,pón,t,n,True,True,FICHA LAB (original)
+tarta,Alimentos,f,singular,tar-ta,tar,t,a,True,True,Twemoji CC BY 4.0
+taxi,Transportes,m,singular,ta-xi,ta,t,i,True,True,Twemoji CC BY 4.0
+taza,Escuela y casa,f,singular,ta-za,ta,t,a,True,True,FICHA LAB (original)
+tecla,Escuela y casa,f,singular,te-cla,te,t,a,False,True,FICHA LAB (original)
+teclado,Escuela y casa,m,singular,te-cla-do,cla,t,o,True,True,Twemoji CC BY 4.0
+tejón,Animales,m,singular,te-jón,jón,t,n,True,True,Twemoji CC BY 4.0
+telecabina,Transportes,m,singular,te-le-ca-bi-na,bi,t,a,True,True,Twemoji CC BY 4.0
+teleférico,Transportes,m,singular,te-le-fé-ri-co,fé,t,o,True,True,Twemoji CC BY 4.0
+telescopio,Herramientas y oficios,m,singular,te-les-co-pio,co,t,o,True,True,Twemoji CC BY 4.0
+televisión,Escuela y casa,f,singular,te-le-vi-sión,sión,t,n,True,True,Twemoji CC BY 4.0
+teléfono,Escuela y casa,m,singular,te-lé-fo-no,lé,t,o,True,True,Twemoji CC BY 4.0
+tenazas,Herramientas y oficios,f,plural,te-na-zas,na,t,s,False,True,FICHA LAB (original)
+tenedor,Escuela y casa,m,singular,te-ne-dor,dor,t,r,True,True,FICHA LAB (original)
+termómetro,Material de ciencias,m,singular,ter-mó-me-tro,mó,t,o,True,True,FICHA LAB (original)
+tetera,Escuela y casa,f,singular,te-te-ra,te,t,a,True,True,Twemoji CC BY 4.0
+tiburón,Animales,m,singular,ti-bu-rón,rón,t,n,True,True,Twemoji CC BY 4.0
+tienda de campaña,Edificios y lugares,f,,,,t,a,False,True,Twemoji CC BY 4.0
+Tierra,Naturaleza,f,singular,Tie-rra,Tie,t,a,False,True,Twemoji CC BY 4.0
+tigre,Animales,m,singular,ti-gre,ti,t,e,True,True,Twemoji CC BY 4.0
+tijeras,Escuela y casa,f,plural,ti-je-ras,je,t,s,False,True,Twemoji CC BY 4.0
+timón,Transportes,m,singular,ti-món,món,t,n,True,True,FICHA LAB (original)
+tiranosaurio,Animales,m,singular,ti-ra-no-sau-rio,sau,t,o,False,True,Twemoji CC BY 4.0
+tirita,Herramientas y oficios,f,singular,ti-ri-ta,ri,t,a,True,True,Twemoji CC BY 4.0
+tiza,Escuela y casa,f,singular,ti-za,ti,t,a,True,True,FICHA LAB (original)
+toalla,Escuela y casa,f,singular,to-a-lla,a,t,a,True,True,FICHA LAB (original)
+tobogán,Edificios y lugares,m,singular,to-bo-gán,gán,t,n,True,True,Twemoji CC BY 4.0
+todoterreno,Transportes,m,singular,to-do-te-rre-no,rre,t,o,True,True,Twemoji CC BY 4.0
+tomate,Alimentos,m,singular,to-ma-te,ma,t,e,True,True,Twemoji CC BY 4.0
+tormenta,Naturaleza,f,singular,tor-men-ta,men,t,a,True,True,Twemoji CC BY 4.0
+tornado,Naturaleza,m,singular,tor-na-do,na,t,o,True,True,Twemoji CC BY 4.0
+tornillo,Herramientas y oficios,m,singular,tor-ni-llo,ni,t,o,True,True,Twemoji CC BY 4.0
+tornillo de banco,Herramientas y oficios,m,singular,,,t,o,False,True,FICHA LAB (original)
+torre,Edificios y lugares,f,singular,to-rre,to,t,e,True,True,Twemoji CC BY 4.0
+tortita,Alimentos,f,singular,tor-ti-ta,ti,t,a,False,True,Twemoji CC BY 4.0
+tortuga,Animales,f,singular,tor-tu-ga,tu,t,a,True,True,Twemoji CC BY 4.0
+tostadora,Escuela y casa,f,singular,tos-ta-do-ra,do,t,a,True,True,FICHA LAB (original)
+tractor,Transportes,m,singular,trac-tor,tor,t,r,True,True,Twemoji CC BY 4.0
+tranvía,Transportes,m,singular,tran-ví-a,ví,t,a,True,True,Twemoji CC BY 4.0
+trapecio,Formas y objetos geométricos,m,singular,tra-pe-cio,pe,t,o,False,False,FICHA LAB (original)
+tren,Transportes,m,singular,tren,tren,t,n,True,True,Twemoji CC BY 4.0
+trineo,Deportes,m,singular,tri-ne-o,ne,t,o,True,True,Twemoji CC BY 4.0
+triángulo,Instrumentos,m,singular,tri-án-gu-lo,án,t,o,False,True,FICHA LAB (original)
+trofeo,Deportes,m,singular,tro-fe-o,fe,t,o,True,True,Twemoji CC BY 4.0
+trompeta,Ropa y juguetes,f,singular,trom-pe-ta,pe,t,a,True,True,Twemoji CC BY 4.0
+tronco,Naturaleza,m,singular,tron-co,tron,t,o,True,True,Twemoji CC BY 4.0
+trébol,Naturaleza,m,singular,tré-bol,tré,t,l,True,True,Twemoji CC BY 4.0
+tubo de ensayo,Herramientas y oficios,m,,,,t,o,False,True,Twemoji CC BY 4.0
+tuerca,Herramientas y oficios,f,singular,tuer-ca,tuer,t,a,True,True,FICHA LAB (original)
+tulipán,Naturaleza,m,singular,tu-li-pán,pán,t,n,True,True,Twemoji CC BY 4.0
+té,Alimentos,m,singular,té,té,t,é,True,True,Twemoji CC BY 4.0
+uculele,Instrumentos,m,singular,u-cu-le-le,le,u,e,False,True,FICHA LAB (original)
+unicornio,Animales,m,singular,u-ni-cor-nio,cor,u,o,True,True,Twemoji CC BY 4.0
+uvas,Alimentos,f,plural,u-vas,u,u,s,False,True,Twemoji CC BY 4.0
+vaca,Animales,f,singular,va-ca,va,v,a,True,True,Twemoji CC BY 4.0
+vaso,Escuela y casa,m,singular,va-so,va,v,o,True,True,FICHA LAB (original)
+vela,Escuela y casa,f,singular,ve-la,ve,v,a,True,True,Twemoji CC BY 4.0
+ventana,Escuela y casa,f,singular,ven-ta-na,ta,v,a,True,True,Twemoji CC BY 4.0
+ventilador,Escuela y casa,m,singular,ven-ti-la-dor,dor,v,r,True,True,FICHA LAB (original)
+vestido,Ropa y juguetes,m,singular,ves-ti-do,ti,v,o,True,True,Twemoji CC BY 4.0
+violín,Ropa y juguetes,m,singular,vio-lín,lín,v,n,True,True,Twemoji CC BY 4.0
+volcán,Naturaleza,m,singular,vol-cán,cán,v,n,True,True,Twemoji CC BY 4.0
+xilófono,Instrumentos,m,singular,xi-ló-fo-no,ló,x,o,True,True,FICHA LAB (original)
+yate,Transportes,m,singular,ya-te,ya,y,e,True,True,Twemoji CC BY 4.0
+yoyó,Ropa y juguetes,m,singular,yo-yó,yó,y,ó,True,True,Twemoji CC BY 4.0
+zanahoria,Alimentos,f,singular,za-na-ho-ria,ho,z,a,True,True,Twemoji CC BY 4.0
+zapato,Ropa y juguetes,m,singular,za-pa-to,pa,z,o,True,True,Twemoji CC BY 4.0
+zorro,Animales,m,singular,zo-rro,zo,z,o,True,True,Twemoji CC BY 4.0
+zumo,Alimentos,m,singular,zu-mo,zu,z,o,True,True,Twemoji CC BY 4.0
+ábaco,Escuela y casa,m,singular,á-ba-co,á,a,o,True,True,FICHA LAB (original)
+águila,Animales,f,singular,á-gui-la,á,á,a,True,True,Twemoji CC BY 4.0
+árbol,Naturaleza,m,singular,ár-bol,ár,á,l,True,True,Twemoji CC BY 4.0
+óvalo,Formas y objetos geométricos,m,singular,ó-va-lo,ó,ó,o,False,False,FICHA LAB (original)

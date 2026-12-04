@@ -1,0 +1,24 @@
+FICHA LAB 5.0 RC1 · GUÍA PARA DOCENTES
+=====================================
+1. INICIAR
+Abre el HTML autónomo o la dirección de GitHub Pages. No necesitas cuenta ni conexión para el HTML autónomo. Los materiales se almacenan en el navegador; no se sincronizan entre equipos.
+2. FICHAS
+En Matemáticas o Lengua, filtra por curso y contenido. Selecciona curso, nivel 1–5, cantidad de actividades y las opciones específicas. Pulsa Generar ficha. El modo curricular ofrece una secuenciación orientativa de Andalucía; el modo libre no implica adecuación al curso seleccionado. En Formato y personalización puedes elegir título, estilo, espacio de respuesta, tamaño y ahorro de tinta. Revisa la ficha y el solucionario. El editor permite cambiar, eliminar y añadir ejercicios. Si la cantidad generada es inferior, modifica el número o la selección: no se rellenan los huecos con actividades repetidas.
+3. LENGUA
+Lectoescritura: el modo focalizado permite elegir letras, sílabas y reglas. En caligrafía puedes usar modelos vectoriales de letra ligada minúscula, imprenta, trazos y texto propio. En Comprensión lectora selecciona origen, género, tema, extensión, lectura concreta, tipo de pregunta y hasta 12 preguntas; algunos bancos no permiten tantas. Las preguntas cerradas y abiertas tienen soluciones u orientaciones. En Dictados abre Ver texto del dictado o Solucionario para leerlo; no se muestra en la ficha del alumnado.
+4. MATEMÁTICAS
+Los generadores compatibles permiten elegir representaciones (ábacos, regletas, fracciones, medidas, etc.). En Problemas puedes elegir Habitual, Variado avanzado o una clase de razonamiento. Revisa los datos, resultados, unidades y respuestas alternativas.
+5. CURRÍCULO
+Abre Vinculación curricular. Consulta códigos y textos oficiales desplegables. Marca los criterios que quieras trabajar; la relación oficial de saberes y criterios no demuestra por sí sola el desempeño del alumnado. Las propuestas didácticas no son relaciones oficiales. Los cuatro saberes que no tienen asociación expresa en las tablas conservan esa distinción. Puedes exportar solo códigos, resumen o texto oficial.
+6. JUEGOS
+En Juegos elige dominó, bingo, memoria, crucigrama, tablero o puzle silábico. Selecciona curso, cantidad y opciones disponibles. Comprueba los recortables y la solución antes de imprimir. Se pueden incorporar a un cuadernillo.
+7. CUADERNILLOS Y EVALUACIONES
+Añade fichas o usa Propuestas listas. Selecciona curso, materia y modelo; cambia orden, bloques y cantidades antes de generar. El número de bloques no equivale a páginas. La evaluación inicial propone aprendizajes del curso anterior cuando existe. Revisa puntuaciones y criterios.
+8. WORD, PDF Y MODELOS
+Pulsa Word para descargar .docx editable en texto (gráficos como imágenes). Imprimir / PDF abre la impresión del navegador; selecciona Guardar como PDF. Puedes incluir ficha, solucionario o ambos y elegir la información curricular. Los modelos A/B/C/D y multinivel buscan variantes comparables; comprueba el resultado antes de distribuir.
+9. GUARDAR Y RECUPERAR
+Guardar ficha o Guardar cuadernillo guarda el documento en Mis recursos. Exportar material genera JSON que se puede importar desde Mis recursos. Las plantillas conservan la configuración, no los ejercicios exactos. Exporta tus materiales importantes antes de actualizar la web, cambiar de equipo o borrar datos del navegador. La capacidad del almacenamiento depende del navegador; no guardes datos identificables del alumnado.
+10. IA OPCIONAL
+Crear con IA prepara un prompt que puedes copiar a una herramienta externa. Importa la respuesta, revísala y genera una ficha o banco. No hay API ni envío de datos desde los generadores habituales. No incluyas datos personales del alumnado.
+11. PUBLICACIÓN Y PRUEBAS
+Descomprime el ZIP en el repositorio de GitHub Pages, mantén css/, js/ y assets/, haz commit/push y recarga con Ctrl+F5. Comprueba V5.0 RC1 en el pie. Antes, exporta los materiales importantes y conserva una copia del ZIP anterior. La RC1 es candidata a estable, no una certificación pedagógica completa. En caso de fallo indica generador, curso, nivel, cantidad, opciones, navegador y captura.

@@ -1,0 +1,120 @@
+﻿ID;Materia;Generador;Configuraciones base;Actividades base;Insuficientes base;Configuraciones ampliadas;Actividades ampliadas;Insuficientes ampliadas;Errores ejecución;Estado pedagógico
+sumas;matematicas;Sumas;216;1080;0;216;2160;0;0;Pendiente de revisión humana completa
+restas;matematicas;Restas;216;1080;0;216;2160;0;0;Pendiente de revisión humana completa
+multiplicaciones;matematicas;Multiplicaciones;180;900;0;180;1800;0;0;Pendiente de revisión humana completa
+divisiones;matematicas;Divisiones;180;900;0;180;1800;0;0;Pendiente de revisión humana completa
+combinadas;matematicas;Operaciones combinadas;40;200;0;40;400;0;0;Pendiente de revisión humana completa
+anterior;matematicas;Anterior y posterior;60;300;0;60;599;1;0;Pendiente de revisión humana completa
+comparar;matematicas;Comparación;216;1080;0;216;2160;0;0;Pendiente de revisión humana completa
+ordenar;matematicas;Ordenación;60;300;0;60;600;0;0;Pendiente de revisión humana completa
+descomponer;matematicas;Descomposición;60;300;0;60;600;0;0;Pendiente de revisión humana completa
+posicional;matematicas;Valor posicional;165;825;0;165;1650;0;0;Pendiente de revisión humana completa
+series;matematicas;Series numéricas;60;300;0;60;600;0;0;Pendiente de revisión humana completa
+redondeo;matematicas;Redondeo;50;250;0;50;500;0;0;Pendiente de revisión humana completa
+mental;matematicas;Cálculo mental;60;300;0;60;600;0;0;Pendiente de revisión humana completa
+problemas;matematicas;Problemas matemáticos;60;300;0;60;600;0;0;Pendiente de revisión humana completa
+relojes;matematicas;Relojes;216;1080;0;216;2160;0;0;Pendiente de revisión humana completa
+dinero;matematicas;Dinero;60;300;0;60;600;0;0;Pendiente de revisión humana completa
+fracciones;matematicas;Fracciones visuales;180;900;0;180;1800;0;0;Pendiente de revisión humana completa
+piramides;matematicas;Pirámides numéricas;60;300;0;60;600;0;0;Pendiente de revisión humana completa
+completar;lengua;Completar palabras;60;300;0;60;600;0;0;Pendiente de revisión humana completa
+silabas;lengua;Separación de sílabas;180;900;0;180;1800;0;0;Pendiente de revisión humana completa
+tonica;lengua;Sílaba tónica;55;275;0;55;550;0;0;Pendiente de revisión humana completa
+acentuacion;lengua;Acentuación;144;720;0;144;1440;0;0;Pendiente de revisión humana completa
+ordenpalabras;lengua;Ordenar palabras;60;300;0;60;600;0;0;Pendiente de revisión humana completa
+sinonimos;lengua;Sinónimos y antónimos;198;990;0;198;1980;0;0;Pendiente de revisión humana completa
+generonumero;lengua;Género y número;180;900;0;180;1800;0;0;Pendiente de revisión humana completa
+sustantivos;lengua;Sustantivos y adjetivos;198;990;0;198;1980;0;0;Pendiente de revisión humana completa
+verbos;lengua;Verbos;50;250;0;50;500;0;0;Pendiente de revisión humana completa
+bv;lengua;B / V;130;650;0;130;1300;0;0;Pendiente de revisión humana completa
+gj;lengua;G / J;130;650;0;130;1300;0;0;Pendiente de revisión humana completa
+h;lengua;Uso de la H;130;650;0;130;1300;0;0;Pendiente de revisión humana completa
+rr;lengua;R / RR;143;715;0;143;1430;0;0;Pendiente de revisión humana completa
+lectura;lengua;Comprensión lectora;60;300;0;60;300;0;0;Pendiente de revisión humana completa
+dictados;lengua;Dictados;60;300;0;60;300;0;0;Pendiente de revisión humana completa
+caligrafia;lengua;Caligrafía;60;300;0;60;600;0;0;Pendiente de revisión humana completa
+sopa;lengua;Sopas de letras;60;300;0;60;300;0;0;Pendiente de revisión humana completa
+conteo;matematicas;Conteo de objetos;40;200;0;40;400;0;0;Pendiente de revisión humana completa
+recta;matematicas;Recta numérica;60;300;0;60;600;0;0;Pendiente de revisión humana completa
+ordinales;matematicas;Números ordinales;60;300;0;60;600;0;0;Pendiente de revisión humana completa
+romanos;matematicas;Números romanos;50;250;0;50;500;0;0;Pendiente de revisión humana completa
+enteros;matematicas;Números enteros;35;175;0;35;350;0;0;Pendiente de revisión humana completa
+agrupaciones;matematicas;Agrupaciones y sumas repetidas;40;200;0;40;400;0;0;Pendiente de revisión humana completa
+repartos;matematicas;Repartos iguales;40;200;0;40;400;0;0;Pendiente de revisión humana completa
+divisibilidad;matematicas;Múltiplos y divisores;40;200;0;40;400;0;0;Pendiente de revisión humana completa
+potencias;matematicas;Potencias;40;200;0;40;400;0;0;Pendiente de revisión humana completa
+mitades;matematicas;Mitades y cuartos;40;200;0;40;400;0;0;Pendiente de revisión humana completa
+fraccomparar;matematicas;Comparar y ordenar fracciones;50;250;0;50;500;0;0;Pendiente de revisión humana completa
+fracequiv;matematicas;Fracciones equivalentes;40;200;0;40;400;0;0;Pendiente de revisión humana completa
+fracoper;matematicas;Operaciones con fracciones;40;200;0;40;400;0;0;Pendiente de revisión humana completa
+decimalnum;matematicas;Numeración decimal;144;720;0;144;1440;0;0;Pendiente de revisión humana completa
+decimaloper;matematicas;Operaciones con decimales;40;200;0;40;400;0;0;Pendiente de revisión humana completa
+porcentajes;matematicas;Porcentajes y descuentos;144;720;0;144;1440;0;0;Pendiente de revisión humana completa
+proporciones;matematicas;Proporcionalidad;40;200;0;40;400;0;0;Pendiente de revisión humana completa
+multietapa;matematicas;Problemas multietapa;50;250;0;50;500;0;0;Pendiente de revisión humana completa
+compras;matematicas;Compras y cambio;60;300;0;60;600;0;0;Pendiente de revisión humana completa
+horarios;matematicas;Horarios y duración;50;250;0;50;500;0;0;Pendiente de revisión humana completa
+calendario;matematicas;Calendario y días;60;300;0;60;600;0;0;Pendiente de revisión humana completa
+medidas;matematicas;Longitud, masa y capacidad;60;300;0;60;600;0;0;Pendiente de revisión humana completa
+medidaproblema;matematicas;Problemas de medidas;50;250;0;50;500;0;0;Pendiente de revisión humana completa
+figuras;matematicas;Figuras planas;60;300;0;60;600;0;0;Pendiente de revisión humana completa
+cuerpos;matematicas;Cuerpos geométricos;60;300;0;60;600;0;0;Pendiente de revisión humana completa
+perimetro;matematicas;Perímetros;180;900;0;180;1800;0;0;Pendiente de revisión humana completa
+areas;matematicas;Áreas;144;720;0;144;1440;0;0;Pendiente de revisión humana completa
+angulos;matematicas;Ángulos;50;250;0;50;500;0;0;Pendiente de revisión humana completa
+simetria;matematicas;Simetría;50;250;0;50;500;0;0;Pendiente de revisión humana completa
+coordenadas;matematicas;Coordenadas;40;200;0;40;400;0;0;Pendiente de revisión humana completa
+graficos;matematicas;Gráficos de barras;60;300;0;60;600;0;0;Pendiente de revisión humana completa
+estadistica;matematicas;Moda y media;45;225;0;45;450;0;0;Pendiente de revisión humana completa
+probabilidad;matematicas;Probabilidad;50;250;0;50;500;0;0;Pendiente de revisión humana completa
+patrones;matematicas;Patrones y reglas;60;300;0;60;600;0;0;Pendiente de revisión humana completa
+incognitas;matematicas;Número desconocido;60;300;0;60;600;0;0;Pendiente de revisión humana completa
+letras;lengua;Letras y sonidos;40;200;0;40;400;0;0;Pendiente de revisión humana completa
+formapalabras;lengua;Formar palabras;60;300;0;60;600;0;0;Pendiente de revisión humana completa
+mpmb;lengua;M antes de P y B;55;275;0;55;550;0;0;Pendiente de revisión humana completa
+ll_y;lengua;LL / Y;50;250;0;50;500;0;0;Pendiente de revisión humana completa
+cz;lengua;C / Z;55;275;0;55;550;0;0;Pendiente de revisión humana completa
+cqu;lengua;C / QU;55;275;0;55;550;0;0;Pendiente de revisión humana completa
+puntuacion;lengua;Mayúsculas y puntuación;60;300;0;60;600;0;0;Pendiente de revisión humana completa
+diptongos;lengua;Diptongos e hiatos;40;200;0;40;400;0;0;Pendiente de revisión humana completa
+determinantes;lengua;Determinantes;50;250;0;50;500;0;0;Pendiente de revisión humana completa
+pronombres;lengua;Pronombres personales;50;250;0;50;500;0;0;Pendiente de revisión humana completa
+conjugacion;lengua;Conjugación verbal;40;200;0;40;400;0;0;Pendiente de revisión humana completa
+tiempos;lengua;Tiempos verbales;45;225;0;45;450;0;0;Pendiente de revisión humana completa
+sujeto;lengua;Sujeto y predicado;40;200;0;40;400;0;0;Pendiente de revisión humana completa
+concordancia;lengua;Concordancia;55;275;0;55;550;0;0;Pendiente de revisión humana completa
+vocabulario;lengua;Palabras y categorías;60;300;0;60;600;0;0;Pendiente de revisión humana completa
+familias;lengua;Familias de palabras;50;250;0;50;500;0;0;Pendiente de revisión humana completa
+campos;lengua;Campos semánticos;45;225;0;45;450;0;0;Pendiente de revisión humana completa
+derivacion;lengua;Derivación y composición;40;200;0;40;400;0;0;Pendiente de revisión humana completa
+polisemia;lengua;Polisemia;40;200;0;40;400;0;0;Pendiente de revisión humana completa
+escritura;lengua;Producción escrita;60;300;0;60;300;0;0;Pendiente de revisión humana completa
+conectores;lengua;Conectores y orden del texto;50;250;0;50;500;0;0;Pendiente de revisión humana completa
+revision;lengua;Revisión de textos;50;250;0;50;500;0;0;Pendiente de revisión humana completa
+literatura;lengua;Cuentos, poemas y fábulas;60;300;0;60;300;0;0;Pendiente de revisión humana completa
+generosliterarios;lengua;Géneros y recursos literarios;40;200;0;40;400;0;0;Pendiente de revisión humana completa
+oral;lengua;Expresión oral y escucha;60;300;0;60;300;0;0;Pendiente de revisión humana completa
+diversidad;lengua;Lenguas y variedades;60;300;0;60;300;0;0;Pendiente de revisión humana completa
+medios;lengua;Información y publicidad;45;225;0;45;450;0;0;Pendiente de revisión humana completa
+vocales40;lengua;Vocales y consonantes;120;600;0;120;1200;0;0;Pendiente de revisión humana completa
+sil_directas40;lengua;Sílabas directas;90;450;0;90;900;0;0;Pendiente de revisión humana completa
+sil_inversas40;lengua;Sílabas inversas;90;450;0;90;900;0;0;Pendiente de revisión humana completa
+sil_trabadas40;lengua;Sílabas trabadas;90;450;0;90;900;0;0;Pendiente de revisión humana completa
+rimas40;lengua;Rimas y sonidos finales;150;750;0;150;1500;0;0;Pendiente de revisión humana completa
+imagenes40;lengua;Palabras con dibujos;180;900;0;180;1800;0;0;Pendiente de revisión humana completa
+trazos40;lengua;Trazos y grafomotricidad;80;400;0;80;800;0;0;Pendiente de revisión humana completa
+dieresis40;lengua;G / GU / GÜ;110;550;0;110;1100;0;0;Pendiente de revisión humana completa
+sx40;lengua;S / X;90;450;0;90;900;0;0;Pendiente de revisión humana completa
+ck40;lengua;C / QU / K;120;600;0;120;1200;0;0;Pendiente de revisión humana completa
+signos40;lengua;Interrogación y exclamación;180;900;0;180;1800;0;0;Pendiente de revisión humana completa
+diacritica40;lengua;Tilde diacrítica;104;520;0;104;1040;0;0;Pendiente de revisión humana completa
+adverbios40;lengua;Adverbios;120;600;0;120;1200;0;0;Pendiente de revisión humana completa
+preposiciones40;lengua;Preposiciones;120;600;0;120;1200;0;0;Pendiente de revisión humana completa
+conjunciones40;lengua;Conjunciones y enlaces;120;600;0;120;1200;0;0;Pendiente de revisión humana completa
+modalidad40;lengua;Modalidades oracionales;150;750;0;150;1500;0;0;Pendiente de revisión humana completa
+diminutivos40;lengua;Diminutivos y aumentativos;150;750;0;150;1500;0;0;Pendiente de revisión humana completa
+gentilicios40;lengua;Gentilicios;90;450;0;90;900;0;0;Pendiente de revisión humana completa
+homofonas40;lengua;Palabras homófonas;162;810;0;162;1620;0;0;Pendiente de revisión humana completa
+diccionario40;lengua;Orden alfabético y diccionario;198;990;0;198;1980;0;0;Pendiente de revisión humana completa
+onomatopeyas40;lengua;Onomatopeyas;143;715;0;143;1430;0;0;Pendiente de revisión humana completa
+fraseshechas40;lengua;Expresiones y frases hechas;117;585;0;117;1170;0;0;Pendiente de revisión humana completa
