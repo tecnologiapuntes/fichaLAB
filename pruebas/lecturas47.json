@@ -1,0 +1,60 @@
+{
+  "baseTexts": 114,
+  "variants": 234,
+  "newOriginal": 60,
+  "newClassic": 4,
+  "legacy": 50,
+  "questionEntries": 2411,
+  "closedChecks": 675,
+  "cases": 28529,
+  "activities": 29090,
+  "questions": 81606,
+  "shortCases": 82,
+  "shortQuestions": 0,
+  "duplicates": 0,
+  "errors": [],
+  "perCourse": {
+    "1": {
+      "base": 20,
+      "variants": 40,
+      "genres": 10
+    },
+    "2": {
+      "base": 22,
+      "variants": 42,
+      "genres": 10
+    },
+    "3": {
+      "base": 18,
+      "variants": 38,
+      "genres": 10
+    },
+    "4": {
+      "base": 18,
+      "variants": 38,
+      "genres": 10
+    },
+    "5": {
+      "base": 18,
+      "variants": 38,
+      "genres": 10
+    },
+    "6": {
+      "base": 18,
+      "variants": 38,
+      "genres": 10
+    }
+  },
+  "formats": {
+    "Literal": 21083,
+    "Global": 9046,
+    "Inferencial": 12050,
+    "Elección múltiple": 8470,
+    "Verdadero o falso": 8824,
+    "Expresión escrita": 3587,
+    "Léxica": 11334,
+    "Crítica": 2953,
+    "Ordenar acontecimientos": 4259
+  },
+  "genreStressShort": 82
+}

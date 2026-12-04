@@ -52,3 +52,14 @@ V4.6.1 — PRUEBAS PRIORITARIAS
 4. Dictados: 6.º, extensión larga, 1 dictado. Comprobar el botón Ver texto del dictado. El texto no debe estar en la ficha del alumnado y sí en el solucionario. Comparar extensión corta y larga.
 5. Ortografía B/V: B ante R, dictado focalizado, nivel 3. Revisar palabras y soluciones.
 6. Regenerar las fichas antiguas de lectoescritura si tenían pautas incrustadas. Las tareas de repasar mantienen el modelo con su propia pauta; el espacio posterior cambia.
+
+V4.7 — COMPRENSIÓN LECTORA Y LITERATURA (prioridad de esta entrega)
+1. Publica el ZIP completo y recarga con Ctrl+F5. Comprueba V4.7 beta en el pie.
+2. Comprensión lectora, 4.º, nivel 3, Textos didácticos, Científico, Ciencia y tecnología, Larga, lectura concreta «¿Qué material conserva mejor el calor?». Marca Personalizadas y elige Literal, Inferencial, Verdadero o falso, Elección múltiple y Ordenar acontecimientos. Solicita 8 preguntas. Comprueba el solucionario y que las respuestas no se revelen en la ficha.
+3. Mantén ese título y cambia de Corta a Media y Larga. Comprueba que cada pregunta puede contestarse con la versión elegida (vocabulario: contexto o diccionario; reflexión: respuesta personal justificada).
+4. 1.º, Poético y Narrativo; 6.º, Científico y Noticia ficticia. Compara longitud, lenguaje y dificultad.
+5. Literatura, 5.º, Clásicos de dominio público, Poético, Rima XXI. Comprueba autor, versos, preguntas y solucionario. Prueba 2.º (Machado), 4.º (Samaniego) y 6.º (Cervantes).
+6. Selecciona una sola lectura concreta e intenta generar cinco: debe limitarse a una y avisar. En selección variada pide cinco y comprueba que son historias distintas, no solo diferentes extensiones.
+7. Word y PDF: revisa saltos de página, espacios para responder, opciones A/B/C, atribución y criterios marcados. Prueba ficha y solucionario por separado.
+8. Modelos A/B/C/D: usa filtros amplios para permitir alternativas. Si una selección muy precisa no tiene textos equivalentes, debe avisar de las repeticiones. Añade dos lecturas a un cuadernillo.
+9. V4.6.1: conserva las comprobaciones de sopas grandes, pautas de escritura, vocabulario silábico y textos de dictado.

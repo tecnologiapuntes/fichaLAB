@@ -1,0 +1,23 @@
+{
+  "entorno": "HTML cargado en memoria; almacenamiento simulado",
+  "lectura_larga": {
+    "words": 129,
+    "questions": 8,
+    "types": [
+      "Literal",
+      "Inferencial",
+      "Elección múltiple",
+      "Verdadero o falso",
+      "Ordenar acontecimientos"
+    ]
+  },
+  "word": true,
+  "modelos": true,
+  "modelos_aviso": "",
+  "cuadernillo": true,
+  "clasicos": true,
+  "criterios": true,
+  "sopa_px": 440,
+  "dictados": true,
+  "pageerrors": []
+}
