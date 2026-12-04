@@ -1,0 +1,15 @@
+{
+  "tests": [
+    "six game cards",
+    "Dominó preview + solution",
+    "Bingo preview + solution",
+    "Memoria preview + solution",
+    "Crucigrama preview + solution",
+    "Tablero preview + solution",
+    "Puzle de sílabas preview + solution",
+    "Word with game image",
+    "12 questions in mixed automatic pool",
+    "preserve 10 and warn when restricted"
+  ],
+  "errors": []
+}

@@ -1,0 +1,18 @@
+{
+  "cases": 715,
+  "games": 2145,
+  "errors": [],
+  "duplicates": 0,
+  "questions": 2626,
+  "readings": 234,
+  "short": 50,
+  "maxMixed": 188,
+  "formats": {
+    "Dominó": 675,
+    "Bingo": 510,
+    "Tablero": 510,
+    "Memoria": 135,
+    "Crucigrama": 135,
+    "Puzle de sílabas": 180
+  }
+}

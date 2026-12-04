@@ -1,65 +1,19 @@
-FICHA LAB V4.3 — PRUEBAS EN GITHUB PAGES
-========================================
-1. Publicación: abre tu URL de Pages, Ctrl+F5, comprueba pie V4.3 beta, sin contadores en Cuadernillos. No borres datos del navegador. Si cambias de dominio, los materiales locales no se transfieren automáticamente; exporta e importa los importantes.
-2. V4.2 (5 ejercicios, nivel 3, modo curricular): Matemáticas: Figuras planas 1.º, Patrones y reglas 2.º, Mitades y cuartos 2.º, Longitud, masa y capacidad 3.º, Descomposición 1.º. Lengua: Cuentos, poemas y fábulas 3.º, Lenguas y variedades 3.º, Revisión de textos 4.º, Información y publicidad 5.º, Polisemia 5.º. Comprueba variedad, respuestas y coherencia. Pide 10 en los generadores que lo permitan; si hay límite, debe avisar sin duplicar ni cambiar de curso.
-3. V4.3: Banco visual y créditos (pie), 453 dibujos, busca jirafa y lapiz, cambia a Cuerpo humano, filtro inicial M. Comprueba nombres y filtros.
-4. Vocales y consonantes 1.º, nivel 5, ficha completa, Animales, 5 ejercicios; todos con dibujo. Palabras con dibujos 2.º, nivel 3, Repaso de contenidos, Alimentos, 5; todos con dibujo.
-5. Separación de sílabas 2.º, nivel 3, Banco de palabras Con dibujos, Cuerpo humano, ficha completa, 5 ejercicios. Sílaba tónica 3.º, nivel 3, Con dibujos, Naturaleza. Género y número 3.º, nivel 4, Con dibujos, Escuela y casa. Comprueba sílabas, género, tónica y soluciones.
-6. Conteo de objetos 1.º nivel 2, Animales. Agrupaciones y sumas repetidas 2.º nivel 3, Alimentos. Repartos iguales 2.º nivel 3, Transportes. Comprueba número de objetos, enunciado y solución. Cambia a Puntos.
-7. Guarda ficha, crea un cuadernillo con dos bloques, comprueba solucionario, cuatro modelos, Word con imágenes y vista previa PDF en color y blanco y negro. Recarga y comprueba la conservación de materiales.
-8. Modo curricular: comprueba que porcentajes formales no se ofrecen en 2.º y sí en 5.º/6.º. El modo libre permite salir de la recomendación. Ver vinculación curricular: no se confunde asociación con evidencia de evaluación.
-9. Si hay un fallo, anota URL, generador, curso, nivel, modo, tipo de ficha y categoría; adjunta captura del ejercicio y solución.
+FICHA LAB V4.8 BETA — GUÍA DE COMPROBACIONES
 
-V4.3.1: Información y publicidad de 5º: deben aparecer 4.2.a, 5.1.a, 6.1.a, 6.2.a, 6.3.a y 7.1.a; en 6º, los correspondientes .b. Divisibilidad y coordenadas 5º/6º: ausencia de relación expresa y propuesta separada. Comprobar que se pueden incluir referencias en la ficha y/o solucionario al exportar a Word o PDF. En repaso se avisa de que se muestra el contenido principal. No usar la referencia como acreditación completa del criterio.
+Antes de actualizar, exporta copia de seguridad de tus materiales guardados.
+Descomprime el ZIP en el repositorio, reemplaza archivos, commit y push. No es necesario instalar la V4.7 antes. Comprueba V4.8 beta en el pie y recarga con Ctrl+F5.
 
-V4.3.2: Información y publicidad de 5.º: marcar 4.2.a y 6.1.a, exportar Word/impresión con currículo y comprobar que no aparecen otros códigos. Cambiar a 6.º: ninguna casilla marcada, criterios .b. Añadir a cuadernillo, editar selección de cada bloque, guardar y reabrir material.
-
-V4.3.3: comprobar texto oficial de 4.2.a de Lengua de 5.º (dice «no verbales»), cambiar a 6.º, abrir criterio y saber de Sumas, seleccionar dos criterios y exportar Word/PDF en los tres formatos. Comprobar que los no seleccionados no se incluyen como criterios seleccionados.
-
-V4.4 — NUEVAS PRUEBAS (además de las anteriores)
-1. Lengua > Palabras con dibujos, 1.º, nivel 3, Relacionar, 2 actividades. Comprueba parejas, líneas del solucionario y filtro Animales.
-2. Vocales y consonantes, 1.º, nivel 3, Recortar y pegar, 2 actividades. Imprime A4 y comprueba dimensiones de tarjetas y huecos. Prueba también Completar.
-3. Separación de sílabas, 2.º, Clasificar o Completar, 2 actividades. Sílaba tónica, 3.º, Relacionar. Género y número, 2.º, Clasificar.
-4. Matemáticas, 2.º, Agrupaciones y sumas repetidas, Relacionar. Conteo y Repartos iguales, Completar. Comprueba las cantidades del solucionario.
-5. Marca un criterio curricular, genera Word/PDF con texto oficial íntegro y comprueba que solo aparecen los marcados. Prueba guardar ficha y añadir al cuadernillo.
-6. Genera modelos A/B/C/D y comprueba que se mantienen los formatos. Prueba volver a Habitual: deben reaparecer los controles anteriores.
-7. Abre el HTML autónomo sin conexión, genera una actividad y comprueba los dibujos. En GitHub refresca con Ctrl+F5 y verifica V4.4 beta en el pie.
-
-V4.5 — PRUEBAS PRIORITARIAS
-1. Pie de página V4.5 beta; abrir solucionario, Word, modelos, banco visual y editor: probar × superior derecha, Escape y clic en fondo oscuro. El clic interior no debe cerrar el diálogo. Cerrar el editor descarta cambios sin guardar.
-2. Descomposición, 3.º, nivel 3, 3 ejercicios: Bloques de base diez y Ábaco. Contar centenas, decenas y unidades y revisar solución.
-3. Sumas/restas, 1.º, nivel 3: Regletas. Comparación o Recta numérica: Recta graduada.
-4. Multiplicaciones, 3.º, nivel 3: Filas y columnas. Seleccionar una tabla y revisar el producto.
-5. Fracciones visuales, 4.º: Barras y círculos. Fracciones equivalentes, 5.º: Barras equivalentes.
-6. Longitud, masa y capacidad, 4.º: Regla graduada, Recipiente graduado, Balanza de masas. En 1.º comprobar que solo se propone la escala en metros. Números enteros, 6.º: Termómetro.
-7. Número desconocido: Balanza de igualdad. Perímetros y Áreas: Figuras en cuadrícula. Ángulos: Transportador graduado.
-8. Generar cuatro modelos, imprimir/guardar PDF y exportar Word (activar criterio elegido), guardar una ficha y reabrirla; añadir dos bloques a un cuadernillo. Revisar también recortables V4.4 y fichas de vocales V4.3.
-9. Abrir HTML autónomo sin Internet y generar una ficha. Comprobar almacenamiento real en GitHub. El entorno de pruebas no permitió navegar a servidor local ni se verificó la impresión en papel.
-
-V4.6 — PRUEBAS NUEVAS
-1. Vocales y consonantes: 1.º, nivel 3, Aprendizaje focalizado, M, Ambas, Identificar inicial, 2 actividades. Revisar dibujos y nombres del solucionario.
-2. Letras y sonidos: seleccionar M y Reconocer; cambiar a P y regenerar. Comprobar que solo el objetivo elegido se busca.
-3. Caligrafía: 1.º, M, Ambas, Repasar y copiar; 1 actividad. Comprobar modelo, contorno punteado y espacio libre para copia.
-4. Sílabas directas: 1.º, ma, Completar con modelo. Sílabas inversas: al; trabadas: bra (curso recomendado). Revisar palabras y soluciones.
-5. G/GU/GÜ: 3.º, GÜE/GÜI, Completar con la regla. B/V: 3.º, B ante R, Dictado focalizado. Comprobar que las palabras del dictado solo están en el solucionario.
-6. Seleccionar una letra o sílaba poco frecuente y solicitar cinco actividades. Si el banco es insuficiente debe aparecer aviso y no sustituir el objetivo por otro.
-7. Volver a Habitual, confirmar que se recuperan las opciones anteriores. Probar criterios, Word, PDF, modelos, cuadernillos y guardar/reabrir material.
-
-V4.6.1 — PRUEBAS PRIORITARIAS
-1. Sopas de letras: 3.º, nivel 3, 1 actividad. Revisar tamaño y legibilidad; comprobar también impresión y Word.
-2. Sílabas trabadas: 2.º, nivel 3, focalizado, bra, Copiar palabras, 5 actividades. Comprobar variedad y cambiar espacio de trabajo entre Libre, Cuadrícula, Líneas y Pauta doble. Cambia sin regenerar las palabras si la ficha está actualizada.
-3. Sílabas inversas: 2.º, nivel 3, focalizado, al, Copiar palabras, 5 actividades. Probar también es y el modo habitual.
-4. Dictados: 6.º, extensión larga, 1 dictado. Comprobar el botón Ver texto del dictado. El texto no debe estar en la ficha del alumnado y sí en el solucionario. Comparar extensión corta y larga.
-5. Ortografía B/V: B ante R, dictado focalizado, nivel 3. Revisar palabras y soluciones.
-6. Regenerar las fichas antiguas de lectoescritura si tenían pautas incrustadas. Las tareas de repasar mantienen el modelo con su propia pauta; el espacio posterior cambia.
-
-V4.7 — COMPRENSIÓN LECTORA Y LITERATURA (prioridad de esta entrega)
-1. Publica el ZIP completo y recarga con Ctrl+F5. Comprueba V4.7 beta en el pie.
-2. Comprensión lectora, 4.º, nivel 3, Textos didácticos, Científico, Ciencia y tecnología, Larga, lectura concreta «¿Qué material conserva mejor el calor?». Marca Personalizadas y elige Literal, Inferencial, Verdadero o falso, Elección múltiple y Ordenar acontecimientos. Solicita 8 preguntas. Comprueba el solucionario y que las respuestas no se revelen en la ficha.
-3. Mantén ese título y cambia de Corta a Media y Larga. Comprueba que cada pregunta puede contestarse con la versión elegida (vocabulario: contexto o diccionario; reflexión: respuesta personal justificada).
-4. 1.º, Poético y Narrativo; 6.º, Científico y Noticia ficticia. Compara longitud, lenguaje y dificultad.
-5. Literatura, 5.º, Clásicos de dominio público, Poético, Rima XXI. Comprueba autor, versos, preguntas y solucionario. Prueba 2.º (Machado), 4.º (Samaniego) y 6.º (Cervantes).
-6. Selecciona una sola lectura concreta e intenta generar cinco: debe limitarse a una y avisar. En selección variada pide cinco y comprueba que son historias distintas, no solo diferentes extensiones.
-7. Word y PDF: revisa saltos de página, espacios para responder, opciones A/B/C, atribución y criterios marcados. Prueba ficha y solucionario por separado.
-8. Modelos A/B/C/D: usa filtros amplios para permitir alternativas. Si una selección muy precisa no tiene textos equivalentes, debe avisar de las repeticiones. Añade dos lecturas a un cuadernillo.
-9. V4.6.1: conserva las comprobaciones de sopas grandes, pautas de escritura, vocabulario silábico y textos de dictado.
+1. Comprensión lectora de 4.º, tipo Mixtas, selecciona 10 y después 12 preguntas; comprueba el solucionario.
+2. Selecciona solo Literal y 10 preguntas en un texto corto. Debe conservar 10 en el selector y avisar si hay menos preguntas disponibles.
+3. Selecciona una lectura concreta y prueba los tipos personalizados, Word y la impresión.
+4. Menú Juegos > Dominó > Sumas: imprime una actividad, recorta las ocho fichas y comprueba la cadena con el solucionario.
+5. Bingo > Multiplicaciones: selecciona tabla del 6. Comprueba dos cartones y lista de operaciones del solucionario. Repite con tablas 11 y 12 en cursos compatibles.
+6. Memoria > Palabras con dibujos: genera 12 tarjetas, seis parejas, comprueba los números del solucionario.
+7. Crucigrama > Palabras con dibujos: comprueba intersecciones, tildes y solución gráfica.
+8. Puzle de sílabas: corta la franja inferior y comprueba que las piezas encajan en sus huecos.
+9. Tablero: comprueba la numeración, las operaciones y las reglas de juego.
+10. Juego imprimible > Habitual: confirma que las opciones normales vuelven a aparecer.
+11. Marca criterios, exporta Word y PDF; comprueba que solo aparecen los elegidos.
+12. Añade un juego a un cuadernillo, guarda y vuelve a abrirlo; prueba regenerar, modelos A/B/C/D y modo presentador.
+13. Revisa impresión real A4, especialmente recortables, tamaño de texto y dibujos. Prueba también el HTML autónomo sin conexión.
+14. Comprueba las correcciones V4.6.1 (sopas, pautas y dictados) y las lecturas V4.7.
