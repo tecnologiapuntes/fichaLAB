@@ -66,3 +66,6 @@
 .game48-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:18px 0}.game48-card{padding:20px;display:flex;flex-direction:column;gap:10px}.game48-symbol{font-size:32px;color:var(--green);font-weight:700}.game48-card p{color:var(--muted)}.game48-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}.sheet .graphic.game48-graphic{width:100%;max-width:none;margin:8px 0}.sheet .graphic.game48-graphic svg{display:block;width:100%;max-width:none;max-height:430px!important;font-family:Arial,sans-serif}.sheet .exercise.puzzle:has(.game48-graphic){break-inside:avoid;page-break-inside:avoid}.presenter .graphic.game48-graphic svg{max-height:55vh!important}@media print{#print-area .sheet .graphic.game48-graphic svg{max-height:105mm!important;width:100%}}
 
 @media(max-width:850px){.game48-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.game48-grid{grid-template-columns:1fr}}
+
+/* V4.8.1: juegos largos con espacio de página suficiente. */
+.sheet .graphic.game48-graphic svg{max-height:640px!important;}@media print{#print-area .sheet .graphic.game48-graphic svg{max-height:175mm!important;}}

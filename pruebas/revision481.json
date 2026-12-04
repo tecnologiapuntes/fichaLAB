@@ -1,0 +1,57 @@
+{
+  "readingVariants": 234,
+  "multipleChoiceEntries": 1052,
+  "variantsAtLeast11": 29,
+  "variants12": 23,
+  "perCourse": {
+    "1": {
+      "variants": 40,
+      "atLeast11": 1,
+      "max": 11
+    },
+    "2": {
+      "variants": 42,
+      "atLeast11": 1,
+      "max": 12
+    },
+    "3": {
+      "variants": 38,
+      "atLeast11": 1,
+      "max": 12
+    },
+    "4": {
+      "variants": 38,
+      "atLeast11": 1,
+      "max": 12
+    },
+    "5": {
+      "variants": 38,
+      "atLeast11": 12,
+      "max": 12
+    },
+    "6": {
+      "variants": 38,
+      "atLeast11": 13,
+      "max": 12
+    }
+  },
+  "readingCases": 36,
+  "crosswords": 144,
+  "puzzles": 144,
+  "shortCrosswords": [],
+  "shortPuzzles": [],
+  "errors": [],
+  "example": [
+    "Elige la respuesta correcta. ¿Qué animal comprobó el estado del estanque? A) Un gato · B) Un caballo · C) Una tortuga",
+    "Elige la respuesta correcta. ¿Qué había visto realmente el mirlo? A) El estanque lleno de peces muertos · B) Una pequeña charca seca junto a la orilla · C) Un río completamente seco",
+    "Elige la respuesta correcta. ¿Qué propuso el ciervo? A) Indicar de dónde procedía cada información · B) Que nadie volviera a hablar · C) Que todos confiaran en el primer mensaje",
+    "Elige la respuesta correcta. ¿Para quién escribió una nota el búho? A) Para quienes ya habían leído la nota · B) Para un animal de otro bosque · C) Para quienes no habían acudido a la reunión",
+    "Elige la respuesta correcta. ¿Quién transmitió inicialmente la noticia al búho? A) La tortuga · B) El mirlo · C) El ciervo",
+    "Elige la respuesta correcta. ¿Qué afirmaba la noticia inicial? A) Que el estanque se había secado · B) Que el bosque estaba inundado · C) Que había desaparecido la charca de la orilla",
+    "Elige la respuesta correcta. ¿Cómo actuó el búho antes de comprobar la noticia? A) Esperó a tener pruebas · B) Fue a medir el estanque · C) Avisó a todos los animales",
+    "Elige la respuesta correcta. ¿Qué hizo el ciervo al escuchar el aviso? A) Se escondió en una cueva · B) Cambió su ruta · C) Escribió una nota",
+    "Elige la respuesta correcta. ¿Cómo reaccionó la familia de conejos? A) Salió a buscar agua muy lejos · B) Se quedó junto al estanque · C) Organizó una reunión",
+    "Elige la respuesta correcta. ¿Qué hizo el búho tras descubrir su error? A) Culpó a la tortuga y se marchó · B) Volvió a difundir el rumor sin cambios · C) Reunió a los animales y corrigió el mensaje",
+    "Elige la respuesta correcta. ¿Qué empezó a distinguir el búho antes de anunciar noticias? A) Los animales grandes y los pequeños · B) Lo que había observado y lo que le habían contado · C) Las noticias largas y las noticias cortas"
+  ]
+}

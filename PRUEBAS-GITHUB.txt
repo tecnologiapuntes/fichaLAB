@@ -1,19 +1,9 @@
-FICHA LAB V4.8 BETA — GUÍA DE COMPROBACIONES
-
-Antes de actualizar, exporta copia de seguridad de tus materiales guardados.
-Descomprime el ZIP en el repositorio, reemplaza archivos, commit y push. No es necesario instalar la V4.7 antes. Comprueba V4.8 beta en el pie y recarga con Ctrl+F5.
-
-1. Comprensión lectora de 4.º, tipo Mixtas, selecciona 10 y después 12 preguntas; comprueba el solucionario.
-2. Selecciona solo Literal y 10 preguntas en un texto corto. Debe conservar 10 en el selector y avisar si hay menos preguntas disponibles.
-3. Selecciona una lectura concreta y prueba los tipos personalizados, Word y la impresión.
-4. Menú Juegos > Dominó > Sumas: imprime una actividad, recorta las ocho fichas y comprueba la cadena con el solucionario.
-5. Bingo > Multiplicaciones: selecciona tabla del 6. Comprueba dos cartones y lista de operaciones del solucionario. Repite con tablas 11 y 12 en cursos compatibles.
-6. Memoria > Palabras con dibujos: genera 12 tarjetas, seis parejas, comprueba los números del solucionario.
-7. Crucigrama > Palabras con dibujos: comprueba intersecciones, tildes y solución gráfica.
-8. Puzle de sílabas: corta la franja inferior y comprueba que las piezas encajan en sus huecos.
-9. Tablero: comprueba la numeración, las operaciones y las reglas de juego.
-10. Juego imprimible > Habitual: confirma que las opciones normales vuelven a aparecer.
-11. Marca criterios, exporta Word y PDF; comprueba que solo aparecen los elegidos.
-12. Añade un juego a un cuadernillo, guarda y vuelve a abrirlo; prueba regenerar, modelos A/B/C/D y modo presentador.
-13. Revisa impresión real A4, especialmente recortables, tamaño de texto y dibujos. Prueba también el HTML autónomo sin conexión.
-14. Comprueba las correcciones V4.6.1 (sopas, pautas y dictados) y las lecturas V4.7.
+FICHA LAB V4.8.1 — PRUEBAS DOCENTES
+1. Comprensión lectora: 5.º, Fábula, Larga, El búho y los rumores, Personalizadas, solo Elección múltiple, 11 preguntas. Deben aparecer 11 con tres opciones y solucionario.
+2. Comprensión lectora: 6.º, Larga, Aleatoria, solo Elección múltiple, 12. Prueba distintos géneros de textos didácticos.
+3. Comprensión lectora: 1.º–4.º, Larga, Variado, Aleatoria, 11. Si una lectura concreta no alcanza la cantidad se avisa; no se mezcla otro tipo de pregunta.
+4. Juegos > Crucigrama > Palabras con dibujos: 5.º o 6.º, 14 palabras. Revisa las intersecciones, solución y las pistas ilustradas. Prueba distintas categorías.
+5. Juegos > Puzle de sílabas: 5.º/6.º, 12 palabras. Las sílabas están mezcladas; comprueba las piezas y los huecos al imprimir.
+6. Prueba los dos juegos en 1.º/2.º en Automático. En puzles las piezas tienen número de fila.
+7. Word/PDF y criterios de ambos juegos. Las ilustraciones y la cuadrícula se exportan como gráficos. Revisa la impresión física A4.
+8. Revisa las funciones de V4.8: dominó, bingo, memoria, tablero, lecturas, cuadernillos y almacenamiento real.

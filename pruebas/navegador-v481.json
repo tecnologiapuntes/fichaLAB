@@ -1,0 +1,12 @@
+{
+  "tests": [
+    "exact reading 11 multiple choice",
+    "Crucigrama 5 14 words",
+    "Crucigrama 6 14 words",
+    "Crucigrama Word",
+    "Puzle de sílabas 5 12 words",
+    "Puzle de sílabas 6 12 words",
+    "Puzle de sílabas Word"
+  ],
+  "errors": []
+}
