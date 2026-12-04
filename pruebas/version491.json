@@ -1,0 +1,279 @@
+{
+  "tests": 465,
+  "blocks": 5166,
+  "items": 21946,
+  "errors": [],
+  "short": [],
+  "variety": [
+    {
+      "id": "sinonimos",
+      "course": 2,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "sinonimos",
+      "course": 3,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "sinonimos",
+      "course": 4,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "sinonimos",
+      "course": 5,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "sinonimos",
+      "course": 6,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "familias",
+      "course": 3,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "familias",
+      "course": 4,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "familias",
+      "course": 5,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "familias",
+      "course": 6,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "campos",
+      "course": 4,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "campos",
+      "course": 5,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "campos",
+      "course": 6,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "conjugacion",
+      "course": 5,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "conjugacion",
+      "course": 6,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "pronombres",
+      "course": 3,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "pronombres",
+      "course": 4,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "pronombres",
+      "course": 5,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "pronombres",
+      "course": 6,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "sujeto",
+      "course": 5,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "sujeto",
+      "course": 6,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "tiempos",
+      "course": 4,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "tiempos",
+      "course": 5,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "tiempos",
+      "course": 6,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "concordancia",
+      "course": 2,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "concordancia",
+      "course": 3,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "concordancia",
+      "course": 4,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "concordancia",
+      "course": 5,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "concordancia",
+      "course": 6,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "derivacion",
+      "course": 5,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "derivacion",
+      "course": 6,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "vocabulario",
+      "course": 1,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 11
+    },
+    {
+      "id": "vocabulario",
+      "course": 2,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 11
+    },
+    {
+      "id": "vocabulario",
+      "course": 3,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "vocabulario",
+      "course": 4,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "vocabulario",
+      "course": 5,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    },
+    {
+      "id": "vocabulario",
+      "course": 6,
+      "items": 20,
+      "tracked": 20,
+      "distinct": 20
+    }
+  ],
+  "bank": {
+    "synonyms": 211,
+    "antonyms": 156,
+    "nouns": 54,
+    "sentences": 223,
+    "wordsets": 38,
+    "families": 56,
+    "syllables": 1399,
+    "spelling": 246,
+    "dictations": 60,
+    "derivations": 168,
+    "compositions": 24,
+    "regularVerbs": 40,
+    "concordance": 32,
+    "tenseSentences": 24
+  },
+  "ordinarySyllables": 1510,
+  "focusEntries": 1641
+}

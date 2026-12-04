@@ -1,0 +1,13 @@
+{
+  "tests": [
+    "weekly preset, reorder and quantity",
+    "generated 10 blocks",
+    "saved booklet",
+    "Word export",
+    "initial evaluation previous grade and 10 points",
+    "synonyms selected",
+    "reading V4.8.1 preserved"
+  ],
+  "storage": "HTML in memory, simulated storage",
+  "errors": []
+}

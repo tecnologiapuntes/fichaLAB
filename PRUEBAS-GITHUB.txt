@@ -1,9 +1,10 @@
-FICHA LAB V4.8.1 — PRUEBAS DOCENTES
-1. Comprensión lectora: 5.º, Fábula, Larga, El búho y los rumores, Personalizadas, solo Elección múltiple, 11 preguntas. Deben aparecer 11 con tres opciones y solucionario.
-2. Comprensión lectora: 6.º, Larga, Aleatoria, solo Elección múltiple, 12. Prueba distintos géneros de textos didácticos.
-3. Comprensión lectora: 1.º–4.º, Larga, Variado, Aleatoria, 11. Si una lectura concreta no alcanza la cantidad se avisa; no se mezcla otro tipo de pregunta.
-4. Juegos > Crucigrama > Palabras con dibujos: 5.º o 6.º, 14 palabras. Revisa las intersecciones, solución y las pistas ilustradas. Prueba distintas categorías.
-5. Juegos > Puzle de sílabas: 5.º/6.º, 12 palabras. Las sílabas están mezcladas; comprueba las piezas y los huecos al imprimir.
-6. Prueba los dos juegos en 1.º/2.º en Automático. En puzles las piezas tienen número de fila.
-7. Word/PDF y criterios de ambos juegos. Las ilustraciones y la cuadrícula se exportan como gráficos. Revisa la impresión física A4.
-8. Revisa las funciones de V4.8: dominó, bingo, memoria, tablero, lecturas, cuadernillos y almacenamiento real.
+FICHA LAB V4.9.1 — COMPROBACIONES DOCENTES
+1. Cuadernillos > Propuestas listas > 3.º > Matemáticas y Lengua > Repaso semanal > Cargar propuesta. Deben aparecer diez bloques y cinco días. Cambia cantidades, mueve y elimina bloques, añade un contenido y genera.
+2. Repaso mensual y verano: cambia el número de bloques (4–20) y la materia. Comprueba los contenidos y que las etiquetas de semana sean adecuadas. Los bloques no son páginas fijas.
+3. Evaluación inicial de 5.º: el asistente mantiene 5.º como curso de destino, pero propone aprendizajes de 4.º. Comprueba puntuaciones y criterios de cada bloque.
+4. Refuerzo: comprueba nivel 2 y apoyos; Profundización: nivel 5. Cambia la dificultad si lo necesitas.
+5. Ortografía, Lectoescritura, Comprensión y Tablas de multiplicar: carga propuestas específicas, ajusta sus actividades y genera.
+6. Guarda un cuadernillo, vuelve a abrirlo desde Mis recursos, exporta Word y PDF y comprueba los criterios seleccionados.
+7. Lengua: genera 20 ejercicios de Sinónimos (solo Sinónimos), Antónimos, Familias léxicas, Campos semánticos y Conjugación verbal. Comprueba la variedad y la corrección. Prueba nuevas categorías de sopas de letras y dictados largos.
+8. Comprensión lectora de 5.º: El búho y los rumores, larga, 11 preguntas de elección múltiple. Comprueba crucigramas de 14 palabras y puzles de 12 palabras en 6.º.
+9. Verifica impresión física, almacenamiento real y recarga de GitHub Pages (Ctrl+F5). Haz antes una copia de seguridad de tus materiales.

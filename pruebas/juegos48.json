@@ -1,6 +1,6 @@
 {
-  "cases": 715,
-  "games": 2145,
+  "cases": 745,
+  "games": 2235,
   "errors": [],
   "duplicates": 0,
   "questions": 2626,
@@ -11,8 +11,8 @@
     "Dominó": 675,
     "Bingo": 510,
     "Tablero": 510,
-    "Memoria": 135,
-    "Crucigrama": 135,
+    "Memoria": 180,
+    "Crucigrama": 180,
     "Puzle de sílabas": 180
   }
 }

@@ -69,3 +69,5 @@
 
 /* V4.8.1: juegos largos con espacio de página suficiente. */
 .sheet .graphic.game48-graphic svg{max-height:640px!important;}@media print{#print-area .sheet .graphic.game48-graphic svg{max-height:175mm!important;}}
+
+.preset49-box{background:#f2f7f6;border:1px solid #c9ded8;border-radius:12px;padding:14px;margin:0 0 16px}.preset49-fields{display:grid;grid-template-columns: minmax(0,2fr) minmax(0,1fr) auto;gap:12px;align-items:end}.preset49-fields .field{margin:0}.preset49-order{display:flex;gap:4px;flex-wrap:wrap}.preset49-order .btn{min-width:30px;padding:5px 8px}.preset49-box .micro{margin:9px 0 0}@media(max-width:650px){.preset49-fields{grid-template-columns:1fr}.preset49-fields .btn{width:100%}}
